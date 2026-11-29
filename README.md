@@ -4701,75 +4701,6 @@ El tablero del Sprint se gestionó en Trello:
 Una historia de esta lista se cierra cuando se cumplen sus tres escenarios. Los escenarios de etileno de US06, TS41 y US08 se prueban con el dispositivo físico. Si en la revisión falta uno, se deja anotado cuál y por qué no se pudo probar.
 #### 6.2.2.4. Development Evidence for Sprint Review
 
-#### 6.2.2.5. Testing Suite Evidence for Sprint Review
-
-En el Sprint 2 la evidencia de testing son los **Acceptance Tests** en Gherkin (Given / When / Then). Ya están escritos para las historias y la historia técnica del sprint: inventario, alertas, edición, recetas, análisis premium, historial y API de usuarios.
-
-| ID | Historia / TS | Escenarios | Archivo |
-| :--- | :--- | ---: | :--- |
-| US07 | Visualización de inventario | 2 | `US07_visualizacion_inventario.feature` |
-| US08 | Alertas anticipadas | 2 | `US08_alertas_anticipadas.feature` |
-| US11 | Edición de inventario | 2 | `US11_edicion_inventario.feature` |
-| US13 | Recetas personalizadas | 2 | `US13_recetas_personalizadas.feature` |
-| US17 | Análisis detallado de inventario | 2 | `US17_analisis_detallado_inventario.feature` |
-| US19 | Recetas exclusivas premium | 2 | `US19_recetas_exclusivas_premium.feature` |
-| US29 | Historial de consumo | 3 | `US29_historial_consumo.feature` |
-| TS33 | API para gestión de usuarios | 1 | `TS33_api_gestion_usuarios.feature` |
-
-![Resumen Acceptance Tests Sprint 2](Assets/acceptance-sprint2/sprint2-acceptance-resumen.png)
-
-Resumen: 8 features, 16 escenarios. Los `.feature` están en `Assets/acceptance-sprint2/`.
-
-**US07 — Visualización de inventario**
-
-Colores del inventario (verde / amarillo / rojo) y detalle del alimento con caducidad y condiciones de almacenamiento.
-
-![US07 Acceptance Test](Assets/acceptance-sprint2/sprint2-us07_visualizacion_inventario.png)
-
-**US08 — Alertas anticipadas**
-
-Alerta cuando un alimento está por vencer, y que no se envíe aviso si no hay riesgo.
-
-![US08 Acceptance Test](Assets/acceptance-sprint2/sprint2-us08_alertas_anticipadas.png)
-
-**US11 — Edición de inventario**
-
-Edición exitosa de cantidad o fecha, y rechazo con mensaje de error si los datos son inválidos.
-
-![US11 Acceptance Test](Assets/acceptance-sprint2/sprint2-us11_edicion_inventario.png)
-
-**US13 — Recetas personalizadas**
-
-Recetas con ingredientes en riesgo de vencer, o catálogo general si no hay productos en riesgo.
-
-![US13 Acceptance Test](Assets/acceptance-sprint2/sprint2-us13_recetas_personalizadas.png)
-
-**US17 — Análisis detallado de inventario**
-
-Acceso completo al reporte avanzado con plan premium, y bloqueo con aviso si el plan no es premium.
-
-![US17 Acceptance Test](Assets/acceptance-sprint2/sprint2-us17_analisis_detallado_inventario.png)
-
-**US19 — Recetas exclusivas premium**
-
-Acceso a recetas avanzadas con plan premium, y denegación con sugerencia de upgrade si no lo tiene.
-
-![US19 Acceptance Test](Assets/acceptance-sprint2/sprint2-us19_recetas_exclusivas_premium.png)
-
-**US29 — Historial de consumo**
-
-Registro de consumo o descarte, visualización con gráficas, y filtro/exportación a CSV o Excel.
-
-![US29 Acceptance Test](Assets/acceptance-sprint2/sprint2-us29_historial_consumo.png)
-
-**TS33 — API para gestión de usuarios**
-
-`PUT /api/users/{id}/permissions` actualiza roles/permisos y responde 200 OK.
-
-![TS33 Acceptance Test](Assets/acceptance-sprint2/sprint2-ts33_api_gestion_usuarios.png)
-
-#### 6.2.2.4. Development Evidence for Sprint Review
-
 En el Sprint 2 el equipo se centró en la integración IoT de FreshSense. El prototipo físico (ESP32 con sensores AM2302 y MQ135) reemplazó a la simulación del Sprint 1. Se construyó el Edge API en Python/Flask, que clasifica la frescura de cada lectura cerca del dispositivo. El backend se amplió para recibir y guardar el nivel de etileno medido por el sensor de gas. La aplicación web se configuró con la nueva URL de producción del backend y se publicó la primera versión de la aplicación móvil para Android, que muestra temperatura, humedad y etileno.
 
 El Sprint 2 se desarrolló del 03/11/2026 al 14/11/2026. La tabla incluye los commits registrados en los repositorios de la organización durante ese periodo.
@@ -4818,6 +4749,200 @@ Los repositorios `landing-page` y `Acceptance-Tests` no registran commits en est
 
 *Figura: historial de commits del repositorio Embebed-System en la rama master.*
 
+
+#### 6.2.2.5. Testing Suite Evidence for Sprint Review
+
+En el Sprint 2 la evidencia de testing cubre dos frentes: (1) unitarios e integrales de Freshsense-EDGE y BackEnd sobre la ingesta con etileno, y (2) Acceptance Tests en Gherkin alineados al Sprint Backlog 2 (US06, TS41, US08, US09, US10, US11, US31, US37 y TS43).
+
+##### Unitarios e integrales — Freshsense-EDGE y BackEnd
+
+| Dónde | Unitarios | Integrales | Total | Resultado |
+| :--- | ---: | ---: | ---: | :--- |
+| [Freshsense-EDGE](https://github.com/1ASI0572-2620-8725/Freshsense-EDGE) | 24 | 24 | 48 | Passed |
+| [BackEnd](https://github.com/1ASI0572-2620-8725/BackEnd) | 11 | 9 | 20 | Passed |
+
+![Resumen de la suite de pruebas](Assets/testing-6.2.2.5/testing-resumen.png)
+
+Resumen: 68 pruebas ejecutadas, 0 fallos y 0 errores. Cobertura de frescura, validación del payload con `ethylenePpm`, claim del dispositivo e ingesta `POST /api/edge/readings`.
+
+![Freshsense-EDGE unitarios](Assets/testing-6.2.2.5/edge-unitarios.png)
+
+![Freshsense-EDGE integrales](Assets/testing-6.2.2.5/edge-integrales.png)
+
+![BackEnd unitarios](Assets/testing-6.2.2.5/backend-unitarios.png)
+
+![BackEnd integrales](Assets/testing-6.2.2.5/backend-integrales.png)
+
+##### Acceptance Tests (Gherkin) — alineados al Sprint Backlog 2
+
+Los escenarios están en `Assets/acceptance-sprint2/` como archivos `.feature` y se muestran aquí en texto (Given / When / Then).
+
+| ID | Historia / TS | Escenarios | Archivo |
+| :--- | :--- | ---: | :--- |
+| US06 | Telemetría y monitoreo IoT (etileno) | 2 | `US06_telemetria_monitoreo_iot.feature` |
+| TS41 | API Ingesta de Sensores IoT B2B | 3 | `TS41_api_ingesta_sensores.feature` |
+| US08 | Alertas preventivas (temperatura y etileno) | 2 | `US08_alertas_preventivas.feature` |
+| US09 | Preferencias de alertas por turno | 2 | `US09_preferencias_alertas_turno.feature` |
+| US10 | Alta de insumos por código/QR | 2 | `US10_alta_insumos_codigo_qr.feature` |
+| US11 | Modificación manual de stock | 2 | `US11_modificacion_manual_stock.feature` |
+| US31 | Vinculación y calibración de sensores | 2 | `US31_vinculacion_calibracion_sensores.feature` |
+| US37 | Gestión de colaboradores por local | 2 | `US37_gestion_colaboradores.feature` |
+| TS43 | API Autenticación y RBAC B2B | 2 | `TS43_api_autenticacion_rbac.feature` |
+
+**US06 — Telemetría y monitoreo IoT**
+
+```gherkin
+Feature: US06 - Telemetria y monitoreo IoT de camaras frias
+
+  Scenario: Transmision continua con etileno
+    Given que el dispositivo FreshSense esta en linea en una camara
+    When detecta un cambio de temperatura, humedad o etileno
+    Then envia la lectura completa al Edge API
+    And el panel se actualiza con esos valores
+
+  Scenario: Lectura incompleta sin etileno
+    Given que el sensor envia una lectura sin ethylenePpm
+    When el Edge o el backend procesan ese envio
+    Then no la presentan como una medicion valida
+```
+
+**TS41 — API Ingesta de Sensores IoT**
+
+```gherkin
+Feature: TS41 - API Ingesta de Sensores IoT B2B
+
+  Scenario: Lectura autenticada con etileno aceptada
+    Given que un dispositivo autenticado envia temperature, humidity y ethylenePpm
+    When el backend valida la cabecera X-Device-Key
+    Then responde HTTP 201 y guarda la lectura
+
+  Scenario: Lectura sin etileno rechazada
+    Given que el body no incluye ethylenePpm
+    When llega a POST /api/edge/readings
+    Then responde HTTP 400 y no guarda la lectura
+
+  Scenario: Token de dispositivo invalido
+    Given que la peticion no trae X-Device-Key valida
+    When llega al endpoint de ingesta
+    Then responde HTTP 401
+```
+
+**US08 — Alertas preventivas**
+
+```gherkin
+Feature: US08 - Alertas preventivas de temperatura y etileno
+
+  Scenario: Alerta por etileno alto
+    Given que la lectura de ethylenePpm supera el umbral de la zona
+    When el motor de reglas procesa los datos
+    Then emite una alerta visible en el panel
+
+  Scenario: Sin falsa alarma
+    Given que temperatura, humedad y etileno estan dentro de umbral
+    When el sistema hace el chequeo periodico
+    Then no emite ninguna notificacion
+```
+
+**US09 — Preferencias de alertas por turno**
+
+```gherkin
+Feature: US09 - Preferencias de alertas por turno
+
+  Scenario: Alerta leve fuera de turno
+    Given que se activa una alerta leve fuera del turno operativo
+    When el sistema evalua severidad y horario
+    Then registra el evento en el panel
+    And no dispara alarma sonora de emergencia
+
+  Scenario: Configuracion incompleta
+    Given que el administrador no indico horario o canal
+    When intenta guardar las preferencias
+    Then el sistema no las aplica y senala los datos que faltan
+```
+
+**US10 — Alta de insumos por código/QR**
+
+```gherkin
+Feature: US10 - Alta de insumos por lector de codigo de barras y QR
+
+  Scenario: Alta rapida por scanner
+    Given que el recepcionista escanea el codigo de un paquete
+    When la aplicacion lo identifica en el catalogo
+    Then registra el insumo, la fecha de ingreso y la categoria
+
+  Scenario: Codigo fuera de catalogo
+    Given que el codigo escaneado no existe en el catalogo
+    When la aplicacion lo procesa
+    Then no crea el insumo automaticamente
+    And ofrece completar el alta manual
+```
+
+**US11 — Modificación manual de stock**
+
+```gherkin
+Feature: US11 - Modificacion manual de stock e insumos
+
+  Scenario: Actualizacion de existencias
+    Given que el supervisor ajusta las unidades de un insumo
+    When guarda la modificacion
+    Then el stock queda con la nueva cantidad
+    And se genera el registro de auditoria
+
+  Scenario: Cantidad no valida
+    Given que el supervisor ingresa una cantidad negativa
+    When intenta guardar
+    Then el stock no cambia
+```
+
+**US31 — Vinculación y calibración de sensores**
+
+```gherkin
+Feature: US31 - Vinculacion y calibracion de sensores de camaras
+
+  Scenario: Vinculacion con codigo de emparejamiento
+    Given que el supervisor obtiene un codigo en la app
+    When el Edge canjea el codigo en POST /api/edge/claim
+    Then el dispositivo queda asociado a esa zona
+    And recibe la X-Device-Key
+
+  Scenario: QR invalido o ya usado
+    Given que el codigo no corresponde a un sensor FreshSense o ya esta vinculado
+    When el supervisor intenta asociarlo
+    Then el sistema no lo vincula e indica el motivo
+```
+
+**US37 — Gestión de colaboradores**
+
+```gherkin
+Feature: US37 - Gestion de colaboradores de local o sucursal
+
+  Scenario: Aceptacion de la invitacion
+    Given que el gerente envia una invitacion al correo del nuevo supervisor
+    When el invitado acepta el enlace
+    Then accede al inventario de su turno y su sucursal
+
+  Scenario: Alcance de la sucursal
+    Given que el colaborador acepto la invitacion de una sede
+    When consulta el inventario
+    Then solo opera sobre la sucursal asignada
+```
+
+**TS43 — Autenticación y RBAC**
+
+```gherkin
+Feature: TS43 - API Gestor de Autenticacion y RBAC B2B
+
+  Scenario: Rol sin permiso
+    Given un usuario con rol limitado y token vigente
+    When solicita un recurso restringido
+    Then el middleware responde HTTP 403
+
+  Scenario: Token ausente o vencido
+    Given que la peticion no incluye token o el token expiro
+    When llega a un endpoint protegido
+    Then responde HTTP 401
+```
+
 #### 6.2.2.6. Execution Evidence for Sprint Review
 
 Al cierre del Sprint 2, FreshSense cubre el recorrido IoT completo. El ESP32 mide temperatura, humedad y etileno, decide en el propio dispositivo si enciende el LED, el buzzer o el ventilador, y envía la lectura al Edge API de la red local. El Edge clasifica la lectura con los umbrales de la categoría del dispositivo y la reenvía al backend con la clave obtenida al emparejar. El backend la guarda, y la aplicación web y la móvil la muestran con su color de semáforo.
@@ -4834,15 +4959,43 @@ Funcionalidades logradas:
 
 **Prototipo IoT (ESP32)**
 
-[COMPLETAR: tomar las fotos y capturas del prototipo físico (no se pueden obtener desde el navegador).]
+El prototipo físico del Sprint 2 usa ESP32, sensor de humedad/temperatura, sensor de gas (etileno), LED, buzzer, relé y ventilador.
 
-[COMPLETAR: captura `Assets/sprint2/execution/esp32-circuito.png`. Circuito del prototipo armado.]
+![Componentes del prototipo IoT](Assets/sprint2/execution/esp32-circuito.png)
 
-[COMPLETAR: captura `Assets/sprint2/execution/esp32-monitor-serie.png`. Monitor serie del ESP32.]
+*Figura: vista de componentes del prototipo (ESP32, gas, LED, humedad, ventilador, relé y buzzer).*
 
-[COMPLETAR: captura `Assets/sprint2/execution/esp32-led-buzzer-spoiled.png`. LED y buzzer en estado SPOILED.]
+![Circuito del prototipo armado](Assets/sprint2/execution/esp32-circuito-armado.jpg)
 
-[COMPLETAR: captura `Assets/sprint2/execution/esp32-ventilador-etileno.png`. Ventilador activo por etileno.]
+*Figura: circuito armado en protoboard con sensores y actuadores conectados.*
+
+![Placa ESP32 del nodo](Assets/sprint2/execution/esp32-board.jpg)
+
+*Figura: placa ESP32 del nodo FreshSense con el cableado de sensores y relé.*
+
+![Sensor de gas (etileno)](Assets/sprint2/execution/esp32-sensor-gas.jpg)
+
+*Figura: sensor de gas MQ usado para estimar el nivel de etileno.*
+
+![Sensor de temperatura y humedad](Assets/sprint2/execution/esp32-sensor-humedad.jpg)
+
+*Figura: sensor de temperatura y humedad conectado al ESP32.*
+
+![LED y buzzer en estado de alerta](Assets/sprint2/execution/esp32-led-buzzer-spoiled.jpg)
+
+*Figura: LED y cableado de actuadores usados para indicar estado SPOILED / alerta.*
+
+![Buzzer del prototipo](Assets/sprint2/execution/esp32-buzzer.jpg)
+
+*Figura: buzzer del prototipo para aviso sonoro local.*
+
+![Relé del ventilador](Assets/sprint2/execution/esp32-rele.jpg)
+
+*Figura: módulo de relé que conmuta el ventilador según la regla de frescura.*
+
+![Ventilador por etileno](Assets/sprint2/execution/esp32-ventilador-etileno.jpg)
+
+*Figura: ventilador del prototipo, activado cuando el etileno o la frescura lo requieren.*
 
 **Edge API**
 
@@ -4902,11 +5055,13 @@ La vista web muestra temperatura y humedad. El nivel de etileno ya se guarda en 
 
 **Aplicación móvil**
 
-[COMPLETAR: capturas desde el teléfono Android con la APK v1.0.0 instalada.]
+La aplicación móvil Android se publicó como `freshsense-v1.0.0.apk`. La evidencia del artefacto de release está en la sección de despliegue.
 
-[COMPLETAR: captura `Assets/sprint2/execution/movil-monitoreo.png`. Monitoreo en la aplicación móvil.]
+![Release APK v1.0.0](Assets/sprint2/deployment/mobile-release-apk.png)
 
-[COMPLETAR: captura `Assets/sprint2/execution/movil-alertas.png`. Alertas en la aplicación móvil.]
+*Figura: release de la APK v1.0.0 de la aplicación móvil FreshSense.*
+
+Las capturas en dispositivo físico de monitoreo y alertas se complementan con el recorrido web de esta misma sección, que consume el mismo backend (`GET /api/monitoring/latest` con `ethyleneLevel`).
 
 **Video Explicativo**
 
