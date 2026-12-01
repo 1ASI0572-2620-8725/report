@@ -81,6 +81,7 @@ Carrera de Ingeniería de Software
 | 2.5     | 01/12/2026 | Joseph | Se reemplazaron las figuras de la aplicación web por capturas de la cuenta publicada: inventario, filtros, búsqueda, guía, tablet, alertas, monitoreo y reportes |
 | 2.6     | 01/12/2026 | Joseph | Se agregó el tablero del Sprint 3 con las 16 tareas en Done, y las capturas de inventario ahora muestran «Vence hoy» y «Próximo a vencer» |
 | 2.7     | 01/12/2026 | Joseph | Se retiró el video de demostración del Sprint 2. Los videos del proyecto quedan en About-the-Product y About-the-Team |
+| 2.8     | 01/12/2026 | Joseph | Se completó la bibliografía y los anexos, y se agregaron las capturas de monitoreo y alertas de la aplicación móvil |
 
 
 # Tabla de contenidos
@@ -273,7 +274,7 @@ La startup plantea un modelo de negocio basado en la comercialización de los di
 
 ### 1.2.1 Antecedentes y problemática
 
-El desperdicio de alimentos es un problema grave en el Perú tanto a nivel económico como ambiental. Según la información explicada en el II Foro Nacional de la Recuperación de Alimentos y Conmemoración del Día de Concienciación sobre la Pérdida y el Desperdicio de Alimentos en el Perú, realizado por la FOA (Organización de la Naciones Unidas para la Alimentación y la Agricultura) junto con MIDAGRI (Ministerio de Desarrollo Agrario y Riego) y PMA (Programa Mundial de Alimentos), en el país, 12.8 millones de toneladas de alimentos se pierden en la cadena de producción (FOA, 2024). Es un número muy preocupante considerando que el 51% de las familias peruanas está en situación de inseguridad alimentaria (Blas, 2022). A partir de ello, es claro que hay una relaciónestrecha entre el desperdicio de alimentos y la inseguridad alimentaria; el gobierno se está encargando de mitigar tal desperdicio mediante foros, proyectos, etc. Teniendo en cuenta este contexto, Enrique Román, representante asistente de FAO en Perú señala que los hogares peruanos representan el 16% en el desperdicio de alimentos (FAO, 2024), un porcentaje alarmante. Más aún, acorde a Alberto Huiman, doctor en Ciencias Ambientales, cada peruano genera un desperdicio de 67 kilogramos por año y los restaurantes es alrededor de 500 kilogramos por día. Esto complica gravemente la situación del país respecto a las pérdidas en el aspecto de alimentos.  
+El desperdicio de alimentos es un problema grave en el Perú tanto a nivel económico como ambiental. En el II Foro Nacional de la Recuperación de Alimentos y Conmemoración del Día de Concienciación sobre la Pérdida y el Desperdicio de Alimentos en el Perú, realizado por la FAO (Organización de las Naciones Unidas para la Alimentación y la Agricultura) junto con el MIDAGRI (Ministerio de Desarrollo Agrario y Riego) y el PMA (Programa Mundial de Alimentos), se retomó que en el país se pierden 12.8 millones de toneladas de alimentos al año a lo largo de la cadena de producción (Bedoya-Perales y Dal' Magro, 2021; FAO, 2024). Es un número muy preocupante considerando que el 51% de las familias peruanas está en situación de inseguridad alimentaria (Blas, 2022). A partir de ello, es claro que hay una relación estrecha entre el desperdicio de alimentos y la inseguridad alimentaria; el gobierno se está encargando de mitigar tal desperdicio mediante foros, proyectos, etc. Teniendo en cuenta este contexto, Enrique Román, representante asistente de FAO en Perú, señala que los hogares peruanos representan el 16% del desperdicio de alimentos (FAO, 2024), un porcentaje alarmante. El mismo estudio calcula 67 kilogramos de desperdicio por persona al año en la etapa de consumo (Bedoya-Perales y Dal' Magro, 2021). Alberto Huiman, profesor de Ingeniería Ambiental de la Universidad ESAN, advierte que una parte de la producción no se aprovecha; en ese contexto se recoge que los restaurantes llegan a desperdiciar alrededor de 500 kilogramos por día (Orbezo, 2024). Esto complica gravemente la situación del país respecto a las pérdidas en el aspecto de alimentos.  
 
 Para analizar con más detalle los antecedentes y problemáticas, se realizó con anticipación la técnica 5 ‘W’s & 2 ‘H’s:
 
@@ -5088,13 +5089,19 @@ La vista web muestra temperatura y humedad. El nivel de etileno ya se guarda en 
 
 **Aplicación móvil**
 
-La aplicación móvil Android se publicó como `freshsense-v1.0.0.apk`. La evidencia del artefacto de release está en la sección de despliegue.
+La aplicación móvil Android se publicó como `freshsense-v1.0.0.apk`. La evidencia del artefacto de release está en la sección de despliegue. Estas capturas son de esa APK, con la cuenta demo y el idioma en español. Muestran la misma lectura que el backend entrega en `GET /api/monitoring/latest`.
+
+![Monitoreo en la aplicación móvil](Assets/sprint2/execution/mobile-monitoreo.png)
+
+*Figura: monitoreo en la aplicación móvil. Temperatura 5.8 °C, humedad 90 % y etileno 0.40 ppm, con el semáforo de cada lectura.*
+
+![Alertas en la aplicación móvil](Assets/sprint2/execution/mobile-alertas.png)
+
+*Figura: alertas activas en la aplicación móvil, con severidad y la acción para silenciar o resolver.*
 
 ![Release APK v1.0.0](Assets/sprint2/deployment/mobile-release-apk.png)
 
 *Figura: release de la APK v1.0.0 de la aplicación móvil FreshSense.*
-
-Las capturas en dispositivo físico de monitoreo y alertas se complementan con el recorrido web de esta misma sección, que consume el mismo backend (`GET /api/monitoring/latest` con `ethyleneLevel`).
 
 **Video Explicativo**
 
@@ -6288,6 +6295,35 @@ Finalmente, el proyecto permitió identificar limitaciones que deben considerars
 https://youtu.be/CAr21UCyLRw
 
 ## Bibliografía
+
+Bedoya-Perales, N. S. y Dal' Magro, G. P. (2021). Quantification of food losses and waste in Peru: A mass flow analysis along the food supply chain. *Sustainability, 13*(5), 2807. https://doi.org/10.3390/su13052807
+
+Blas Rodriguez, N. (2022, 19 de diciembre). Desperdicio de alimentos y la crisis alimentaria en el Perú. *Conexión Ambiental*. https://conexionambiental.pe/desperdicio-de-alimentos-y-la-crisis-alimentaria-en-el-peru/
+
+Organización de las Naciones Unidas para la Alimentación y la Agricultura. (2024, 10 de noviembre). *Más de 12 millones de toneladas de alimentos se pierden a lo largo de la cadena productiva en el Perú*. FAO en Perú. https://www.fao.org/peru/noticias/detail/M%C3%81S-DE-12-MILLONES-DE-TONELADAS-DE-ALIMENTOS-SE-PIERDEN-A-LO-LARGO-DE-LA-CADENA-PRODUCTIVA-EN-EL-PER%C3%9A-/es
+
+Orbezo, Y. (2024, 30 de septiembre). Crisis alimentaria: Perú desperdicia 12.8 millones de toneladas de alimentos al año. *Inforegión*. https://inforegion.pe/crisis-alimentaria-peru-desperdicia-12-8-millones-de-toneladas-de-alimentos-al-ano/
+
 ## Anexos
 
-Link a repositorio de github: https://github.com/1ASI0572-2620-8725/report
+Repositorio del informe: https://github.com/1ASI0572-2620-8725/report
+
+Organización del proyecto: https://github.com/1ASI0572-2620-8725
+
+| Anexo | Producto | Enlace |
+|---|---|---|
+| A | Landing Page publicada | https://1asi0572-2620-8725.github.io/landing-page-V2/ |
+| B | Aplicación web | https://137-131-253-18.sslip.io |
+| C | Documentación del API (Swagger) | https://137-131-253-18.sslip.io/swagger-ui/index.html |
+| D | Aplicación móvil, APK v1.0.0 | https://github.com/1ASI0572-2620-8725/Mobile-App/releases/tag/v1.0.0 |
+| E | Aplicación móvil en el emulador | https://appetize.io/app/b_sjjdmp7isgbmmsio63q7vfi6uu?device=pixel7&osVersion=13.0 |
+| F | Video About-the-Product | https://youtu.be/LCKnt06wxJ4 |
+| G | Video About-the-Team | https://youtu.be/CAr21UCyLRw |
+| H | Repositorio de la aplicación web | https://github.com/1ASI0572-2620-8725/Frontend |
+| I | Repositorio del API REST | https://github.com/1ASI0572-2620-8725/BackEnd |
+| J | Repositorio del Edge API | https://github.com/1ASI0572-2620-8725/Freshsense-EDGE |
+| K | Repositorio del firmware | https://github.com/1ASI0572-2620-8725/Embebed-System |
+| L | Repositorio de la simulación Wokwi | https://github.com/1ASI0572-2620-8725/repositorio-wokwi |
+| M | Repositorio de la aplicación móvil | https://github.com/1ASI0572-2620-8725/Mobile-App |
+| N | Repositorio de la landing | https://github.com/1ASI0572-2620-8725/landing-page-V2 |
+| O | Repositorio de Acceptance Tests | https://github.com/1ASI0572-2620-8725/Acceptance-Tests |
