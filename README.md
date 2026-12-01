@@ -72,6 +72,15 @@ Carrera de Ingeniería de Software
 | 1.6     | 08/10/2026 | Joseph | Se colocaron los enlaces del front y del back, el tablero de EventStorming y las fichas nuevas de empatía y recorrido |
 | 1.7     | 08/10/2026 | Joseph | Se integró el capítulo V, el diseño de software alineado a los segmentos, el entorno y el despliegue, las convenciones de código y las entrevistas 3 |
 | 1.8     | 08/10/2026 | Joseph | Se corrigió la figura de Impact Mapping para que se vea en el informe |
+| 1.9     | 01/12/2026 | Romina Tuesta | Se agregó el Sprint 3 (6.2.3.1 a 6.2.3.3), enfocado en el frontend, la landing y el prototipo; se agregaron 6.2.2.9 y el listado de repositorios de 6.2.1.9; se retiraron US10 y US37 del Sprint 2; se refinaron US14, US15, US32 y US39; y se corrigieron la tabla de contenidos, la numeración de 5.4 y la nota de despliegue de 6.1.4 |
+| 2.0     | 01/12/2026 | Romina Tuesta | Se completaron las secciones 6.2.3.4 a 6.2.3.8 del Sprint 3 con los commits del frontend, los Acceptance Tests de US14, US39, US15, US16 y US32, y los espacios para las capturas pendientes |
+| 2.1     | 01/12/2026 | Romina Tuesta | Versión final del Sprint 3: se acotó a la aplicación web y la Landing Page (US14, US39, US15 y US16, 11 SP), se retiró US32, se reorganizó la matriz de líderes, se cerraron las tareas, se agregó 6.2.3.9 y se actualizó el Student Outcome de TB2 |
+| 2.2     | 01/12/2026 | Joseph | Se actualizó el Sprint 3 con la landing publicada en landing-page-V2: URL, commit 45289cf y capturas del hero, el funcionamiento, los sectores, los beneficios, los planes, el video y el despliegue en GitHub Pages |
+| 2.3     | 01/12/2026 | Joseph | Se agregaron las capturas de Insights > Contributors e Insights > Commits de los repositorios del Sprint 1 y del Sprint 2 |
+| 2.4     | 01/12/2026 | Joseph | Se agregaron las capturas de `/inventory`: etiquetas de vencimiento y filtros de categoría con «Vencen en 3 días o menos» |
+| 2.5     | 01/12/2026 | Joseph | Se reemplazaron las figuras de la aplicación web por capturas de la cuenta publicada: inventario, filtros, búsqueda, guía, tablet, alertas, monitoreo y reportes |
+| 2.6     | 01/12/2026 | Joseph | Se agregó el tablero del Sprint 3 con las 16 tareas en Done, y las capturas de inventario ahora muestran «Vence hoy» y «Próximo a vencer» |
+| 2.7     | 01/12/2026 | Joseph | Se retiró el video de demostración del Sprint 2. Los videos del proyecto quedan en About-the-Product y About-the-Team |
 
 
 # Tabla de contenidos
@@ -120,20 +129,18 @@ Carrera de Ingeniería de Software
       - [4.1.1.3. Bounded Context Canvases](#4113-bounded-context-canvases)
     - [4.1.2. Context Mapping](#412-context-mapping)
     - [4.1.3. Software Architecture](#413-software-architecture)
-      - [4.1.3.1. Software Architecture System Landscape Diagram](#4131-software-architecture-system-landscape-diagram)
-      - [4.1.3.2. Software Architecture Context Level Diagrams](#4132-software-architecture-context-level-diagrams)
+      - [4.1.3.1. Software Architecture Context Level Diagrams](#4131-software-architecture-context-level-diagrams)
       - [4.1.3.2. Software Architecture Container Level Diagrams](#4132-software-architecture-container-level-diagrams)
       - [4.1.3.3. Software Architecture Deployment Diagrams](#4133-software-architecture-deployment-diagrams)
   - [4.2. Tactical-Level Domain-Driven Design](#42-tactical-level-domain-driven-design)
-    - [4.2.X. Bounded Context: &lt;Bounded Context Name&gt;](#42x-bounded-context-bounded-context-name)
-      - [4.2.X.1. Domain Layer](#42x1-domain-layer)
-      - [4.2.X.2. Interface Layer](#42x2-interface-layer)
-      - [4.2.X.3. Application Layer](#42x3-application-layer)
-      - [4.2.X.4. Infrastructure Layer](#42x4-infrastructure-layer)
-      - [4.2.X.5. Bounded Context Software Architecture Component Level Diagrams](#42x5-bounded-context-software-architecture-component-level-diagrams)
-      - [4.2.X.6. Bounded Context Software Architecture Code Level Diagrams](#42x6-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.X.6.1. Bounded Context Domain Layer Class Diagrams](#42x61-bounded-context-domain-layer-class-diagrams)
-        - [4.2.X.6.2. Bounded Context Database Design Diagram](#42x62-bounded-context-database-design-diagram)
+    - [4.2.1. Bounded Context: User Management](#421-bounded-context-user-management)
+    - [4.2.2. Bounded Context: Subscription Management](#422-bounded-context-subscription-management)
+    - [4.2.3. Bounded Context: Profile Management](#423-bounded-context-profile-management)
+    - [4.2.4. Bounded Context: Sensor Management](#424-bounded-context-sensor-management)
+    - [4.2.5. Bounded Context: Inventory Management](#425-bounded-context-inventory-management)
+    - [4.2.6. Bounded Context: Consumption Management](#426-bounded-context-consumption-management)
+    - [4.2.7. Bounded Context: IoT Monitoring](#427-bounded-context-iot-monitoring)
+    - [4.2.8. Bounded Context: Report Management](#428-bounded-context-report-management)
 
 - [Capítulo V: Solution UI/UX Design](#capítulo-v-solution-uiux-design)
   - [5.1. Style Guidelines](#51-style-guidelines)
@@ -151,8 +158,8 @@ Carrera de Ingeniería de Software
   - [5.4. Applications UX/UI Design](#54-applications-uxui-design)
     - [5.4.1. Applications Wireframes](#541-applications-wireframes)
     - [5.4.2. Applications Wireflow Diagrams](#542-applications-wireflow-diagrams)
-    - [5.4.2. Applications Mock-ups](#542-applications-mock-ups)
-    - [5.4.3. Applications User Flow Diagrams](#543-applications-user-flow-diagrams)
+    - [5.4.3. Applications Mock-ups](#543-applications-mock-ups)
+    - [5.4.4. Applications User Flow Diagrams](#544-applications-user-flow-diagrams)
   - [5.5. Applications Prototyping](#55-applications-prototyping)
   - [5.6. IoT Device Design](#56-iot-device-design)
 
@@ -173,6 +180,26 @@ Carrera de Ingeniería de Software
       - [6.2.1.7. Services Documentation Evidence for Sprint Review](#6217-services-documentation-evidence-for-sprint-review)
       - [6.2.1.8. Software Deployment Evidence for Sprint Review](#6218-software-deployment-evidence-for-sprint-review)
       - [6.2.1.9. Team Collaboration Insights during Sprint](#6219-team-collaboration-insights-during-sprint)
+    - [6.2.2. Sprint 2](#622-sprint-2)
+      - [6.2.2.1. Sprint Planning 2](#6221-sprint-planning-2)
+      - [6.2.2.2. Aspect Leaders and Collaborators](#6222-aspect-leaders-and-collaborators)
+      - [6.2.2.3. Sprint Backlog 2](#6223-sprint-backlog-2)
+      - [6.2.2.4. Development Evidence for Sprint Review](#6224-development-evidence-for-sprint-review)
+      - [6.2.2.5. Testing Suite Evidence for Sprint Review](#6225-testing-suite-evidence-for-sprint-review)
+      - [6.2.2.6. Execution Evidence for Sprint Review](#6226-execution-evidence-for-sprint-review)
+      - [6.2.2.7. Services Documentation Evidence for Sprint Review](#6227-services-documentation-evidence-for-sprint-review)
+      - [6.2.2.8. Software Deployment Evidence for Sprint Review](#6228-software-deployment-evidence-for-sprint-review)
+      - [6.2.2.9. Team Collaboration Insights during Sprint](#6229-team-collaboration-insights-during-sprint)
+    - [6.2.3. Sprint 3](#623-sprint-3)
+      - [6.2.3.1. Sprint Planning 3](#6231-sprint-planning-3)
+      - [6.2.3.2. Aspect Leaders and Collaborators](#6232-aspect-leaders-and-collaborators)
+      - [6.2.3.3. Sprint Backlog 3](#6233-sprint-backlog-3)
+      - [6.2.3.4. Development Evidence for Sprint Review](#6234-development-evidence-for-sprint-review)
+      - [6.2.3.5. Testing Suite Evidence for Sprint Review](#6235-testing-suite-evidence-for-sprint-review)
+      - [6.2.3.6. Execution Evidence for Sprint Review](#6236-execution-evidence-for-sprint-review)
+      - [6.2.3.7. Services Documentation Evidence for Sprint Review](#6237-services-documentation-evidence-for-sprint-review)
+      - [6.2.3.8. Software Deployment Evidence for Sprint Review](#6238-software-deployment-evidence-for-sprint-review)
+      - [6.2.3.9. Team Collaboration Insights during Sprint](#6239-team-collaboration-insights-during-sprint)
   - [6.3. Validation Interviews](#63-validation-interviews)
     - [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
     - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
@@ -180,7 +207,6 @@ Carrera de Ingeniería de Software
   - [6.4. Video About-the-Product](#64-video-about-the-product)
 
 - [Conclusiones](#conclusiones)
-- [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
 - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
@@ -198,8 +224,8 @@ del ABET – EAC - Student Outcome 5.
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | :---- | :---- | :---- |
-| Trabaja en equipo para proporcionar liderazgo en forma conjunta | **AV1:** <br><br> **Romina Tuesta Marin:** Se distribuyeron responsabilidades entre los integrantes según sus habilidades, coordinando las actividades de análisis, diseño, desarrollo y documentación. Asimismo, se tomaron decisiones de manera conjunta y se realizó seguimiento al avance de cada tarea. <br><br> **Eduardo Cossar:** Participó activamente en la organización y distribución de las responsabilidades del equipo, apoyando en las actividades de análisis, diseño y documentación del proyecto. Asimismo, coordinó con los demás integrantes para revisar los avances. <br><br> **Maria Fernanda Mostajo:** Contribuyó al desarrollo del proyecto mediante la coordinación permanente con los integrantes del equipo, proponiendo alternativas ante los problemas encontrados y apoyando en la organización de las actividades pendientes. <br><br> **Joseph Manuel Chavez Viera:** Se distribuyeron responsabilidades entre los integrantes según sus habilidades, coordinando las actividades de análisis, diseño, desarrollo y documentación. Asimismo, se tomaron decisiones de manera conjunta y se realizó seguimiento al avance de cada tarea. Además tomé la gestión de la configuración y del código (6.1 y 6.1.2), el sprint backlog 1 (6.2.1.3) y la evidencia de ejecución (6.2.1.6). Lo coordiné con el equipo para los dos segmentos, propietarios y administradores de restaurantes y encargados de negocios de distribución de alimentos en fríos, dejando el mismo recorrido para los dos. Cuando Romina indicó que la landing ya estaba publicada y que el front lo seguía desplegando Juan Carlos, ajusté esa evidencia: quedó el enlace del back y el de la landing, y el del front pendiente para cambiarlo cuando nos lo pasen. <br><br> **Juan Carlos Pastor Napa:** Enriqueció las decisiones de arquitectura de software del proyecto, adaptando y ajustando el diseño propuesto según las necesidades del equipo y los requerimientos del curso. <br><br> **TB1:** <br><br> **Romina Tuesta Marin:** Lideró y coordinó las actividades relacionadas con el Landing Page y los componentes IoT de FreshSense, colaborando con los demás integrantes para integrar sus avances al proyecto. Asimismo, apoyó la toma de decisiones técnicas y la organización de los entregables del Sprint 1. <br><br> **Eduardo Cossar:** Participó en la coordinación de las actividades del Sprint 1, contribuyendo al desarrollo de las entrevistas de los segmentos objetivo y a la documentación de las evidencias de desarrollo, pruebas y despliegue. Asimismo, colaboró con el equipo para mantener la coherencia entre los avances realizados y los requerimientos del proyecto. <br><br> **Maria Fernanda Mostajo:** Colaboró en las actividades relacionadas con el monitoreo y las alertas de FreshSense, coordinando con los integrantes encargados de los distintos componentes de la solución. Asimismo, contribuyó a la revisión de avances y a la identificación de aspectos que requerían ajustes. <br><br> **Joseph Manuel Chavez Viera:** Asumió responsabilidades en la organización del Sprint Backlog y la documentación de las evidencias de ejecución. Coordinó con sus compañeros para integrar la información del Landing Page, Frontend y Backend, manteniendo la coherencia de las funcionalidades con los dos segmentos empresariales definidos. <br><br> **Juan Carlos Pastor Napa:** Contribuyó al liderazgo técnico del equipo mediante la preparación y configuración del entorno de despliegue de FreshSense en Google Cloud. Coordinó las actividades relacionadas con el Backend, Frontend y servidor Nginx, aportando soluciones técnicas para facilitar la publicación de los componentes. <br><br> **AV2:** <br><br> **Romina Tuesta Marin:** Lideró el aspecto del dispositivo IoT en el Sprint 2, integrando la lectura del gas etileno en el firmware del ESP32 y coordinando las pruebas con el hardware físico. Asimismo, preparó el Sprint Planning 2, la matriz de líderes y colaboradores y el Sprint Backlog 2, y coordinó con el equipo los escenarios pendientes del Sprint 1. <br><br> **Eduardo Cossar:** Lideró el desarrollo de la primera versión de la aplicación móvil, coordinando con los responsables del backend las pantallas de monitoreo, alertas, vinculación del sensor por QR e ingreso de colaboradores. Asimismo, cuidó que la aplicación usara los mismos servicios que la aplicación web. <br><br> **Maria Fernanda Mostajo:** Lideró las actividades del backend relacionadas con la ingesta y las alertas, incorporando el registro del gas etileno y la alerta por nivel alto de etileno. Asimismo, coordinó con los integrantes de la aplicación móvil y del Edge API el formato de los datos intercambiados. <br><br> **Joseph Manuel Chavez Viera:** Lideró la primera versión del Edge API, encargada de recibir las lecturas del dispositivo en la red local y reenviarlas al backend ante cortes de conexión. Asimismo, coordinó con sus compañeros la vinculación del dispositivo y la invitación de colaboradores por sede. <br><br> **Juan Carlos Pastor Napa:** Contribuyó al liderazgo técnico del equipo mediante el despliegue de la nueva versión del backend, la preparación del Edge API para la red del local y la generación del instalable de la aplicación móvil. Además, apoyó en el desarrollo de las pantallas de preferencias de turno, escaneo de insumos y ajuste de stock. | **AV1:** <br><br> El trabajo colaborativo permitió aprovechar las habilidades de cada integrante, mantener una participación activa y avanzar de manera coordinada hacia los objetivos del proyecto. <br><br> **TB1:** <br><br> El liderazgo compartido permitió integrar los avances de desarrollo, pruebas, documentación y despliegue de FreshSense. La coordinación entre los responsables de cada componente facilitó la toma de decisiones conjuntas y contribuyó al cumplimiento de los objetivos establecidos para el Sprint 1. <br><br> **AV2:** <br><br> El liderazgo rotativo permitió que cada integrante se hiciera responsable de un componente de la solución: el dispositivo, el Edge API, el backend, la aplicación móvil y el despliegue. La coordinación entre estos responsables facilitó integrar por primera vez el recorrido completo de una lectura, desde el sensor hasta el celular del usuario, y contribuyó al cumplimiento de los objetivos del Sprint 2. |
-| Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos | **AV1:** <br><br> **Romina Tuesta Marin:** Se establecieron objetivos y tareas para cada integrante, organizando las actividades de acuerdo con las prioridades del proyecto. Se mantuvo una comunicación constante para resolver dudas, compartir avances y realizar ajustes cuando fue necesario. <br><br> **Eduardo Cossar:** Colaboró en la definición de las tareas y metas del equipo, organizando sus actividades de acuerdo con las prioridades establecidas. Además, mantuvo una comunicación constante con los integrantes para compartir avances. <br><br> **Maria Fernanda Mostajo:** Participó en la planificación de las actividades del equipo, definiendo tiempos de trabajo y priorizando las tareas necesarias para cada etapa del proyecto. Asimismo, promovió el intercambio de ideas entre los integrantes y realizó seguimiento a los compromisos asumidos. <br><br> **Joseph Manuel Chavez Viera:** Se establecieron objetivos y tareas para cada integrante, organizando las actividades de acuerdo con las prioridades del proyecto. Se mantuvo una comunicación constante para resolver dudas, compartir avances y realizar ajustes cuando fue necesario. Además organicé las 11 historias del sprint 1 y armé la evidencia con las capturas del recorrido, el Swagger del back y la landing. Fui cerrando esa parte con lo que el equipo ya tenía definido y dejé anotado el enlace del front para reemplazarlo apenas nos lo entreguen. <br><br> **Juan Carlos Pastor Napa:** Enriqueció la planificación de tareas relacionadas con el diseño de la solución, manteniendo comunicación constante con el equipo para ajustar el trabajo según los avances. <br><br> **TB1:** <br><br> **Romina Tuesta Marin:** Participó en la planificación de las actividades correspondientes al Landing Page y a los componentes IoT, estableciendo prioridades y coordinando los avances con el equipo. Asimismo, mantuvo una comunicación activa para identificar tareas pendientes y contribuir al cumplimiento de las metas del Sprint 1. <br><br> **Eduardo Cossar:** Organizó sus actividades de acuerdo con las responsabilidades asignadas, priorizando la realización de entrevistas y la elaboración de evidencias para el informe. Además, mantuvo comunicación con sus compañeros para verificar la información disponible y coordinar los aspectos pendientes antes de la entrega TB1. <br><br> **Maria Fernanda Mostajo:** Contribuyó a la organización y seguimiento de las tareas de monitoreo y alertas, participando en la coordinación de los avances y en la revisión de las funcionalidades consideradas dentro del Sprint. Asimismo, promovió el intercambio de información para mantener el trabajo alineado con los objetivos del equipo. <br><br> **Joseph Manuel Chavez Viera:** Organizó las 11 historias seleccionadas para el Sprint 1 y contribuyó al seguimiento de sus avances mediante el Sprint Backlog. Asimismo, recopiló y actualizó la documentación de ejecución, incorporando las evidencias disponibles y coordinando con los responsables de cada componente para completar la información pendiente. <br><br> **Juan Carlos Pastor Napa:** Planificó las actividades técnicas necesarias para el despliegue de la solución, incluyendo la preparación del servidor, la transferencia de archivos ejecutables y la configuración de Nginx. Además, coordinó con el equipo la verificación de accesibilidad de los componentes desplegados, contribuyendo al cumplimiento de las metas técnicas del Sprint. <br><br> **AV2:** <br><br> **Romina Tuesta Marin:** Participó en la definición del objetivo del Sprint 2 y en la división de las historias seleccionadas en tareas con horas estimadas y responsables. Asimismo, registró los acuerdos de la retrospectiva del Sprint 1, como el uso de Conventional Commits y la revisión de los checks antes de integrar los Pull Requests. <br><br> **Eduardo Cossar:** Organizó las pantallas de la aplicación móvil siguiendo el recorrido del usuario, priorizando el ingreso, el monitoreo y las alertas. Además, compartió sus avances con el equipo para validar que ambos segmentos leyeran la información de la misma forma que en la aplicación web. <br><br> **Maria Fernanda Mostajo:** Contribuyó a la planificación de las tareas del backend según las necesidades de la aplicación móvil y del Edge API, priorizando el registro del etileno y su alerta para que los demás integrantes pudieran realizar pruebas con datos reales. Asimismo, realizó seguimiento a los compromisos asumidos. <br><br> **Joseph Manuel Chavez Viera:** Planificó el desarrollo del Edge API en coordinación con las tareas del firmware del dispositivo, acordando el formato de las lecturas. Asimismo, realizó seguimiento a las pruebas de reenvío de lecturas cuando se perdía la conexión. <br><br> **Juan Carlos Pastor Napa:** Planificó las actividades de despliegue del Sprint 2, coordinando con el equipo que cada componente se publicara después de la revisión e integración de sus Pull Requests. Además, verificó junto con sus compañeros el acceso a los componentes desplegados. | **AV1:** <br><br> La planificación y comunicación constante facilitaron la coordinación del equipo, permitiendo cumplir las actividades asignadas y mantener el avance del proyecto de acuerdo con los objetivos establecidos. <br><br> **TB1:** <br><br> La planificación de tareas, la comunicación constante y el seguimiento de responsabilidades permitieron organizar el trabajo del Sprint 1 de manera colaborativa. Esto facilitó la integración de los avances de cada integrante, la identificación de pendientes y la preparación de los entregables correspondientes a TB1. <br><br> **AV2:** <br><br> La división del Sprint en tareas con responsables y horas estimadas, junto con la aplicación de los acuerdos de la retrospectiva anterior, permitió organizar el trabajo de manera colaborativa. Esto facilitó el cumplimiento del objetivo del Sprint 2 y el cierre de los escenarios de etileno pendientes del Sprint 1. |
+| Trabaja en equipo para proporcionar liderazgo en forma conjunta | **AV1:** <br><br> **Romina Tuesta Marin:** Se distribuyeron responsabilidades entre los integrantes según sus habilidades, coordinando las actividades de análisis, diseño, desarrollo y documentación. Asimismo, se tomaron decisiones de manera conjunta y se realizó seguimiento al avance de cada tarea. <br><br> **Eduardo Cossar:** Participó activamente en la organización y distribución de las responsabilidades del equipo, apoyando en las actividades de análisis, diseño y documentación del proyecto. Asimismo, coordinó con los demás integrantes para revisar los avances. <br><br> **Maria Fernanda Mostajo:** Contribuyó al desarrollo del proyecto mediante la coordinación permanente con los integrantes del equipo, proponiendo alternativas ante los problemas encontrados y apoyando en la organización de las actividades pendientes. <br><br> **Joseph Manuel Chavez Viera:** Se distribuyeron responsabilidades entre los integrantes según sus habilidades, coordinando las actividades de análisis, diseño, desarrollo y documentación. Asimismo, se tomaron decisiones de manera conjunta y se realizó seguimiento al avance de cada tarea. Además tomé la gestión de la configuración y del código (6.1 y 6.1.2), el sprint backlog 1 (6.2.1.3) y la evidencia de ejecución (6.2.1.6). Lo coordiné con el equipo para los dos segmentos, propietarios y administradores de restaurantes y encargados de negocios de distribución de alimentos en fríos, dejando el mismo recorrido para los dos. Cuando Romina indicó que la landing ya estaba publicada y que el front lo seguía desplegando Juan Carlos, ajusté esa evidencia: quedó el enlace del back y el de la landing, y el del front pendiente para cambiarlo cuando nos lo pasen. <br><br> **Juan Carlos Pastor Napa:** Enriqueció las decisiones de arquitectura de software del proyecto, adaptando y ajustando el diseño propuesto según las necesidades del equipo y los requerimientos del curso. <br><br> **TB1:** <br><br> **Romina Tuesta Marin:** Lideró y coordinó las actividades relacionadas con el Landing Page y los componentes IoT de FreshSense, colaborando con los demás integrantes para integrar sus avances al proyecto. Asimismo, apoyó la toma de decisiones técnicas y la organización de los entregables del Sprint 1. <br><br> **Eduardo Cossar:** Participó en la coordinación de las actividades del Sprint 1, contribuyendo al desarrollo de las entrevistas de los segmentos objetivo y a la documentación de las evidencias de desarrollo, pruebas y despliegue. Asimismo, colaboró con el equipo para mantener la coherencia entre los avances realizados y los requerimientos del proyecto. <br><br> **Maria Fernanda Mostajo:** Colaboró en las actividades relacionadas con el monitoreo y las alertas de FreshSense, coordinando con los integrantes encargados de los distintos componentes de la solución. Asimismo, contribuyó a la revisión de avances y a la identificación de aspectos que requerían ajustes. <br><br> **Joseph Manuel Chavez Viera:** Asumió responsabilidades en la organización del Sprint Backlog y la documentación de las evidencias de ejecución. Coordinó con sus compañeros para integrar la información del Landing Page, Frontend y Backend, manteniendo la coherencia de las funcionalidades con los dos segmentos empresariales definidos. <br><br> **Juan Carlos Pastor Napa:** Contribuyó al liderazgo técnico del equipo mediante la preparación y configuración del entorno de despliegue de FreshSense en Google Cloud. Coordinó las actividades relacionadas con el Backend, Frontend y servidor Nginx, aportando soluciones técnicas para facilitar la publicación de los componentes. <br><br> **AV2:** <br><br> **Romina Tuesta Marin:** Lideró el aspecto del dispositivo IoT en el Sprint 2, integrando la lectura del gas etileno en el firmware del ESP32 y coordinando las pruebas con el hardware físico. Asimismo, preparó el Sprint Planning 2, la matriz de líderes y colaboradores y el Sprint Backlog 2, y coordinó con el equipo los escenarios pendientes del Sprint 1. <br><br> **Eduardo Cossar:** Lideró el desarrollo de la primera versión de la aplicación móvil, coordinando con los responsables del backend las pantallas de monitoreo, alertas, vinculación del sensor por QR y ajuste de stock. Asimismo, cuidó que la aplicación usara los mismos servicios que la aplicación web. <br><br> **Maria Fernanda Mostajo:** Lideró las actividades del backend relacionadas con la ingesta y las alertas, incorporando el registro del gas etileno y la alerta por nivel alto de etileno. Asimismo, coordinó con los integrantes de la aplicación móvil y del Edge API el formato de los datos intercambiados. <br><br> **Joseph Manuel Chavez Viera:** Lideró la primera versión del Edge API, encargada de recibir las lecturas del dispositivo en la red local y reenviarlas al backend ante cortes de conexión. Asimismo, coordinó con sus compañeros la vinculación del dispositivo con la cuenta del usuario. <br><br> **Juan Carlos Pastor Napa:** Contribuyó al liderazgo técnico del equipo mediante el despliegue de la nueva versión del backend, la preparación del Edge API para la red del local y la generación del instalable de la aplicación móvil. Además, apoyó en el desarrollo de las pantallas de preferencias de turno y ajuste de stock. <br><br> **TB2:** <br><br> **Romina Tuesta Marin:** Lideró el aspecto de monitoreo, alertas y reportes de la aplicación web en el Sprint 3, coordinando la visualización del etileno, el nombre del sensor en cada lectura y el ranking de productos más descartados. Asimismo, preparó el Sprint Planning 3, la matriz de líderes y colaboradores y el Sprint Backlog 3, e integró en la rama del frontend las mejoras de la aplicación web derivadas de las entrevistas de validación. <br><br> **Eduardo Cossar:** Lideró el aspecto de la Landing Page en el Sprint 3, coordinando la incorporación de imágenes y mensajes orientados a restaurantes y distribuidoras de alimentos en frío. Asimismo, apoyó en la vista de alertas de la aplicación web, ajustando su descripción y agregando la etiqueta de origen «Sensor» o «Inventario» en cada alerta. <br><br> **Maria Fernanda Mostajo:** Lideró el aspecto de la guía y la interfaz de la aplicación web en el Sprint 3, coordinando la guía de primer ingreso, el contraste de colores, las áreas táctiles y el menú desplegable para tablets. Asimismo, cuidó que la experiencia fuera clara para el personal nuevo de ambos segmentos. <br><br> **Joseph Manuel Chavez Viera:** Lideró el aspecto del inventario y la búsqueda de la aplicación web en el Sprint 3, coordinando los filtros combinados, las etiquetas de productos por vencer, la búsqueda global y el acceso a las alertas de cada producto. Asimismo, coordinó con sus compañeros que las mejoras respondieran a los problemas identificados en la evaluación heurística. <br><br> **Juan Carlos Pastor Napa:** Lideró el aspecto del despliegue en el Sprint 3, coordinando la publicación de la aplicación web y de la Landing Page, así como el retiro de los workflows que ya no se utilizaban. Además, apoyó en la redacción de los Acceptance Tests con tres escenarios por historia. | **AV1:** <br><br> El trabajo colaborativo permitió aprovechar las habilidades de cada integrante, mantener una participación activa y avanzar de manera coordinada hacia los objetivos del proyecto. <br><br> **TB1:** <br><br> El liderazgo compartido permitió integrar los avances de desarrollo, pruebas, documentación y despliegue de FreshSense. La coordinación entre los responsables de cada componente facilitó la toma de decisiones conjuntas y contribuyó al cumplimiento de los objetivos establecidos para el Sprint 1. <br><br> **AV2:** <br><br> El liderazgo rotativo permitió que cada integrante se hiciera responsable de un componente de la solución: el dispositivo, el Edge API, el backend, la aplicación móvil y el despliegue. La coordinación entre estos responsables facilitó integrar por primera vez el recorrido completo de una lectura, desde el sensor hasta el celular del usuario, y contribuyó al cumplimiento de los objetivos del Sprint 2. <br><br> **TB2:** <br><br> La rotación del liderazgo permitió que cada integrante asumiera un aspecto distinto al del Sprint anterior: la Landing Page, el inventario y la búsqueda, la guía y la interfaz, el monitoreo con sus alertas y reportes, y el despliegue. La coordinación entre estos responsables facilitó atender los hallazgos de la validación en la aplicación web y en la Landing Page de manera consistente y contribuyó al cumplimiento de los objetivos del Sprint 3, último Sprint del proyecto. |
+| Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos | **AV1:** <br><br> **Romina Tuesta Marin:** Se establecieron objetivos y tareas para cada integrante, organizando las actividades de acuerdo con las prioridades del proyecto. Se mantuvo una comunicación constante para resolver dudas, compartir avances y realizar ajustes cuando fue necesario. <br><br> **Eduardo Cossar:** Colaboró en la definición de las tareas y metas del equipo, organizando sus actividades de acuerdo con las prioridades establecidas. Además, mantuvo una comunicación constante con los integrantes para compartir avances. <br><br> **Maria Fernanda Mostajo:** Participó en la planificación de las actividades del equipo, definiendo tiempos de trabajo y priorizando las tareas necesarias para cada etapa del proyecto. Asimismo, promovió el intercambio de ideas entre los integrantes y realizó seguimiento a los compromisos asumidos. <br><br> **Joseph Manuel Chavez Viera:** Se establecieron objetivos y tareas para cada integrante, organizando las actividades de acuerdo con las prioridades del proyecto. Se mantuvo una comunicación constante para resolver dudas, compartir avances y realizar ajustes cuando fue necesario. Además organicé las 11 historias del sprint 1 y armé la evidencia con las capturas del recorrido, el Swagger del back y la landing. Fui cerrando esa parte con lo que el equipo ya tenía definido y dejé anotado el enlace del front para reemplazarlo apenas nos lo entreguen. <br><br> **Juan Carlos Pastor Napa:** Enriqueció la planificación de tareas relacionadas con el diseño de la solución, manteniendo comunicación constante con el equipo para ajustar el trabajo según los avances. <br><br> **TB1:** <br><br> **Romina Tuesta Marin:** Participó en la planificación de las actividades correspondientes al Landing Page y a los componentes IoT, estableciendo prioridades y coordinando los avances con el equipo. Asimismo, mantuvo una comunicación activa para identificar tareas pendientes y contribuir al cumplimiento de las metas del Sprint 1. <br><br> **Eduardo Cossar:** Organizó sus actividades de acuerdo con las responsabilidades asignadas, priorizando la realización de entrevistas y la elaboración de evidencias para el informe. Además, mantuvo comunicación con sus compañeros para verificar la información disponible y coordinar los aspectos pendientes antes de la entrega TB1. <br><br> **Maria Fernanda Mostajo:** Contribuyó a la organización y seguimiento de las tareas de monitoreo y alertas, participando en la coordinación de los avances y en la revisión de las funcionalidades consideradas dentro del Sprint. Asimismo, promovió el intercambio de información para mantener el trabajo alineado con los objetivos del equipo. <br><br> **Joseph Manuel Chavez Viera:** Organizó las 11 historias seleccionadas para el Sprint 1 y contribuyó al seguimiento de sus avances mediante el Sprint Backlog. Asimismo, recopiló y actualizó la documentación de ejecución, incorporando las evidencias disponibles y coordinando con los responsables de cada componente para completar la información pendiente. <br><br> **Juan Carlos Pastor Napa:** Planificó las actividades técnicas necesarias para el despliegue de la solución, incluyendo la preparación del servidor, la transferencia de archivos ejecutables y la configuración de Nginx. Además, coordinó con el equipo la verificación de accesibilidad de los componentes desplegados, contribuyendo al cumplimiento de las metas técnicas del Sprint. <br><br> **AV2:** <br><br> **Romina Tuesta Marin:** Participó en la definición del objetivo del Sprint 2 y en la división de las historias seleccionadas en tareas con horas estimadas y responsables. Asimismo, registró los acuerdos de la retrospectiva del Sprint 1, como el uso de Conventional Commits y la revisión de los checks antes de integrar los Pull Requests. <br><br> **Eduardo Cossar:** Organizó las pantallas de la aplicación móvil siguiendo el recorrido del usuario, priorizando el ingreso, el monitoreo y las alertas. Además, compartió sus avances con el equipo para validar que ambos segmentos leyeran la información de la misma forma que en la aplicación web. <br><br> **Maria Fernanda Mostajo:** Contribuyó a la planificación de las tareas del backend según las necesidades de la aplicación móvil y del Edge API, priorizando el registro del etileno y su alerta para que los demás integrantes pudieran realizar pruebas con datos reales. Asimismo, realizó seguimiento a los compromisos asumidos. <br><br> **Joseph Manuel Chavez Viera:** Planificó el desarrollo del Edge API en coordinación con las tareas del firmware del dispositivo, acordando el formato de las lecturas. Asimismo, realizó seguimiento a las pruebas de reenvío de lecturas cuando se perdía la conexión. <br><br> **Juan Carlos Pastor Napa:** Planificó las actividades de despliegue del Sprint 2, coordinando con el equipo que cada componente se publicara después de la revisión e integración de sus Pull Requests. Además, verificó junto con sus compañeros el acceso a los componentes desplegados. <br><br> **TB2:** <br><br> **Romina Tuesta Marin:** Participó en la definición del objetivo del Sprint 3 y en la selección de las historias según el orden del Product Backlog, priorizando las que podían resolverse sin modificar el backend. Asimismo, registró los acuerdos de la retrospectiva del Sprint 2, como no modificar el backend y cerrar cada tarea solo con evidencia en el entorno desplegado, y organizó los commits del frontend por historia siguiendo Conventional Commits. <br><br> **Eduardo Cossar:** Organizó las actividades de la Landing Page a partir de las propuestas de la evaluación heurística, priorizando los cambios señalados por los entrevistados de ambos segmentos. Además, compartió sus avances con el equipo para validar que los mensajes de la landing coincidieran con las funcionalidades de la aplicación. <br><br> **Maria Fernanda Mostajo:** Contribuyó a la planificación de las tareas de la guía de primer ingreso y de la interfaz para tablets, priorizando los cambios que facilitaran el uso de la aplicación en la cocina o el almacén. Asimismo, realizó seguimiento a los compromisos asumidos. <br><br> **Joseph Manuel Chavez Viera:** Planificó las tareas de la aplicación web en función de los problemas identificados en la validación, acordando con el equipo qué mejoras podían implementarse con los datos que el API ya entregaba. Asimismo, realizó seguimiento a la verificación de los filtros y de la búsqueda global. <br><br> **Juan Carlos Pastor Napa:** Planificó las actividades de despliegue del Sprint 3, coordinando que cada producto se publicara después de la revisión de sus Pull Requests. Además, verificó junto con sus compañeros que la aplicación web y la Landing Page apuntaran a los servicios vigentes. | **AV1:** <br><br> La planificación y comunicación constante facilitaron la coordinación del equipo, permitiendo cumplir las actividades asignadas y mantener el avance del proyecto de acuerdo con los objetivos establecidos. <br><br> **TB1:** <br><br> La planificación de tareas, la comunicación constante y el seguimiento de responsabilidades permitieron organizar el trabajo del Sprint 1 de manera colaborativa. Esto facilitó la integración de los avances de cada integrante, la identificación de pendientes y la preparación de los entregables correspondientes a TB1. <br><br> **AV2:** <br><br> La división del Sprint en tareas con responsables y horas estimadas, junto con la aplicación de los acuerdos de la retrospectiva anterior, permitió organizar el trabajo de manera colaborativa. Esto facilitó el cumplimiento del objetivo del Sprint 2 y el cierre de los escenarios de etileno pendientes del Sprint 1. <br><br> **TB2:** <br><br> La planificación de un Sprint enfocado en la aplicación web y la Landing Page, junto con la aplicación de los acuerdos de la retrospectiva anterior, permitió organizar el trabajo de manera colaborativa y realista. Esto facilitó atender los problemas identificados en las entrevistas de validación y cerrar el proyecto con una solución más clara y fácil de usar para los dos segmentos. |
 
 
 
@@ -208,7 +234,7 @@ del ABET – EAC - Student Outcome 5.
 ## Capítulo I: Introducción
 
 
-### 1.1. Startup Profilee
+### 1.1. Startup Profile
 
 ### 1.1.1. Descripción de la Startup
 
@@ -1116,8 +1142,8 @@ Las historias están escritas para los dos segmentos del proyecto: propietarios 
 | **US11** | Modificación manual de stock e insumos | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero corregir las cantidades después del conteo, para que el sistema coincida con lo que hay en la cámara. | **Escenario 1: Actualización de existencias**<br>Dado que el supervisor ajusta las unidades restantes de un insumo<br>Cuando guarde la modificación<br>Entonces el stock disponible queda con la nueva cantidad y se genera el registro de auditoría.<br><br>**Escenario 2: Auditoría del ajuste**<br>Dado que el ajuste se guardó<br>Cuando un auditor consulte ese insumo<br>Entonces ve usuario, fecha, cantidad anterior y cantidad nueva.<br><br>**Escenario 3: Cantidad no válida**<br>Dado que el supervisor ingresa una cantidad negativa o un valor no numérico<br>Cuando intente guardar<br>Entonces el stock no cambia y se indica que la cantidad no es válida. | **EP04** (Gestión de Inventario) |
 | **US12** | Reporte semanal de mermas y desperdicios | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero recibir el reporte de lo descartado en la semana, para ver cuánto se perdió. | **Escenario 1: Emisión de reporte de mermas**<br>Dado que se cumple el ciclo semanal o mensual configurado<br>Cuando el servidor consolide las bajas y los descartes<br>Entonces envía el resumen al correo de administración y lo publica en el panel.<br><br>**Escenario 2: Consulta en el panel**<br>Dado que el resumen del periodo ya fue consolidado<br>Cuando el gerente lo abra en el panel antes de revisar el correo<br>Entonces ve el mismo volumen de mermas y el mismo costo del periodo.<br><br>**Escenario 3: Periodo sin mermas**<br>Dado que en el ciclo no hubo descartes ni bajas<br>Cuando se genere el reporte<br>Entonces el resumen indica cero mermas y no agrega pérdidas. | **EP04** (Gestión de Inventario) |
 | **US13** | Estandarización de recetas y fichas técnicas | Como propietario o administrador de un restaurante, quiero armar la ficha del platillo con sus insumos, para descontar lo que sale en cocina y usar primero lo que está por vencer. | **Escenario 1: Prioridad de insumos en alerta**<br>Dado que existen insumos en alerta amarilla<br>Cuando el chef consulte el módulo de recetas<br>Entonces el sistema sugiere primero los platillos que usan esos insumos.<br><br>**Escenario 2: Descuento por ficha técnica**<br>Dado que el platillo tiene una ficha con insumos y cantidades<br>Cuando el chef confirme la preparación<br>Entonces el inventario descuenta las cantidades indicadas en la ficha.<br><br>**Escenario 3: Stock insuficiente**<br>Dado que un insumo de la ficha no alcanza para la preparación<br>Cuando el chef intente confirmarla<br>Entonces no se descuenta ningún insumo de esa preparación y se indica el faltante. | **EP05** (Recetas Personalizadas) |
-| **US14** | Filtrado avanzado de insumos y lotes | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero filtrar por cámara, vencimiento, lote o categoría, para ubicar lo que tengo que mover. | **Escenario 1: Aplicación de filtros combinados**<br>Dado que el usuario selecciona «Cámara 1», «Vegetales» y vencimiento menor a 3 días<br>Cuando ejecute la búsqueda<br>Entonces solo aparecen los insumos que cumplen las tres condiciones.<br><br>**Escenario 2: Quitar un filtro**<br>Dado que la lista está filtrada por cámara, categoría y vencimiento<br>Cuando el usuario quite el filtro de categoría<br>Entonces la lista se actualiza con los insumos que siguen cumpliendo los filtros restantes.<br><br>**Escenario 3: Sin coincidencias**<br>Dado que ningún insumo cumple la combinación elegida<br>Cuando ejecute la búsqueda<br>Entonces la pantalla muestra un resultado vacío y no el inventario completo. | **EP05** (Recetas Personalizadas) |
-| **US15** | Onboarding comercial e inducción de personal | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero dejar un tutorial para el personal nuevo, para que sepa registrar una merma y leer una alerta. | **Escenario 1: Primer ingreso**<br>Dado que un colaborador inicia sesión por primera vez<br>Cuando se abra la pantalla principal<br>Entonces aparece una guía paso a paso sobre el registro de mermas y la lectura de alertas.<br><br>**Escenario 2: Retomar la guía**<br>Dado que el colaborador omitió la guía en el primer ingreso<br>Cuando elija volver a verla desde su perfil<br>Entonces la guía se abre en el primer paso, sin borrar su avance operativo.<br><br>**Escenario 3: Ingreso posterior**<br>Dado que el colaborador ya completó u omitió la guía<br>Cuando vuelva a iniciar sesión<br>Entonces entra directo al panel y la guía no bloquea la pantalla. | **EP06** (UX y Accesibilidad) |
+| **US14** | Filtrado avanzado de insumos y lotes | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero filtrar por categoría, vencimiento o nombre, para ubicar lo que tengo que mover. | **Escenario 1: Aplicación de filtros combinados**<br>Dado que el usuario selecciona «Vegetales» y vencimiento menor a 3 días<br>Cuando ejecute la búsqueda<br>Entonces solo aparecen los insumos que cumplen las dos condiciones.<br><br>**Escenario 2: Quitar un filtro**<br>Dado que la lista está filtrada por categoría, vencimiento y nombre<br>Cuando el usuario quite el filtro de categoría<br>Entonces la lista se actualiza con los insumos que siguen cumpliendo los filtros restantes.<br><br>**Escenario 3: Sin coincidencias**<br>Dado que ningún insumo cumple la combinación elegida<br>Cuando ejecute la búsqueda<br>Entonces la pantalla muestra un resultado vacío y no el inventario completo. | **EP05** (Recetas Personalizadas) |
+| **US15** | Onboarding comercial e inducción de personal | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero dejar un tutorial para el personal nuevo, para que sepa leer el monitoreo, atender una alerta y corregir el stock. | **Escenario 1: Primer ingreso**<br>Dado que un usuario inicia sesión por primera vez<br>Cuando se abra la pantalla principal<br>Entonces aparece una guía paso a paso sobre el monitoreo, las alertas y el ajuste de stock.<br><br>**Escenario 2: Retomar la guía**<br>Dado que el usuario omitió la guía en el primer ingreso<br>Cuando elija volver a verla desde su perfil<br>Entonces la guía se abre en el primer paso, sin borrar su avance operativo.<br><br>**Escenario 3: Ingreso posterior**<br>Dado que el usuario ya completó u omitió la guía<br>Cuando vuelva a iniciar sesión<br>Entonces entra directo al panel y la guía no bloquea la pantalla. | **EP06** (UX y Accesibilidad) |
 | **US16** | Interfaz optimizada para entornos operativos | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero una pantalla clara en la tablet, para usarla en la cocina o en el almacén sin detenerme. | **Escenario 1: Lectura en planta**<br>Dado que el trabajador abre el tablero en la tablet de cocina o almacén<br>Cuando revise botones y alertas<br>Entonces distingue el estado de cada insumo por texto, color y contraste suficientes para esa pantalla.<br><br>**Escenario 2: Acción táctil**<br>Dado que el trabajador necesita atender una alerta o abrir un lote<br>Cuando pulse el control correspondiente<br>Entonces el área táctil responde en un solo toque, sin exigir precisión de puntero.<br><br>**Escenario 3: Contenido que no cabe**<br>Dado que el nombre del insumo o el mensaje de alerta es más largo que el ancho disponible<br>Cuando se muestre en la tablet<br>Entonces el texto se ajusta sin tapar el semáforo ni el botón de acción. | **EP06** (UX y Accesibilidad) |
 | **US17** | Analítica avanzada de rotación e inventarios | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero ver cómo rota el stock, para comprar mejor y no llenar la cámara de más. | **Escenario 1: Acceso con plan activo**<br>Dado un usuario con plan Enterprise o B2B activo<br>Cuando abra el menú de analítica<br>Entonces ve gráficos de entradas, rotación y mermas del periodo.<br><br>**Escenario 2: Cambio de periodo**<br>Dado que el gerente está viendo la analítica del mes<br>Cuando seleccione otra semana u otro mes<br>Entonces los gráficos se recalculan solo con los movimientos de ese periodo.<br><br>**Escenario 3: Plan sin analítica avanzada**<br>Dado un usuario cuyo plan no incluye analítica Enterprise<br>Cuando intente abrir ese menú<br>Entonces no ve los gráficos comparativos y se informa que la función corresponde a otro plan. | **EP07** (Suscripción Premium) |
 | **US18** | Panel de impacto financiero de mermas rescatadas | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero ver cuánto dinero se salvó al usar o vender el producto antes del vencimiento, para saber si el control está sirviendo. | **Escenario 1: Ahorro del periodo**<br>Dado que el sistema registró alimentos utilizados o vendidos antes de su vencimiento gracias a las alertas<br>Cuando el gerente consulte el panel financiero<br>Entonces ve la estimación en moneda local del valor rescatado.<br><br>**Escenario 2: Desglose del ahorro**<br>Dado que el periodo tiene rescates en más de una cámara o categoría<br>Cuando abra el detalle<br>Entonces el valor rescatado se muestra separado por categoría de insumo.<br><br>**Escenario 3: Periodo sin rescates**<br>Dado que no hubo insumos aprovechados por alerta en el periodo<br>Cuando consulte el panel financiero<br>Entonces el ahorro figura en cero. | **EP07** (Suscripción Premium) |
@@ -1134,14 +1160,14 @@ Las historias están escritas para los dos segmentos del proyecto: propietarios 
 | **US29** | Historial de mermas e inventario exportable | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero descargar el historial de mermas en Excel o CSV, para pasarlo a contabilidad. | **Escenario 1: Exportación del rango**<br>Dado que el usuario define un rango de fechas y una sucursal<br>Cuando presione «Exportar historial comercial»<br>Entonces descarga un CSV o Excel con lotes, cantidades, causas y costos de ese rango.<br><br>**Escenario 2: Contenido del archivo**<br>Dado que en el rango hay ingresos, consumos y descartes<br>Cuando abra el archivo descargado<br>Entonces cada movimiento incluye fecha, sucursal, lote, acción y costo.<br><br>**Escenario 3: Rango sin movimientos**<br>Dado que la sucursal no tiene movimientos en las fechas elegidas<br>Cuando intente exportar<br>Entonces no descarga un archivo con filas de movimiento e informa que no hay datos en ese rango. | **EP11** (Gestión Avanzada) |
 | **US30** | Algoritmo de sugerencias de reposición de stock | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero una sugerencia de cuánto reponer según lo consumido, para no comprar de más. | **Escenario 1: Orden sugerida**<br>Dado el historial de los últimos 30 días de la sucursal<br>Cuando el encargado prepare la orden de compra<br>Entonces la plataforma recomienda cantidades de reposición para los insumos con historial suficiente.<br><br>**Escenario 2: Ajuste de la sugerencia**<br>Dado que el sistema recomendó una cantidad<br>Cuando el comprador la modifique antes de usar la orden<br>Entonces la orden conserva la cantidad editada y deja visible la cantidad que había sugerido el sistema.<br><br>**Escenario 3: Historial insuficiente**<br>Dado que un insumo no tiene consumo suficiente en los últimos 30 días<br>Cuando se prepare la sugerencia<br>Entonces ese insumo no recibe una cantidad recomendada y se indica que falta historial. | **EP11** (Gestión Avanzada) |
 | **US31** | Vinculación y calibración de sensores de cámaras | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero vincular el sensor leyendo su QR y guardar el límite de temperatura de esa cámara. | **Escenario 1: Vinculación QR exitosa**<br>Dado que el supervisor abre el módulo de hardware<br>Cuando escanee el QR del sensor de la cámara de congelación e indique el umbral<br>Entonces el sensor queda asociado a esa zona y calibrado con la temperatura límite definida.<br><br>**Escenario 2: Umbral distinto por tipo de cámara**<br>Dado que una sede tiene cámara de congelación y vitrina de refrigeración<br>Cuando el supervisor calibre cada sensor con su propio límite<br>Entonces cada zona conserva su umbral y no hereda el de la otra.<br><br>**Escenario 3: QR inválido o ya usado**<br>Dado que el código no corresponde a un sensor FreshSense o ya está vinculado a otra zona<br>Cuando el supervisor intente asociarlo<br>Entonces el sistema no lo vincula e indica el motivo. | **EP02** (Monitoreo IoT) |
-| **US32** | Modo de mantenimiento de equipos fríos | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero pausar las alarmas de una cámara mientras se limpia o se repara. | **Escenario 1: Pausa de alertas de la cámara**<br>Dado que el técnico activa el modo mantenimiento en la Cámara 2 por 60 minutos<br>Cuando confirme la pausa<br>Entonces el sistema suspende las alertas de puerta abierta o alza de temperatura solo en esa cámara.<br><br>**Escenario 2: Fin del tiempo programado**<br>Dado que el modo mantenimiento de la Cámara 2 está activo<br>Cuando se cumplan los 60 minutos<br>Entonces las alertas de esa cámara vuelven a evaluarse solas.<br><br>**Escenario 3: Activación inválida**<br>Dado que el técnico no eligió una cámara o indicó una duración no permitida<br>Cuando confirme el modo mantenimiento<br>Entonces no se pausa ninguna alerta. | **EP03** (Alertas Inteligentes) |
+| **US32** | Modo de mantenimiento de equipos fríos | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero pausar las alarmas de una cámara mientras se limpia o se repara. | **Escenario 1: Pausa de alertas de la cámara**<br>Dado que el técnico activa el modo mantenimiento en la Cámara 2 por 60 minutos<br>Cuando confirme la pausa<br>Entonces el dispositivo de esa cámara suspende sus alarmas locales (buzzer, LED y ventilador) y los dispositivos de las demás cámaras siguen avisando.<br><br>**Escenario 2: Fin del tiempo programado**<br>Dado que el modo mantenimiento de la Cámara 2 está activo<br>Cuando se cumplan los 60 minutos<br>Entonces las alarmas locales de esa cámara vuelven a activarse solas.<br><br>**Escenario 3: Activación inválida**<br>Dado que el técnico no eligió una cámara o indicó una duración no permitida<br>Cuando confirme el modo mantenimiento<br>Entonces no se pausa ninguna alarma. | **EP03** (Alertas Inteligentes) |
 | **US33** | Gestión de múltiples áreas y cámaras frías | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero crear las zonas del local, como la cocina, la cámara de carnes o la vitrina, y que cada una use su regla de frío. | **Escenario 1: Zona con sensor**<br>Dado que el usuario crea la zona «Vitrinas lácteos»<br>Cuando vincule un sensor a esa zona<br>Entonces los productos almacenados allí usan las reglas de frío de ese exhibidor.<br><br>**Escenario 2: Cambio de zona de un producto**<br>Dado que un producto pasa de «Vitrinas lácteos» a otra cámara con otras reglas<br>Cuando se confirme el traslado<br>Entonces el producto queda evaluado con las reglas de la cámara de destino.<br><br>**Escenario 3: Zona duplicada o sin nombre**<br>Dado que el nombre de la zona está vacío o ya existe en la sede<br>Cuando intente crearla<br>Entonces no se agrega la zona y los sensores siguen en sus zonas actuales. | **EP11** (Gestión Avanzada) |
 | **US34** | Registro de causas corporativas de merma | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero anotar por qué se dio de baja un lote: falla de frío, vencimiento, contaminación o el proveedor. | **Escenario 1: Causa obligatoria**<br>Dado que un empleado da de baja un lote<br>Cuando la aplicación solicite el motivo<br>Entonces guarda una causa válida, como falla de frío, caducidad, contaminación cruzada o mal estado de proveedor.<br><br>**Escenario 2: Causa disponible para auditoría**<br>Dado que la baja quedó con una causa<br>Cuando el auditor abra los gráficos del periodo<br>Entonces esa baja aparece agrupada por el motivo registrado.<br><br>**Escenario 3: Baja sin causa**<br>Dado que el empleado no selecciona un motivo<br>Cuando confirme el descarte<br>Entonces el lote no se da de baja. | **EP04** (Gestión de Inventario) |
 | **US35** | Recuperación corporativa de contraseña | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero recuperar mi clave por el correo del local cuando no pueda entrar. | **Escenario 1: Envío del enlace**<br>Dado que el usuario solicita recuperar la clave con su correo corporativo registrado<br>Cuando presione «Enviar enlace de recuperación»<br>Entonces recibe un enlace de un solo uso, con vencimiento, en ese correo.<br><br>**Escenario 2: Clave nueva**<br>Dado que el enlace está vigente y no fue usado<br>Cuando defina y confirme la nueva clave<br>Entonces puede ingresar con la clave nueva y el enlace queda inutilizado.<br><br>**Escenario 3: Enlace vencido o ya usado**<br>Dado que el enlace expiró o ya se utilizó<br>Cuando intente definir otra clave con ese mismo enlace<br>Entonces la clave no cambia. | **EP12** (Core API) |
 | **US36** | Panel de administración de usuarios y roles B2B | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero cambiar el rol de un trabajador y quitarle el acceso si ya no está en el local. | **Escenario 1: Cambio de rol**<br>Dado un colaborador con rol «Cocinero»<br>Cuando el administrador lo actualice a «Jefe de cocina»<br>Entonces puede autorizar bajas de insumos y editar fichas técnicas desde ese momento.<br><br>**Escenario 2: Suspensión de acceso**<br>Dado un colaborador con acceso activo<br>Cuando el administrador suspenda su cuenta<br>Entonces no puede iniciar sesión ni operar el inventario de la sede.<br><br>**Escenario 3: Reducción de permisos**<br>Dado un jefe de cocina con permiso para autorizar bajas<br>Cuando el administrador lo regrese al rol «Cocinero»<br>Entonces deja de poder autorizar bajas y editar fichas desde la siguiente acción. | **EP12** (Core API) |
 | **US37** | Gestión de colaboradores de local/sucursal | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero invitar a mi personal para que vea el inventario de su sede y de su turno. | **Escenario 1: Aceptación de la invitación**<br>Dado que el gerente envía una invitación al correo del nuevo supervisor<br>Cuando el invitado acepte el enlace<br>Entonces accede al inventario de su turno y su sucursal.<br><br>**Escenario 2: Alcance de la sucursal**<br>Dado que el colaborador aceptó la invitación de una sede<br>Cuando consulte el inventario<br>Entonces solo opera sobre la sucursal asignada.<br><br>**Escenario 3: Invitación no vigente**<br>Dado que el enlace expiró o el correo ya tiene acceso vigente a esa sede<br>Cuando intente aceptarlo<br>Entonces no se crea otro acceso y se informa que la invitación no es válida. | **EP04** (Gestión de Inventario) |
 | **US38** | Descarga de facturación y comprobantes B2B | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero descargar el comprobante de la suscripción, para entregarlo a contabilidad. | **Escenario 1: Descarga del comprobante**<br>Dado que el cobro mensual de la suscripción corporativa ya fue procesado<br>Cuando el contador entre a «Facturación B2B»<br>Entonces descarga el comprobante en PDF y los datos fiscales.<br><br>**Escenario 2: Comprobante del periodo correcto**<br>Dado que existen cobros de varios meses<br>Cuando el contador elija un mes<br>Entonces descarga solo el comprobante de ese periodo.<br><br>**Escenario 3: Cobro aún no procesado**<br>Dado que el periodo seleccionado no tiene un cobro confirmado<br>Cuando intente descargarlo<br>Entonces no se genera un comprobante de ese mes. | **EP07** (Suscripción Premium) |
-| **US39** | Búsqueda global de inventario y lotes | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero buscar un insumo o un lote por nombre y ver en qué cámara está y cuándo vence. | **Escenario 1: Búsqueda de un insumo**<br>Dado que el usuario escribe «Lomo» en el buscador<br>Cuando el sistema procese el texto<br>Entonces muestra la cámara, la fecha de caducidad y los lotes asociados de su sucursal.<br><br>**Escenario 2: Sugerencias mientras escribe**<br>Dado que el usuario escribió al menos los caracteres mínimos de búsqueda<br>Cuando pause un instante sobre el buscador<br>Entonces aparecen sugerencias de insumos, lotes y recetas coincidentes antes de confirmar.<br><br>**Escenario 3: Sin resultados en la sucursal**<br>Dado que el texto no coincide con insumos, lotes ni recetas de su sede<br>Cuando ejecute la búsqueda<br>Entonces ve un resultado vacío y no registros de otra sucursal. | **EP06** (UX y Accesibilidad) |
+| **US39** | Búsqueda global de inventario y lotes | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero buscar un insumo por nombre y ver su categoría, su cantidad y cuándo vence. | **Escenario 1: Búsqueda de un insumo**<br>Dado que el usuario escribe «Lomo» en el buscador<br>Cuando el sistema procese el texto<br>Entonces muestra la categoría, la cantidad y la fecha de caducidad de los insumos que coinciden.<br><br>**Escenario 2: Sugerencias mientras escribe**<br>Dado que el usuario escribió al menos los caracteres mínimos de búsqueda<br>Cuando pause un instante sobre el buscador<br>Entonces aparecen sugerencias de insumos, recetas y alertas coincidentes antes de confirmar.<br><br>**Escenario 3: Sin resultados en la sucursal**<br>Dado que el texto no coincide con insumos, recetas ni alertas de su cuenta<br>Cuando ejecute la búsqueda<br>Entonces ve un resultado vacío y no registros de otras cuentas. | **EP06** (UX y Accesibilidad) |
 | **US40** | Evaluación de calidad de proveedores de insumos | Como propietario o administrador de un restaurante, o como encargado de un negocio de distribución de alimentos en fríos, quiero anotar si la mercadería de un proveedor se malogró antes de tiempo, para tener su historial. | **Escenario 1: Incidencia sobre un lote**<br>Dado que un lote de verduras se deteriora antes del tiempo previsto<br>Cuando el usuario registre la incidencia en la ficha de la compra<br>Entonces se actualiza la puntuación histórica de frescura de ese proveedor.<br><br>**Escenario 2: Historial del proveedor**<br>Dado que el proveedor ya tiene evaluaciones anteriores<br>Cuando el jefe de compras abra su ficha<br>Entonces ve las notas, los lotes afectados y la puntuación acumulada.<br><br>**Escenario 3: Evaluación sin lote**<br>Dado que la incidencia no está asociada a un lote recibido<br>Cuando intente guardarla<br>Entonces la puntuación del proveedor no cambia. | **EP05** (Recetas Personalizadas) |
 | **TS41** | API Ingesta de Sensores IoT B2B | Como desarrollador del backend, quiero guardar las lecturas de temperatura, humedad y etileno de las cámaras, para que los propietarios y administradores de restaurantes y los encargados de negocios de distribución de alimentos en fríos vean el estado en el panel. | **Escenario 1: Lectura aceptada**<br>Dado que un sensor autenticado envía temperatura, humedad y etileno<br>Cuando el backend valide su token<br>Entonces guarda la lectura y responde HTTP 201.<br><br>**Escenario 2: Lectura duplicada**<br>Dado que esa misma lectura ya fue almacenada con su identificador<br>Cuando el sensor la reenvíe<br>Entonces el backend no crea otro registro y responde que la lectura ya existe.<br><br>**Escenario 3: Token inválido**<br>Dado que la petición no trae un token válido del hardware<br>Cuando llegue al endpoint de ingesta<br>Entonces no guarda la lectura y responde HTTP 401. | **EP12** (Core API) |
 | **TS42** | Microservicio de Notificaciones de Emergencia | Como desarrollador del backend, quiero un servicio aparte que envíe la alerta de falla de frío por push, SMS o correo a los dos segmentos. | **Escenario 1: Alerta crítica despachada**<br>Dado un alza crítica de temperatura en una cámara<br>Cuando el microservicio reciba el evento<br>Entonces procesa la plantilla de emergencia y la entrega al proveedor de mensajería configurado.<br><br>**Escenario 2: Evento que no es de emergencia**<br>Dado un evento informativo que no es falla de frío<br>Cuando llegue al microservicio<br>Entonces no usa la plantilla de emergencia ni el canal de aviso crítico.<br><br>**Escenario 3: Proveedor no disponible**<br>Dado un evento crítico y una falla del proveedor de mensajería<br>Cuando el microservicio intente el despacho<br>Entonces deja el aviso en reintento y no lo marca como entregado. | **EP12** (Core API) |
@@ -1194,8 +1220,8 @@ El Product Backlog junta las 45 historias, ordenadas por prioridad. El esfuerzo 
 | **16** | **US37** | Gestión de colaboradores por local | Invitación y asignación de permisos a empleados del restaurante o tienda sobre el inventario. | **3** |
 | **17** | **US12** | Reporte semanal de mermas | Consolidado periódico que detalla el volumen y costo de insumos consumidos y descartados. | **3** |
 | **18** | **US13** | Fichas técnicas y rotación de insumos | Algoritmo que sugiere uso prioritario en recetas (Restaurantes) o salida FIFO (encargados de negocios de distribución de alimentos en fríos). | **5** |
-| **19** | **US14** | Filtrado avanzado de insumos y lotes | Búsqueda y filtrado por cámara fría, fecha de caducidad, lote o categoría de producto. | **3** |
-| **20** | **US39** | Búsqueda global de inventario y lotes | Barra de búsqueda centralizada para ubicar insumos, lotes y recetas con sugerencias en vivo. | **3** |
+| **19** | **US14** | Filtrado avanzado de insumos y lotes | Filtrado combinado por categoría, fecha de caducidad y nombre del producto. | **3** |
+| **20** | **US39** | Búsqueda global de inventario y lotes | Barra de búsqueda centralizada para ubicar insumos, recetas y alertas con sugerencias en vivo. | **3** |
 | **21** | **US15** | Onboarding comercial interactivo | Guía interactiva para capacitar al nuevo personal operativo en el uso del sistema. | **2** |
 | **22** | **US16** | Interfaz optimizada para operación | Optimización UX/UI con alto contraste para uso fluido en tablets de cocina y almacén. | **3** |
 | **23** | **TS44** | Pasarela de Pagos Recurrentes B2B | Integración de webhooks para cobros periódicos de planes corporativos (Stripe/PayPal). | **5** |
@@ -3639,6 +3665,8 @@ Una vez se realizaron los wireframes, usamos los Style Guidelines, para desarrol
 **Figura 12.** Mock-Up para el formulario y se incluye el footer
 ![FORM](Assets/MK_LP_FORM.PNG)
 
+La landing publicada, con el hero, los sectores, los beneficios, los planes y el video, está documentada en la sección 6.2.3.6.
+
 ## 5.4. Applications UX/UI Design
 
 En la sección de Applications UX/UI Design nos enfocamos en el diseño de la interfaz y la experiencia de usuario de la aplicación web de FreshSenser, donde incluimos una visualización funcional por cada parte del aplicativo con sus flujos de interacción completos. Se elaboraron wireframes en formato mobile que facilitan la disposición de las funciones de la plataforma a través de su dispositivo móvil frecuente, con elementos en pantallas que son la introducción al app, el login up, el sign up, el home o dashboard, el menú, el inventario de insumos, el detalle de cada insumo, el monitoreo de insumos, alertas, recetas, reportes, logros y soporte. En base a estos esquemas se diseñaron los mockups con alta fidelidad. En los siguientes sprints se muestra el desarrollo de cada vista de la app y cómo estas interactúan.
@@ -3659,7 +3687,7 @@ Para este apartado, el wireflow se diseñó para representar de forma detallada 
 
 ![alt text](Assets/FreshSense_Web_Applications_Wireflow_Diagrams.png)
 
-### 5.4.2. Applications Mock-ups
+### 5.4.3. Applications Mock-ups
 
 ![mockupapp1](Assets/mockupapp1.png)
 ![mockupapp2](Assets/mockupapp2.png)
@@ -3669,7 +3697,7 @@ Para este apartado, el wireflow se diseñó para representar de forma detallada 
 ![mockupapp6](Assets/mockupapp6.png)
 ![mockupapp7](Assets/mockupapp7.png)
 
-### 5.4.3. Applications User Flow Diagrams
+### 5.4.4. Applications User Flow Diagrams
 
 ![alt text](Assets/cuadritosFLOW.jpg)
 
@@ -4039,6 +4067,8 @@ Los mensajes de commit siguen **Conventional Commits** (detallado en la sección
 
 ### 6.1.4. Software Deployment Configuration
 
+> **Nota:** desde el Sprint 2 el backend y la aplicación web se publican en una máquina virtual de Oracle Cloud Infrastructure con Caddy como proxy inverso y HTTPS automático, en `https://137-131-253-18.sslip.io` (detalle en la sección 6.2.2.8). La configuración de Google Cloud descrita a continuación corresponde al despliegue del Sprint 1.
+
 En esta sección se describe la configuración con la que se publica cada producto de FreshSense. La Landing Page se publica en GitHub Pages. La aplicación web, el API y la base de datos se publican en una máquina virtual de Google Cloud, detrás de Nginx y con HTTPS. Así, el navegador y el dispositivo IoT se comunican con el sistema por un único dominio seguro.
 
 **Resumen de despliegue**
@@ -4115,7 +4145,7 @@ En el Sprint 1 se construyó el primer recorrido completo de la solución, el mi
 - **Landing Page** (HTML5, CSS3 y JavaScript), publicada en GitHub Pages, con la propuesta de valor, el formulario de demo y el acceso a la aplicación.
 - **Frontend Web Application** (Angular 20 con Angular Material), con registro, ingreso, monitoreo, alertas, inventario y dispositivos.
 - **Web Services** en Spring Boot: un monolito modular (puerto 8080) y dos microservicios, **alerts-service** (8083) y **recipes-service** (8082), cada uno con su propia base de datos MySQL. El recipes-service consume un servicio externo de inteligencia artificial (OpenAI) para generar recetas a partir de los insumos disponibles.
-- **Prototipo del dispositivo IoT simulado en Wokwi** (ESP32 + DHT22, firmware en C++), que junto con el **Edge API** envía las lecturas de temperatura y humedad al backend mediante `POST /api/edge/readings`. El prototipo físico se implementará en un Sprint posterior.
+- **Prototipo del dispositivo IoT simulado en Wokwi** (ESP32 + DHT22, firmware en C++), que junto con el **Edge API** envía las lecturas de temperatura y humedad al backend mediante `POST /api/edge/readings`. En el Sprint 2 este prototipo pasó a hardware físico (sección 6.2.2).
 
 La aplicación web, el API y la documentación en Swagger UI están desplegados en Google Cloud Compute Engine detrás de Nginx con HTTPS (sección 6.1.4).
 
@@ -4603,13 +4633,46 @@ Durante el Sprint 1, el equipo trabajó en la organización de GitHub `1ASI0572-
 
 **Repositorios del Sprint 1:**
 
+| Repositorio | Producto |
+|---|---|
+| [landing-page](https://github.com/1ASI0572-2620-8725/landing-page) | Landing Page |
+| [Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | Aplicación web (Angular) |
+| [BackEnd](https://github.com/1ASI0572-2620-8725/BackEnd) | API REST (Spring Boot) |
+| [Acceptance-Tests](https://github.com/1ASI0572-2620-8725/Acceptance-Tests) | Pruebas de aceptación (Gherkin) |
+
+**Insights del Sprint 1.** Contributors está filtrado del 31/08/2026 al 02/11/2026. Commits es la gráfica del último año: la actividad de este Sprint aparece en septiembre y octubre.
+
+#### landing-page
+
+![Contributors de landing-page en el Sprint 1](Assets/insights/sprint1/landing-page-contributors.png)
+
+![Commits de landing-page](Assets/insights/sprint1/landing-page-commits.png)
+
+#### Frontend
+
+![Contributors de Frontend en el Sprint 1](Assets/insights/sprint1/Frontend-contributors.png)
+
+![Commits de Frontend](Assets/insights/sprint1/Frontend-commits.png)
+
+#### BackEnd
+
+![Contributors de BackEnd en el Sprint 1](Assets/insights/sprint1/BackEnd-contributors.png)
+
+![Commits de BackEnd](Assets/insights/sprint1/BackEnd-commits.png)
+
+#### Acceptance-Tests
+
+![Contributors de Acceptance-Tests en el Sprint 1](Assets/insights/sprint1/Acceptance-Tests-contributors.png)
+
+![Commits de Acceptance-Tests](Assets/insights/sprint1/Acceptance-Tests-commits.png)
+
 ### 6.2.2. Sprint 2
 
 En el sprint 2 queremos que el propietario o administrador de un restaurante y el encargado de un negocio de distribución de alimentos en fríos puedan revisar sus cámaras desde el celular, vincular el sensor escaneando su QR y enterarse cuando el etileno sube. Para eso se construyó la primera versión de la aplicación móvil y del Edge API, y el backend empezó a leer y evaluar el gas etileno.
 
 #### 6.2.2.1. Sprint Planning 2
 
-El equipo FreshEat decidió que el segundo Sprint debía acercar FreshSense al lugar donde se trabaja: la cocina, el almacén y la cámara de frío. En el Sprint 1 la información llegaba al navegador y el dispositivo solo medía temperatura y humedad (DHT22). Para este Sprint se incluyó en el alcance la primera versión de la aplicación móvil, con ingreso, monitoreo, alertas, vinculación del sensor por QR y alta de insumos con la cámara del celular; la primera versión del Edge API, que recibe las lecturas del dispositivo en la red local, las valida y las reenvía al backend aunque se corte el internet por unos minutos; y la lectura del gas etileno en el firmware, en el Edge API y en el backend, que ahora guarda el valor y genera la alerta HIGH_ETHYLENE. Con este criterio se tomaron las historias 12 a 16 del Product Backlog y se completaron los escenarios de etileno que quedaron pendientes en US06, TS41 y US08.
+El equipo FreshEat decidió que el segundo Sprint debía acercar FreshSense al lugar donde se trabaja: la cocina, el almacén y la cámara de frío. En el Sprint 1 la información llegaba al navegador y el dispositivo solo medía temperatura y humedad (DHT22). Para este Sprint se incluyó en el alcance la primera versión de la aplicación móvil, con ingreso, monitoreo, alertas, vinculación del sensor por QR y ajuste del stock; la primera versión del Edge API, que recibe las lecturas del dispositivo en la red local, las valida y las reenvía al backend aunque se corte el internet por unos minutos; y la lectura del gas etileno en el firmware, en el Edge API y en el backend, que ahora guarda el valor y genera la alerta HIGH_ETHYLENE. Con este criterio se tomaron las historias US09, US31 y US11 del Product Backlog y se completaron los escenarios de etileno que quedaron pendientes en US06, TS41 y US08.
 
 | Sprint # | Sprint 2 |
 |---|---|
@@ -4622,9 +4685,9 @@ El equipo FreshEat decidió que el segundo Sprint debía acercar FreshSense al l
 | Previous Sprint Review Summary | En el Sprint 1 se publicaron la Landing Page en GitHub Pages, y la aplicación web y el API REST en Google Cloud con HTTPS. El API quedó documentado en Swagger con 39 operaciones. Se recorrió el flujo de registro, monitoreo con semáforo, alertas y vinculación del dispositivo. Quedaron pendientes tres puntos: el firmware solo se probó en simulación (Wokwi); el DHT22 no mide etileno, por lo que los escenarios de etileno de US06, TS41 y US08 no se pudieron probar; y el panel de la cuenta demo se veía vacío porque no recibía lecturas reales. |
 | Previous Sprint Retrospective Summary | Lo que funcionó: trabajar con GitFlow y Pull Requests permitió integrar el frontend y el backend sin conflictos grandes. Lo que se debe mejorar: algunos commits no siguieron Conventional Commits (por ejemplo, `first commit`) y no se revisaron los checks de GitHub antes de unir ramas. Acuerdos para el Sprint 2: todo commit sigue Conventional Commits, ningún Pull Request se une a `develop` con checks en rojo, y el dispositivo se prueba con hardware físico, no solo en Wokwi. |
 | **Sprint Goal & User Stories** | |
-| Sprint 2 Goal | Nuestro enfoque es proporcionar a los propietarios y administradores de restaurantes, así como a los encargados de negocios de distribución de alimentos en fríos, una aplicación móvil donde puedan iniciar sesión, ver el estado de sus cámaras con el semáforo, recibir las alertas según su turno, vincular un sensor escaneando su QR, registrar insumos o lotes con la cámara del celular y corregir el stock después del conteo; proporcionar a los desarrolladores del dispositivo un Edge API que reciba las lecturas en la red local y las reenvíe al backend; y proporcionar a los desarrolladores del backend la lectura, el almacenamiento y la evaluación del gas etileno.<br><br>Creemos que esto permite revisar las cámaras sin estar frente a una computadora, detectar antes que una fruta o verdura se está deteriorando gracias al etileno, y no perder lecturas cuando la conexión del local falla.<br><br>Esto se confirmará cuando un usuario inicie sesión en la aplicación móvil y vea el estado de su cámara con el color del semáforo; una lectura de etileno enviada por el dispositivo físico pase por el Edge API y aparezca en la aplicación móvil y en la web en menos de 10 segundos; una lectura de etileno por encima del umbral genere la alerta `HIGH_ETHYLENE` en la aplicación móvil; las lecturas tomadas durante un corte de internet lleguen al backend cuando vuelva la conexión; un sensor quede vinculado a su cámara escaneando su QR desde el celular; y las 5 historias del Sprint, junto con los escenarios de etileno pendientes, cumplan sus escenarios de aceptación en el entorno desplegado. |
-| Sprint 2 Velocity | 16 Story Points |
-| Sum of Story Points | 16 Story Points |
+| Sprint 2 Goal | Nuestro enfoque es proporcionar a los propietarios y administradores de restaurantes, así como a los encargados de negocios de distribución de alimentos en fríos, una aplicación móvil donde puedan iniciar sesión, ver el estado de sus cámaras con el semáforo, recibir las alertas según su turno, vincular un sensor escaneando su QR y corregir el stock después del conteo; proporcionar a los desarrolladores del dispositivo un Edge API que reciba las lecturas en la red local y las reenvíe al backend; y proporcionar a los desarrolladores del backend la lectura, el almacenamiento y la evaluación del gas etileno.<br><br>Creemos que esto permite revisar las cámaras sin estar frente a una computadora, detectar antes que una fruta o verdura se está deteriorando gracias al etileno, y no perder lecturas cuando la conexión del local falla.<br><br>Esto se confirmará cuando un usuario inicie sesión en la aplicación móvil y vea el estado de su cámara con el color del semáforo; una lectura de etileno enviada por el dispositivo físico pase por el Edge API y aparezca en la aplicación móvil y en la web en menos de 10 segundos; una lectura de etileno por encima del umbral genere la alerta `HIGH_ETHYLENE` en la aplicación móvil; las lecturas tomadas durante un corte de internet lleguen al backend cuando vuelva la conexión; un sensor quede vinculado a su cámara escaneando su QR desde el celular; y las 3 historias del Sprint, junto con los escenarios de etileno pendientes, cumplan sus escenarios de aceptación en el entorno desplegado. |
+| Sprint 2 Velocity | 8 Story Points |
+| Sum of Story Points | 8 Story Points |
 
 **User Stories incluidas en el Sprint 2**
 
@@ -4632,10 +4695,8 @@ El equipo FreshEat decidió que el segundo Sprint debía acercar FreshSense al l
 |:-:|---|---|:-:|---|
 | 1 | US09 | Preferencias de alertas por turno | 3 | Alertas en el celular según el turno del personal. |
 | 2 | US31 | Vinculación y calibración de sensores | 3 | Vinculación del sensor por QR desde la app y registro en el Edge API. |
-| 3 | US10 | Alta de insumos por lector de código/QR | 5 | Registro de insumos o lotes con la cámara del celular. |
-| 4 | US11 | Modificación manual de stock e insumos | 2 | Corrección del stock desde la app después del conteo. |
-| 5 | US37 | Gestión de colaboradores por local | 3 | Acceso del personal de la sede a la app con su propio usuario. |
-| | | **Total** | **16** | |
+| 3 | US11 | Modificación manual de stock e insumos | 2 | Corrección del stock desde la app después del conteo. |
+| | | **Total** | **8** | |
 
 **Escenarios pendientes del Sprint 1 que se cierran en este Sprint**
 
@@ -4645,11 +4706,11 @@ El equipo FreshEat decidió que el segundo Sprint debía acercar FreshSense al l
 | TS41 | API Ingesta de Sensores IoT B2B | Escenario 1: lectura con temperatura, humedad y etileno. | El backend valida y guarda `ethylenePpm` en cada lectura. |
 | US08 | Alertas preventivas de temperatura | Escenario 1 cuando el producto está en riesgo por etileno. | El backend compara el etileno con `maxEthylenePpm` y emite `HIGH_ETHYLENE`. |
 
-Estas historias ya se contaron en la velocidad del Sprint 1, por eso no suman puntos nuevos. La velocidad de 16 Story Points es menor que la del Sprint 1 porque buena parte de la capacidad del equipo se usó para crear dos productos nuevos, la aplicación móvil y el Edge API, y para integrar el sensor de etileno con el hardware físico. El detalle de las tareas está en el Sprint Backlog 2 (sección 6.2.2.3).
+Estas historias ya se contaron en la velocidad del Sprint 1, por eso no suman puntos nuevos. La velocidad de 8 Story Points es menor que la del Sprint 1 porque buena parte de la capacidad del equipo se usó para crear dos productos nuevos, la aplicación móvil y el Edge API, y para integrar el sensor de etileno con el hardware físico. El detalle de las tareas está en el Sprint Backlog 2 (sección 6.2.2.3).
 
 #### 6.2.2.2. Aspect Leaders and Collaborators
 
-Para el Sprint 2, el equipo organizó el trabajo en aspectos que siguen el camino de una lectura, desde el dispositivo hasta el celular del usuario: el dispositivo IoT, con la lectura del gas etileno en el firmware (US06); el Edge API, que recibe y reenvía las lecturas y registra el sensor vinculado (TS41, US31); el backend, con el almacenamiento del etileno, la alerta `HIGH_ETHYLENE`, las preferencias por turno, el inventario y los colaboradores (TS41, US08, US09, US10, US11, US37); la aplicación móvil, que presenta todo lo anterior al usuario (US09, US31, US10, US11, US37); y el despliegue de los productos. Cada aspecto tiene un líder (L), responsable de coordinarlo y asegurar su calidad, y colaboradores (C), que participan en su implementación. Esta distribución sirvió de base para asignar las tareas del Sprint Backlog 2.
+Para el Sprint 2, el equipo organizó el trabajo en aspectos que siguen el camino de una lectura, desde el dispositivo hasta el celular del usuario: el dispositivo IoT, con la lectura del gas etileno en el firmware (US06); el Edge API, que recibe y reenvía las lecturas y registra el sensor vinculado (TS41, US31); el backend, con el almacenamiento del etileno, la alerta `HIGH_ETHYLENE`, las preferencias por turno y el ajuste de stock (TS41, US08, US09, US11); la aplicación móvil, que presenta todo lo anterior al usuario (US09, US31, US11); y el despliegue de los productos. Cada aspecto tiene un líder (L), responsable de coordinarlo y asegurar su calidad, y colaboradores (C), que participan en su implementación. Esta distribución sirvió de base para asignar las tareas del Sprint Backlog 2.
 
 | Team Member (Last Name, First Name) | GitHub Username | IoT Device (Ethylene) | Edge API | Backend (Ingestion & Alerts) | Mobile App | Deployment |
 |---|---|---|---|---|---|---|
@@ -4661,13 +4722,13 @@ Para el Sprint 2, el equipo organizó el trabajo en aspectos que siguen el camin
 
 #### 6.2.2.3. Sprint Backlog 2
 
-Del Product Backlog se tomaron las historias 12 a 16. Suman 16 puntos. Igual que en el Sprint 1, el Sprint 2 no arma dos productos. Arma el mismo recorrido, ahora desde el celular, para propietarios y administradores de restaurantes y para encargados de negocios de distribución de alimentos en fríos:
+Del Product Backlog se tomaron las historias US09, US31 y US11. Suman 8 puntos. Igual que en el Sprint 1, el Sprint 2 no arma dos productos. Arma el mismo recorrido, ahora desde el celular, para propietarios y administradores de restaurantes y para encargados de negocios de distribución de alimentos en fríos:
 
-1. Entrar a la aplicación móvil con la misma cuenta de la web (TS43, ya implementada). Si el usuario es un colaborador, entra con la invitación de su sede (US37).
+1. Entrar a la aplicación móvil con la misma cuenta de la web (TS43, ya implementada).
 2. Vincular el sensor de la cámara escaneando su QR (US31). En el Edge API es `POST /api/edge/claim`.
 3. Recibir la lectura de temperatura, humedad y etileno, que pasa por el Edge API antes de llegar al backend (US06, TS41). En el API es `POST /api/edge/readings`.
 4. Ver esa lectura con color en la app y recibir la alerta según el turno (US08, US09).
-5. Registrar los insumos o lotes con la cámara del celular y corregir el stock tras el conteo (US10, US11).
+5. Corregir el stock desde el celular después del conteo (US11).
 
 En el restaurante, el etileno avisa que las frutas y verduras de la cámara de cocina se están madurando antes de tiempo. En la distribución, avisa que un lote de la cámara de mercadería debe salir primero.
 
@@ -4675,9 +4736,7 @@ En el restaurante, el etileno avisa que las frutas y verduras de la cámara de c
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | US09 | Preferencias de alertas por turno | 3 | Los dos segmentos |
 | 2 | US31 | Vinculación y calibración de sensores | 3 | Los dos segmentos |
-| 3 | US10 | Alta de insumos por lector de código/QR | 5 | Los dos segmentos |
-| 4 | US11 | Modificación manual de stock e insumos | 2 | Los dos segmentos |
-| 5 | US37 | Gestión de colaboradores por local | 3 | Los dos segmentos |
+| 3 | US11 | Modificación manual de stock e insumos | 2 | Los dos segmentos |
 
 El tablero del Sprint se gestionó en Trello: 
 
@@ -4701,15 +4760,11 @@ El tablero del Sprint se gestionó en Trello:
 | US09 | Preferencias de alertas por turno | T12 | Pantalla de preferencias de turno | Formulario en la app para configurar el horario y los canales. Si falta el horario o el canal, no se guarda y se señalan los datos que faltan. | 3 | Juan Carlos Pastor | Done |
 | US31 | Vinculación y calibración de sensores | T13 | Escaneo del QR del sensor | Leer el QR del dispositivo con la cámara del celular y enviarlo a `POST /api/edge/claim`. Si el QR no es de un sensor FreshSense o ya está vinculado a otra zona, no se vincula y se muestra el motivo. | 4 | Eduardo Cossar | Done |
 | US31 | Vinculación y calibración de sensores | T14 | Registro del dispositivo en el Edge API | Asociar el dispositivo a su zona y guardar la temperatura límite de esa cámara, sin heredar el umbral de otra zona. | 4 | Joseph Chavez | Done |
-| US10 | Alta de insumos por lector de código/QR | T15 | Escaneo de código de barras o QR | Leer el código del empaque y buscarlo en el catálogo. Si el código no existe, no se crea el insumo y se ofrece el alta manual. | 5 | Juan Carlos Pastor | Done |
-| US10 | Alta de insumos por lector de código/QR | T16 | Registro del insumo o lote | Guardar el insumo con su fecha de ingreso y categoría. Si ya existe en la sucursal, sumar la cantidad recibida al stock y registrar el nuevo ingreso. | 4 | Maria Fernanda Mostajo | Done |
-| US11 | Modificación manual de stock e insumos | T17 | Ajuste de stock en la app | Pantalla para cambiar la cantidad de un insumo después del conteo. Si la cantidad es negativa o no numérica, el stock no cambia. | 3 | Juan Carlos Pastor | Done |
-| US11 | Modificación manual de stock e insumos | T18 | Registro de auditoría del ajuste | Guardar usuario, fecha, cantidad anterior y cantidad nueva de cada ajuste. | 2 | Romina Tuesta | Done |
-| US37 | Gestión de colaboradores por local | T19 | Invitación de colaboradores | Endpoint que envía la invitación al correo y asigna la sede y el turno. Si el enlace expiró o el correo ya tiene acceso a esa sede, no se crea otro acceso. | 4 | Joseph Chavez | Done |
-| US37 | Gestión de colaboradores por local | T20 | Ingreso del colaborador en la app | Aceptar la invitación y ver solo el inventario de su sede y turno. | 3 | Eduardo Cossar | Done |
-| — | Despliegue | T21 | Despliegue del backend y del Edge API | Publicar la nueva versión del backend y dejar el Edge API listo para la red del local. | 4 | Juan Carlos Pastor | Done |
-| — | Despliegue | T22 | Versión instalable de la app móvil | Generar el instalable de la app y documentar cómo instalarlo. | 3 | Juan Carlos Pastor | Done |
-| | | | | **Total** | **85** | | |
+| US11 | Modificación manual de stock e insumos | T15 | Ajuste de stock en la app | Pantalla para cambiar la cantidad de un insumo después del conteo. Si la cantidad es negativa o no numérica, el stock no cambia. | 3 | Juan Carlos Pastor | Done |
+| US11 | Modificación manual de stock e insumos | T16 | Registro de auditoría del ajuste | Guardar usuario, fecha, cantidad anterior y cantidad nueva de cada ajuste. | 2 | Romina Tuesta | Done |
+| — | Despliegue | T17 | Despliegue del backend y del Edge API | Publicar la nueva versión del backend y dejar el Edge API listo para la red del local. | 4 | Juan Carlos Pastor | Done |
+| — | Despliegue | T18 | Versión instalable de la app móvil | Generar el instalable de la app y documentar cómo instalarlo. | 3 | Juan Carlos Pastor | Done |
+| | | | | **Total** | **69** | | |
 
 Una historia de esta lista se cierra cuando se cumplen sus tres escenarios. Los escenarios de etileno de US06, TS41 y US08 se prueban con el dispositivo físico. Si en la revisión falta uno, se deja anotado cuál y por qué no se pudo probar.
 #### 6.2.2.4. Development Evidence for Sprint Review
@@ -4765,7 +4820,7 @@ Los repositorios `landing-page` y `Acceptance-Tests` no registran commits en est
 
 #### 6.2.2.5. Testing Suite Evidence for Sprint Review
 
-En el Sprint 2 la evidencia de testing cubre dos frentes: (1) unitarios e integrales de Freshsense-EDGE y BackEnd sobre la ingesta con etileno, y (2) Acceptance Tests en Gherkin alineados al Sprint Backlog 2 (US06, TS41, US08, US09, US10, US11, US31, US37 y TS43).
+En el Sprint 2 la evidencia de testing cubre dos frentes: (1) unitarios e integrales de Freshsense-EDGE y BackEnd sobre la ingesta con etileno, y (2) Acceptance Tests en Gherkin alineados al Sprint Backlog 2 (US06, TS41, US08, US09, US11, US31 y TS43).
 
 ##### Unitarios e integrales — Freshsense-EDGE y BackEnd
 
@@ -4796,10 +4851,8 @@ Los escenarios están en `Assets/acceptance-sprint2/` como archivos `.feature` y
 | TS41 | API Ingesta de Sensores IoT B2B | 3 | `TS41_api_ingesta_sensores.feature` |
 | US08 | Alertas preventivas (temperatura y etileno) | 2 | `US08_alertas_preventivas.feature` |
 | US09 | Preferencias de alertas por turno | 2 | `US09_preferencias_alertas_turno.feature` |
-| US10 | Alta de insumos por código/QR | 2 | `US10_alta_insumos_codigo_qr.feature` |
 | US11 | Modificación manual de stock | 2 | `US11_modificacion_manual_stock.feature` |
 | US31 | Vinculación y calibración de sensores | 2 | `US31_vinculacion_calibracion_sensores.feature` |
-| US37 | Gestión de colaboradores por local | 2 | `US37_gestion_colaboradores.feature` |
 | TS43 | API Autenticación y RBAC B2B | 2 | `TS43_api_autenticacion_rbac.feature` |
 
 **US06 — Telemetría y monitoreo IoT**
@@ -4873,23 +4926,6 @@ Feature: US09 - Preferencias de alertas por turno
     Then el sistema no las aplica y senala los datos que faltan
 ```
 
-**US10 — Alta de insumos por código/QR**
-
-```gherkin
-Feature: US10 - Alta de insumos por lector de codigo de barras y QR
-
-  Scenario: Alta rapida por scanner
-    Given que el recepcionista escanea el codigo de un paquete
-    When la aplicacion lo identifica en el catalogo
-    Then registra el insumo, la fecha de ingreso y la categoria
-
-  Scenario: Codigo fuera de catalogo
-    Given que el codigo escaneado no existe en el catalogo
-    When la aplicacion lo procesa
-    Then no crea el insumo automaticamente
-    And ofrece completar el alta manual
-```
-
 **US11 — Modificación manual de stock**
 
 ```gherkin
@@ -4922,22 +4958,6 @@ Feature: US31 - Vinculacion y calibracion de sensores de camaras
     Given que el codigo no corresponde a un sensor FreshSense o ya esta vinculado
     When el supervisor intenta asociarlo
     Then el sistema no lo vincula e indica el motivo
-```
-
-**US37 — Gestión de colaboradores**
-
-```gherkin
-Feature: US37 - Gestion de colaboradores de local o sucursal
-
-  Scenario: Aceptacion de la invitacion
-    Given que el gerente envia una invitacion al correo del nuevo supervisor
-    When el invitado acepta el enlace
-    Then accede al inventario de su turno y su sucursal
-
-  Scenario: Alcance de la sucursal
-    Given que el colaborador acepto la invitacion de una sede
-    When consulta el inventario
-    Then solo opera sobre la sucursal asignada
 ```
 
 **TS43 — Autenticación y RBAC**
@@ -5078,11 +5098,9 @@ Las capturas en dispositivo físico de monitoreo y alertas se complementan con e
 
 **Video Explicativo**
 
-El video muestra el flujo completo del Sprint 2. El ESP32 mide temperatura, humedad y etileno. El Edge recibe la lectura, la clasifica en verde, amarillo o rojo y la reenvía al backend. El backend la guarda, y la aplicación web y la móvil la muestran con su semáforo y generan la alerta cuando la lectura sale del rango seguro.
+https://youtu.be/LCKnt06wxJ4
 
-Video Demostración Sprint 2 - FreshSense: [COMPLETAR: completar URL del video (YouTube o Drive)]
-
-El equipo completó el 100 % de las historias de usuario planificadas para este Sprint, cumpliendo con los criterios de aceptación establecidos. La telemetría y el monitoreo IoT (US06), la ingesta de sensores (TS41) y el semáforo de frescura (US07) pasaron de la simulación en Wokwi al prototipo físico con sensor de gas, y se implementó la vinculación de sensores con código de emparejamiento y umbrales por categoría (US31). En los próximos Sprints se trabajarán el alta de insumos por código QR (US10), la modificación manual de stock (US11), la gestión de colaboradores por local (US37) y la visualización del nivel de etileno en la aplicación web.
+Al cierre del Sprint 2 se cumplieron US09, US31 y US11, y los escenarios de etileno que estaban pendientes de US06 y TS41. La telemetría y el monitoreo IoT (US06), la ingesta de sensores (TS41) y el semáforo de frescura (US07) pasaron de la simulación en Wokwi al prototipo físico con sensor de gas, y se implementó la vinculación de sensores con código de emparejamiento y umbrales por categoría (US31). Queda para el Sprint 3 la visualización del nivel de etileno en la aplicación web (sección 6.2.3.1).
 
 #### 6.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -5281,6 +5299,457 @@ docker run -p 5000:5000 \
 **Embebido (ESP32)**
 
 El firmware se graba en el ESP32 desde Arduino IDE 2, con la placa *ESP32 Dev Module* y el monitor serie a 115200 baudios. Antes de grabarlo se configura en `FreshSenseNode.h` la red WiFi y la dirección del Edge (`READINGS_URL = http://<IP_PC>:5000/api/v1/sensor-readings`). El comportamiento se validó antes en la simulación de Wokwi (repositorio `repositorio-wokwi`).
+
+#### 6.2.2.9. Team Collaboration Insights during Sprint
+
+Durante el Sprint 2 el equipo trabajó en la organización de GitHub `1ASI0572-2620-8725`. Además de los repositorios del Sprint 1, se crearon cuatro repositorios nuevos: `Embebed-System` (firmware del ESP32), `repositorio-wokwi` (simulación), `Freshsense-EDGE` (Edge API) y `Mobile-App` (aplicación Flutter). Cada integrante trabajó en ramas `feature/*` y las integró mediante Pull Requests revisados por al menos un compañero.
+
+| Repositorio | Producto | 
+|---|---|---|
+| [Embebed-System](https://github.com/1ASI0572-2620-8725/Embebed-System) | Firmware del ESP32 | 
+| [repositorio-wokwi](https://github.com/1ASI0572-2620-8725/repositorio-wokwi) | Simulación del dispositivo | 
+| [Freshsense-EDGE](https://github.com/1ASI0572-2620-8725/Freshsense-EDGE) | Edge API | 
+| [BackEnd](https://github.com/1ASI0572-2620-8725/BackEnd) | API REST | 
+| [Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | Aplicación web | 
+| [Mobile-App](https://github.com/1ASI0572-2620-8725/Mobile-App) | Aplicación móvil |
+
+**Insights del Sprint 2 (03/11/2026 – 14/11/2026).** Contributors está filtrado a ese periodo. Commits es la gráfica del último año; la barra de noviembre corresponde a este Sprint. `landing-page` y `Acceptance-Tests` no registran commits en estas fechas.
+
+#### Embebed-System
+
+![Contributors de Embebed-System en el Sprint 2](Assets/insights/sprint2/Embebed-System-contributors.png)
+
+![Commits de Embebed-System](Assets/insights/sprint2/Embebed-System-commits.png)
+
+#### repositorio-wokwi
+
+![Contributors de repositorio-wokwi en el Sprint 2](Assets/insights/sprint2/repositorio-wokwi-contributors.png)
+
+![Commits de repositorio-wokwi](Assets/insights/sprint2/repositorio-wokwi-commits.png)
+
+#### Freshsense-EDGE
+
+![Contributors de Freshsense-EDGE en el Sprint 2](Assets/insights/sprint2/Freshsense-EDGE-contributors.png)
+
+![Commits de Freshsense-EDGE](Assets/insights/sprint2/Freshsense-EDGE-commits.png)
+
+#### BackEnd
+
+![Contributors de BackEnd en el Sprint 2](Assets/insights/sprint2/BackEnd-contributors.png)
+
+![Commits de BackEnd](Assets/insights/sprint2/BackEnd-commits.png)
+
+#### Frontend
+
+![Contributors de Frontend en el Sprint 2](Assets/insights/sprint2/Frontend-contributors.png)
+
+![Commits de Frontend](Assets/insights/sprint2/Frontend-commits.png)
+
+#### Mobile-App
+
+![Contributors de Mobile-App en el Sprint 2](Assets/insights/sprint2/Mobile-App-contributors.png)
+
+![Commits de Mobile-App](Assets/insights/sprint2/Mobile-App-commits.png)
+
+### 6.2.3. Sprint 3
+
+El sprint 3 es el último Sprint del proyecto. En él queremos que el propietario o administrador de un restaurante y el encargado de un negocio de distribución de alimentos en fríos usen la aplicación web de FreshSense con comodidad en la tablet de la cocina o del almacén, encuentren rápido lo que vence, y que el personal nuevo aprenda a usarla sin ayuda. Al cerrar el Sprint 2 el backend ya cubría los servicios que usan la web, la app móvil y el Edge, por lo que el equipo decidió no modificarlo más y dedicar este Sprint a la aplicación web y a la Landing Page, atendiendo los hallazgos de las entrevistas de validación (sección 6.3.3).
+
+#### 6.2.3.1. Sprint Planning 3
+
+El equipo FreshEat decidió que el tercer Sprint debía mejorar lo que el usuario ve y toca, sin agregar servicios nuevos. Las entrevistas de validación señalaron que los productos por vencer no destacan (problema 2), que no hay acceso a las alertas desde el inventario (problema 3), que los reportes no muestran lo que más se descarta (problema 4), que no se identifica de qué sensor viene cada lectura (problema 6), que cuesta encontrar productos (problema 7), que el texto de la vista de alertas no coincide con lo que muestra (problema 8) y que la landing no muestra a restaurantes ni a distribuidoras (problemas 1 y 5). Por eso se tomaron historias que se resuelven en la aplicación web: la interfaz para tablets (US16), los filtros (US14), la búsqueda global (US39) y la guía para el personal nuevo (US15).
+
+Como el backend no cambia, en el refinamiento del backlog se ajustó el alcance de estas historias a los datos que el API ya entrega (nombre, categoría, cantidad y vencimiento del producto, y nombre del dispositivo). Los filtros y la búsqueda trabajan sobre esos campos. Los escenarios de US14, US15 y US39 se actualizaron en la sección 3.1.
+
+| Sprint # | Sprint 3 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | 20/11/2026 |
+| Time | 16:00 |
+| Location | Reunión virtual vía Discord |
+| Prepared By | Romina Tuesta Marin |
+| Attendees (to planning meeting) | Chavez Viera Joseph Manuel / Juan Carlos Pastor Napa / Mostajo Orosco Maria Fernanda / Cossar Sanchez Eduardo Jose / Tuesta Marin Romina Alejandra |
+| Previous Sprint Review Summary | En el Sprint 2 el prototipo físico (ESP32 con AM2302 y MQ135) reemplazó a la simulación, se construyó el Edge API en Flask, el backend empezó a guardar el etileno (`ethylenePpm`) y se publicó la primera versión de la aplicación móvil (APK v1.0.0). Se cumplieron US09, US31 y US11, y los escenarios de etileno pendientes de US06 y TS41. Se ejecutaron 68 pruebas unitarias e integrales sin fallos. Quedó pendiente mostrar el etileno en la aplicación web: el API ya lo entregaba, pero la web todavía no lo mostraba. |
+| Previous Sprint Retrospective Summary | Lo que funcionó: probar con hardware físico permitió ajustar las bandas de frescura (FS-FRUIT-1) entre el dispositivo y el Edge, y las pruebas automatizadas dieron confianza para integrar. Lo que se debe mejorar: varios commits no siguieron Conventional Commits (por ejemplo, `Initial commit` o mensajes sin prefijo), los workflows de Azure quedaron en `failure` y los archivos Gherkin tenían dos escenarios en lugar de los tres de cada historia. Acuerdos para el Sprint 3: no se modifica el backend; una tarea solo pasa a *Done* con captura o prueba en el entorno desplegado; todo commit usa prefijo (`feat:`, `fix:`, `test:`, `docs:`, `chore:`); se retiran los workflows que ya no publican; y cada historia tiene sus tres escenarios en Gherkin. |
+| **Sprint Goal & User Stories** | |
+| Sprint 3 Goal | Nuestro enfoque es proporcionar a los propietarios y administradores de restaurantes, así como a los encargados de negocios de distribución de alimentos en fríos, una aplicación web que se lea y se use con facilidad en la tablet de la cocina o del almacén, con filtros y una búsqueda global para ubicar los productos por categoría y vencimiento, una guía para el personal nuevo y el nivel de etileno visible en el monitoreo; y una Landing Page que represente a los dos segmentos.<br><br>Creemos que esto reduce el tiempo para encontrar lo que hay que usar o despachar primero y evita que el personal nuevo dependa de otra persona para entender una alerta.<br><br>Esto se confirmará cuando un usuario encuentre un producto desde la búsqueda global en menos de 10 segundos; los filtros combinados de categoría y vencimiento muestren solo los productos que cumplen ambas condiciones; los productos que vencen en menos de 3 días se distingan por texto y color en la tablet; un usuario nuevo complete la guía en su primer ingreso; el etileno aparezca en el monitoreo web; y las 4 historias del Sprint cumplan sus tres escenarios de aceptación en el entorno desplegado. |
+| Sprint 3 Velocity | 11 Story Points |
+| Sum of Story Points | 11 Story Points |
+
+**User Stories incluidas en el Sprint 3**
+
+| # | ID | Título | Orden en el Product Backlog | Épica | Story Points | Dónde se implementa | Aporte al Sprint Goal |
+|:-:|---|---|:-:|---|:-:|---|---|
+| 1 | US14 | Filtrado avanzado de insumos y lotes | 19 | EP05 | 3 | Aplicación web | Filtro por categoría, vencimiento y nombre (problemas 2 y 7). |
+| 2 | US39 | Búsqueda global de inventario y lotes | 20 | EP06 | 3 | Aplicación web | Ubicar un producto, receta o alerta desde cualquier pantalla (problema 7). |
+| 3 | US15 | Onboarding comercial e inducción de personal | 21 | EP06 | 2 | Aplicación web | Guía paso a paso para el personal nuevo. |
+| 4 | US16 | Interfaz optimizada para entornos operativos | 22 | EP06 | 3 | Aplicación web | Lectura clara y botones fáciles de pulsar en la tablet. |
+| | | **Total** | | | **11** | | |
+
+Las historias se tomaron siguiendo el orden del Product Backlog (sección 3.3) desde la posición 18, después de las historias trabajadas en los Sprints 1 y 2. Se dejaron en el Product Backlog las que necesitan cambios en el backend, que no se modifica en este Sprint: US13 (posición 18, descuento de insumos por ficha técnica), TS44 (23, pasarela de pagos), US17 a US19 y US38 (24 a 27, analítica, costeo y comprobantes de la suscripción) y US20 y US21 (28 y 29, métricas y sellos de sostenibilidad). Las historias desde la posición 30 en adelante también permanecen en el Product Backlog, porque el Sprint 3 se dedicó a la aplicación web y a la Landing Page. La mayor parte del Sprint pertenece a la épica EP06 (Experiencia de Usuario, Accesibilidad y Navegación Operativa), que es la que responde a los hallazgos de la validación. US10, US12, US34 y US37 permanecen en el Product Backlog y no forman parte del alcance de este proyecto.
+
+**Mejoras de validación (sin Story Points)**
+
+| Origen | Pendiente | Qué se hace en el Sprint 3 |
+|---|---|---|
+| US06 (Sprint 2) | La web no muestra el etileno. | Mostrar `ethyleneLevel`, que el API ya entrega, en `/monitoring` y en el dashboard. |
+| Validación (problemas 1 y 5) | La landing no muestra imágenes de restaurantes ni de distribuidoras. | Agregar imágenes y textos por segmento, e incrustar el video About-the-Product. |
+| Validación (problema 3) | No hay acceso a las alertas desde el inventario. | Enlace a las alertas del producto desde su tarjeta del inventario. |
+| Validación (problema 4) | Los reportes no destacan los productos más descartados. | Ranking de productos más descartados en Reportes, con el historial que ya registra el API. |
+| Validación (problema 6) | No se identifica de qué sensor viene cada lectura. | Mostrar en el monitoreo el nombre del dispositivo, cruzando `deviceId` con `GET /api/devices`. |
+| Validación (problema 8) | El texto de la vista de alertas no coincide con lo que muestra. | Ajustar la descripción y mostrar si cada alerta viene de un sensor o del inventario. |
+| Despliegue | Workflows de Azure en `failure`. | Retirarlos y dejar documentado el despliegue vigente en Oracle Cloud. |
+
+La velocidad de 11 Story Points es menor que la del Sprint 1 (37) y mayor que la cumplida en el Sprint 2 (8). Al ser el último Sprint, el equipo reservó una parte de su capacidad para las mejoras de validación de la tabla anterior, que no suman puntos pero sí horas en el Sprint Backlog 3.
+
+#### 6.2.3.2. Aspect Leaders and Collaborators
+
+Para el Sprint 3, el equipo organizó el trabajo en aspectos según la parte de la solución que se mejora: la Landing Page, con las imágenes por segmento y el video (problemas 1 y 5); el inventario y la búsqueda de la aplicación web, con los filtros, las etiquetas de vencimiento, la búsqueda global y el acceso a las alertas de cada producto (US14, US39, problemas 2, 3 y 7); la guía y la interfaz, con la guía de primer ingreso y los ajustes para tablet (US15, US16); el monitoreo, las alertas y los reportes, con el etileno, el nombre del sensor, el origen de las alertas y el ranking de descartes (problemas 4, 6 y 8); y el despliegue. El liderazgo rota respecto al Sprint 2 para que cada integrante lidere un aspecto distinto. Cada aspecto tiene un líder (L), responsable de coordinarlo y asegurar su calidad, y colaboradores (C), que participan en su implementación.
+
+| Team Member (Last Name, First Name) | GitHub Username | Landing Page | Inventory & Search | Onboarding & UI | Monitoring, Alerts & Reports | Deployment |
+|---|---|---|---|---|---|---|
+| Tuesta Marin, Romina | Romimi1 | C | C | C | L | C |
+| Chavez Viera, Joseph | u202314019-MrOsoPanda | C | L | C | C | C |
+| Pastor Napa, Juan Carlos | ElKiwi1271 | C | C | C | C | L |
+| Mostajo Orosco, Maria Fernanda | Mafer-m30 | C | C | L | C | C |
+| Cossar Sanchez, Eduardo | coleeeee-dev | L | C | C | C | C |
+
+#### 6.2.3.3. Sprint Backlog 3
+
+Del Product Backlog se tomaron las historias US14, US39, US15 y US16 (posiciones 19 a 22), que se resuelven en la aplicación web. Suman 11 puntos. Igual que en los Sprints anteriores, el Sprint 3 arma el mismo recorrido para los dos segmentos:
+
+1. Entrar por primera vez y seguir la guía de monitoreo, alertas y ajuste de stock (US15).
+2. Leer el estado de cada producto y del etileno en la tablet, con texto, color y botones fáciles de pulsar (US16).
+3. Encontrar un producto con la búsqueda global o con los filtros de categoría y vencimiento (US39, US14).
+4. Revisar las alertas de un producto, saber si vienen de un sensor o del inventario, y consultar en Reportes lo que más se descarta.
+
+En el restaurante, la búsqueda y los filtros ayudan a usar primero los insumos de cocina que vencen antes. En la distribución, ayudan a despachar primero la mercadería más próxima a vencer.
+
+| Orden | ID | Título | Puntos | A quién le sirve |
+| :-: | :--- | :--- | :--- | :--- |
+| 19 | US14 | Filtrado avanzado de insumos y lotes | 3 | Los dos segmentos |
+| 20 | US39 | Búsqueda global de inventario y lotes | 3 | Los dos segmentos |
+| 21 | US15 | Onboarding comercial e inducción de personal | 2 | Los dos segmentos |
+| 22 | US16 | Interfaz optimizada para entornos operativos | 3 | Los dos segmentos |
+
+![Captura: tablero de Trello del Sprint 3](Assets/sprint3/sprint-backlog-3.png)
+
+*Figura: tablero del Sprint Backlog 3. Las 16 tareas están en Done.*
+
+Las 16 tareas del Sprint quedaron en Done. El detalle está en la tabla siguiente.
+
+**Tareas del Sprint 3**
+
+| User Story ID | User Story Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|:-:|---|---|
+| US14 | Filtrado avanzado de insumos y lotes | T01 | Filtros combinados | Panel de filtros en `/inventory` por categoría, vencimiento (vencidos, 3 días o menos, 7 días o menos, sin fecha) y nombre, que se pueden combinar y quitar uno por uno, con orden por vencimiento más próximo. | 4 | Joseph Chavez | Done |
+| US14 | Filtrado avanzado de insumos y lotes | T02 | Resultado vacío y productos por vencer | Mensaje cuando ningún producto cumple los filtros, y etiquetas "Vencido", "Vence hoy" y "Próximo a vencer" (problema 2). | 2 | Joseph Chavez | Done |
+| US39 | Búsqueda global de inventario y lotes | T03 | Búsqueda global | Barra en la cabecera que busca en productos, recetas y alertas, con sugerencias desde el tercer carácter y resultado vacío si no hay coincidencias. | 4 | Joseph Chavez | Done |
+| — | Mejoras de validación | T04 | Alertas desde el inventario | Indicador de alertas y enlace desde la tarjeta del producto a sus alertas (problema 3). | 2 | Joseph Chavez | Done |
+| US15 | Onboarding comercial e inducción de personal | T05 | Guía en el primer ingreso | Guía de 5 pasos sobre el monitoreo, las alertas y el inventario, que aparece solo en el primer ingreso y se puede omitir. | 3 | Maria Fernanda Mostajo | Done |
+| US15 | Onboarding comercial e inducción de personal | T06 | Volver a ver la guía | Opción en Configuración > Preferencias para abrir la guía desde el primer paso. | 1 | Maria Fernanda Mostajo | Done |
+| US16 | Interfaz optimizada para entornos operativos | T07 | Contraste y estados | Estado de cada producto y alerta con texto y color, con contraste WCAG AA en pantallas de tablet. | 3 | Maria Fernanda Mostajo | Done |
+| US16 | Interfaz optimizada para entornos operativos | T08 | Áreas táctiles, textos largos y menú | Botones de al menos 48 px, nombres largos que bajan de línea y menú lateral desplegable en tablet vertical y celular. | 3 | Maria Fernanda Mostajo | Done |
+| US06 | Telemetría y monitoreo IoT (etileno) | T09 | Etileno en la web | Mostrar `ethyleneLevel` en `/monitoring` y en el dashboard. | 2 | Romina Tuesta | Done |
+| — | Mejoras de validación | T10 | Nombre del sensor en el monitoreo | Mostrar el nombre del dispositivo en cada lectura, cruzando `deviceId` con `GET /api/devices` (problema 6). | 2 | Romina Tuesta | Done |
+| — | Mejoras de validación | T11 | Productos más descartados | Ranking en Reportes de los productos con más unidades descartadas, a partir de `GET /api/history` (problema 4). | 2 | Romina Tuesta | Done |
+| — | Mejoras de validación | T12 | Origen de las alertas | Descripción de la vista que mencione alertas de inventario y de sensor, y etiqueta «Sensor» o «Inventario» en cada alerta (problema 8). | 2 | Eduardo Cossar | Done |
+| — | Mejoras de validación | T13 | Landing por segmento | Imágenes y textos de restaurantes y de distribuidoras (problemas 1 y 5) e inserción del video About-the-Product. | 4 | Eduardo Cossar | Done |
+| — | Pruebas | T14 | Acceptance Tests | Tres escenarios por historia en archivos `.feature`. | 3 | Juan Carlos Pastor | Done |
+| — | Despliegue | T15 | Limpieza de CI | Retirar los workflows de Azure que terminaban en `failure`. | 1 | Juan Carlos Pastor | Done |
+| — | Despliegue | T16 | Despliegue del Sprint 3 | Publicar la aplicación web en Oracle Cloud y la Landing Page en GitHub Pages. | 3 | Juan Carlos Pastor | Done |
+| | | | | **Total** | **41** | | |
+
+Una historia de esta lista se cierra cuando se cumplen sus tres escenarios en el entorno desplegado y hay evidencia (captura, prueba o video) de cada uno. En este Sprint no se modifica el backend: todas las tareas usan los endpoints documentados en la sección 6.2.2.7.
+
+#### 6.2.3.4. Development Evidence for Sprint Review
+
+En el Sprint 3 el equipo trabajó sobre la aplicación web y la Landing Page, sin modificar el backend, tal como se acordó en la retrospectiva del Sprint 2. Los cambios responden a las historias US14, US39, US15 y US16, y a los problemas identificados en las entrevistas de validación (sección 6.3.3).
+
+Entre los logros destacables se encuentran:
+
+- **Aplicación web:** búsqueda global en la barra superior (US39); filtros combinables por categoría, vencimiento y nombre, con orden por vencimiento más próximo (US14); guía de primer ingreso que se puede volver a ver desde Configuración (US15); y contraste WCAG AA, áreas táctiles de 48 px y menú desplegable para tablet y celular (US16).
+- **Mejoras de validación en la web:** etiquetas "Vencido", "Vence hoy" y "Próximo a vencer" (problema 2); acceso a las alertas desde cada producto (problema 3); ranking de productos más descartados en Reportes (problema 4); nombre del sensor en cada lectura (problema 6); y origen "Sensor" o "Inventario" en cada alerta (problema 8).
+- **Etileno visible en la web:** el monitoreo y el dashboard muestran `ethyleneLevel`, que el API ya entregaba desde el Sprint 2.
+- **Landing Page:** hero, sección "Pensado para tu negocio" y beneficios orientados a restaurantes y distribuidoras (problemas 1 y 5), video About-the-Product actualizado y corrección del menú en celular.
+- **Correcciones:** el monitoreo mostraba "Sensores sin conexión" ante cualquier advertencia, Reportes mostraba "+-62%" y la severidad, el estado y la condición de los productos aparecían en inglés en la versión en español.
+
+Los cambios de la aplicación web se integraron en la rama `feature/sprint3-frontend-validacion`, creada desde `develop`, con un commit por historia o mejora que sigue Conventional Commits, según el acuerdo de la retrospectiva anterior.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | feature/sprint3-frontend-validacion | [716b381](https://github.com/1ASI0572-2620-8725/Frontend/commit/716b381d949f8bae78203a69c793e1f64b2d02c6) | feat(i18n): agrega textos en español e inglés para las mejoras del Sprint 3 | Claves nuevas en `es.json` y `en.json`: búsqueda, guía, filtros, etiquetas de vencimiento, origen de alertas, etileno y descartes. | 01/12/2026 |
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | feature/sprint3-frontend-validacion | [7969711](https://github.com/1ASI0572-2620-8725/Frontend/commit/7969711f1fb324fd3034ce2274ab4eb4b6b41429) | feat(ui): contraste WCAG AA, áreas táctiles de 48 px y textos largos para tablets (US16) | Ajusta los colores a contraste AA (4.5:1), fija botones y campos de 48 px en pantallas táctiles y evita que los textos largos tapen los controles. | 01/12/2026 |
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | feature/sprint3-frontend-validacion | [79c0070](https://github.com/1ASI0572-2620-8725/Frontend/commit/79c0070de212834d68fde7335cf635dcd3eaf60c) | feat(search): agrega búsqueda global de productos, recetas y alertas (US39) | Componente `GlobalSearchComponent` con sugerencias desde el tercer carácter; Recetas lee el parámetro `?q=`. | 01/12/2026 |
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | feature/sprint3-frontend-validacion | [7a506d2](https://github.com/1ASI0572-2620-8725/Frontend/commit/7a506d2b1789ac77e280877c3be84d0f6c7efd29) | feat(onboarding): agrega guía de primer ingreso y opción para volver a verla (US15) | `OnboardingService` y `OnboardingComponent` con 5 pasos; botón "Ver la guía de nuevo" en Configuración. | 01/12/2026 |
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | feature/sprint3-frontend-validacion | [c3aa01c](https://github.com/1ASI0572-2620-8725/Frontend/commit/c3aa01c9c222eca2118b100b41d30dd9cec3b16b) | feat(layout): menú desplegable en tablet y celular, con buscador y guía en la barra superior (US16) | El menú lateral se abre con un botón por debajo de 900 px; antes desaparecía por debajo de 768 px. | 01/12/2026 |
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | feature/sprint3-frontend-validacion | [e8b3ff4](https://github.com/1ASI0572-2620-8725/Frontend/commit/e8b3ff4daf50f070f7f39c8169b8fb01134ddf04) | feat(inventory): filtros por vencimiento, orden y etiquetas de productos por vencer (US14) | Filtros combinables, orden por vencimiento, etiquetas "Vencido", "Vence hoy" y "Próximo a vencer", y acceso a las alertas del producto. | 01/12/2026 |
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | feature/sprint3-frontend-validacion | [843393e](https://github.com/1ASI0572-2620-8725/Frontend/commit/843393e0e95bd57057b03c2b39f4f729a73861b7) | feat(alerts): muestra el origen Sensor o Inventario de cada alerta y filtra desde la URL | Etiqueta de origen, severidad y estado traducidos, y nueva descripción de la vista. | 01/12/2026 |
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | feature/sprint3-frontend-validacion | [66824de](https://github.com/1ASI0572-2620-8725/Frontend/commit/66824de6011a73ae144edeb77627ceff7d1ef438) | feat(monitoring): muestra el etileno y el nombre del sensor en monitoreo y dashboard | Tarjeta de etileno, nombre del dispositivo desde `GET /api/devices` y estado "Hay lecturas fuera del rango" en lugar de "Sensores sin conexión". | 01/12/2026 |
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | feature/sprint3-frontend-validacion | [223cbea](https://github.com/1ASI0572-2620-8725/Frontend/commit/223cbeae9baa0e49d78914e35527a208a0581909) | feat(reports): agrega ranking de productos más descartados y corrige el signo de mejora | Ranking calculado con `GET /api/history`; el indicador de mejora ya no muestra "+-62%". | 01/12/2026 |
+| [1ASI0572-2620-8725/landing-page-V2](https://github.com/1ASI0572-2620-8725/landing-page-V2) | main | [45289cf](https://github.com/1ASI0572-2620-8725/landing-page-V2/commit/45289cf2b98e457099994746d2621bbbd74a485d) | upload: first commit | Sin cuerpo de mensaje. Publica el sitio: hero, sección por segmento, beneficios, planes, video About-the-Product, textos en español e inglés y el botón Empezar hacia el front vigente. | 01/12/2026 |
+
+Los repositorios `BackEnd`, `Mobile-App`, `Freshsense-EDGE` y `Embebed-System` no registran commits en este Sprint, porque el trabajo se concentró en la aplicación web y la Landing Page.
+
+
+#### 6.2.3.5. Testing Suite Evidence for Sprint Review
+
+En el Sprint 3 la evidencia de testing cubre dos frentes: (1) los Acceptance Tests en Gherkin de las cuatro historias del Sprint, ahora con los tres escenarios definidos en la sección 3.1, según el acuerdo de la retrospectiva del Sprint 2; y (2) la verificación de los recorridos en la aplicación web desplegada.
+
+**Pruebas unitarias e integrales del backend:** no aplica para el presente Sprint, porque el backend no se modificó. Las 68 pruebas del Sprint 2 (sección 6.2.2.5) se mantienen sin cambios.
+
+##### Acceptance Tests (Gherkin) — alineados al Sprint Backlog 3
+
+Los escenarios están en `Assets/acceptance-sprint3/` como archivos `.feature`.
+
+| ID | Historia | Escenarios | Archivo | Dónde se verifica |
+| :--- | :--- | ---: | :--- | :--- |
+| US14 | Filtrado avanzado de insumos y lotes | 3 | `US14_filtrado_insumos.feature` | Aplicación web, `/inventory` |
+| US39 | Búsqueda global de inventario y lotes | 3 | `US39_busqueda_global.feature` | Aplicación web, barra superior |
+| US15 | Onboarding comercial e inducción de personal | 3 | `US15_guia_primer_ingreso.feature` | Aplicación web, primer ingreso y Configuración |
+| US16 | Interfaz optimizada para entornos operativos | 3 | `US16_interfaz_tablet.feature` | Aplicación web en tablet |
+
+**US14 — Filtrado avanzado de insumos y lotes**
+
+```gherkin
+Feature: US14 - Filtrado avanzado de insumos y lotes
+  Como propietario o administrador de un restaurante, o como encargado de un negocio
+  de distribucion de alimentos en frios, quiero filtrar por categoria, vencimiento o nombre,
+  para ubicar lo que tengo que mover.
+
+  Scenario: Aplicacion de filtros combinados
+    Given que el usuario selecciona la categoria "Verduras" y el vencimiento "Vencen en 3 dias o menos"
+    When se aplican los filtros en el inventario
+    Then solo aparecen los insumos que cumplen las dos condiciones
+    And el contador muestra la cantidad de productos encontrados
+
+  Scenario: Quitar un filtro
+    Given que la lista esta filtrada por categoria, vencimiento y nombre
+    When el usuario quita el filtro de categoria
+    Then la lista se actualiza con los insumos que siguen cumpliendo los filtros restantes
+
+  Scenario: Sin coincidencias
+    Given que ningun insumo cumple la combinacion elegida
+    When se aplican los filtros
+    Then la pantalla muestra "Ningun producto cumple los filtros"
+    And no se muestra el inventario completo
+```
+
+**US39 — Búsqueda global de inventario y lotes**
+
+```gherkin
+Feature: US39 - Busqueda global de inventario y lotes
+  Como propietario o administrador de un restaurante, o como encargado de un negocio
+  de distribucion de alimentos en frios, quiero buscar un insumo por nombre y ver
+  su categoria, su cantidad y cuando vence.
+
+  Scenario: Busqueda de un insumo
+    Given que el usuario escribe "Lomo" en el buscador de la barra superior
+    When el sistema procesa el texto
+    Then muestra la categoria, la cantidad y la fecha de caducidad de los insumos que coinciden
+    And al elegir un resultado abre el inventario filtrado por ese insumo
+
+  Scenario: Sugerencias mientras escribe
+    Given que el usuario escribio al menos 3 caracteres
+    When se detiene sobre el buscador
+    Then aparecen sugerencias de insumos, recetas y alertas agrupadas por tipo
+
+  Scenario: Sin resultados en la cuenta
+    Given que el texto no coincide con insumos, recetas ni alertas de su cuenta
+    When ejecuta la busqueda
+    Then ve el mensaje "No hay resultados" y no registros de otras cuentas
+```
+
+**US15 — Onboarding comercial e inducción de personal**
+
+```gherkin
+Feature: US15 - Onboarding comercial e induccion de personal
+  Como propietario o administrador de un restaurante, o como encargado de un negocio
+  de distribucion de alimentos en frios, quiero dejar un tutorial para el personal nuevo,
+  para que sepa leer el monitoreo, atender una alerta y corregir el stock.
+
+  Scenario: Primer ingreso
+    Given que un usuario inicia sesion por primera vez
+    When se abre la pantalla principal
+    Then aparece una guia paso a paso sobre el monitoreo, las alertas y el ajuste de stock
+
+  Scenario: Retomar la guia
+    Given que el usuario omitio la guia en el primer ingreso
+    When elige "Ver la guia de nuevo" en Configuracion > Preferencias
+    Then la guia se abre en el primer paso sin borrar su avance operativo
+
+  Scenario: Ingreso posterior
+    Given que el usuario ya completo u omitio la guia
+    When vuelve a iniciar sesion
+    Then entra directo al panel y la guia no bloquea la pantalla
+```
+
+**US16 — Interfaz optimizada para entornos operativos**
+
+```gherkin
+Feature: US16 - Interfaz optimizada para entornos operativos
+  Como propietario o administrador de un restaurante, o como encargado de un negocio
+  de distribucion de alimentos en frios, quiero una pantalla clara en la tablet,
+  para usarla en la cocina o en el almacen sin detenerme.
+
+  Scenario: Lectura en planta
+    Given que el trabajador abre el inventario en una tablet de cocina o almacen
+    When revisa los productos y las alertas
+    Then distingue el estado de cada insumo por texto, color e icono con contraste WCAG AA
+
+  Scenario: Accion tactil
+    Given que el trabajador necesita atender una alerta o abrir el menu
+    When pulsa el control correspondiente
+    Then el area tactil mide al menos 48 px y responde en un solo toque
+
+  Scenario: Contenido que no cabe
+    Given que el nombre del insumo es mas largo que el ancho disponible
+    When se muestra en la tablet
+    Then el texto baja de linea sin tapar la cantidad, la etiqueta de vencimiento ni el boton de accion
+```
+
+##### Resultado de la verificación
+
+| ID | Escenario 1 | Escenario 2 | Escenario 3 | Evidencia |
+| :--- | :--- | :--- | :--- | :--- |
+| US14 | Cumple | Cumple | Cumple | Figuras de etiquetas y filtros del inventario (sección 6.2.3.6) |
+| US39 | Cumple | Cumple | Cumple | Figura de la búsqueda global (sección 6.2.3.6) |
+| US15 | Cumple | Cumple | Cumple | Figuras de la guía de primer ingreso y de Configuración (sección 6.2.3.6) |
+| US16 | Cumple | Cumple | Cumple | Figura del inventario en tablet (sección 6.2.3.6) |
+
+#### 6.2.3.6. Execution Evidence for Sprint Review
+
+Al cierre del Sprint 3, la aplicación web de FreshSense se puede usar con comodidad en la tablet de la cocina o del almacén. Permite encontrar un producto desde cualquier pantalla, filtrar el inventario por lo que vence antes, distinguir el origen de cada alerta y ver el etileno y el sensor de cada lectura. El personal nuevo recibe una guía en su primer ingreso, y la Landing Page presenta la solución a restaurantes y a distribuidoras.
+
+Funcionalidades logradas:
+
+- Búsqueda global de insumos, recetas y alertas desde la barra superior (US39).
+- Filtros por categoría, vencimiento y nombre, orden por vencimiento y resultado vacío cuando nada coincide (US14).
+- Guía de primer ingreso de 5 pasos y opción para volver a verla (US15).
+- Interfaz para tablet con contraste AA, controles de 48 px y menú desplegable (US16).
+- Etiquetas de vencimiento, acceso a las alertas de cada producto, origen de las alertas, nombre del sensor, etileno en el monitoreo y ranking de descartes (problemas 2, 3, 4, 6 y 8).
+- Landing Page orientada a los dos segmentos (problemas 1 y 5).
+
+**Aplicación web**
+
+Las capturas siguientes son de la aplicación publicada en https://137-131-253-18.sslip.io, con la cuenta de demostración.
+
+![Captura: inventario con etiquetas de vencimiento](Assets/sprint3/execution/web-inventario-etiquetas.png)
+
+*Figura: `/inventory` con las etiquetas «Vencido», «Vence hoy» (Tomate cherry) y «Próximo a vencer» (Lechuga crespa), y el acceso a las alertas. Pan integral muestra «1 alerta(s)».*
+
+![Captura: filtros combinados del inventario](Assets/sprint3/execution/web-inventario-filtros.png)
+
+*Figura: categoría Verduras y «Vencen en 3 días o menos», con 2 productos, el contador y el botón «Quitar filtros» (US14).*
+
+![Captura: búsqueda global](Assets/sprint3/execution/web-busqueda.png)
+
+*Figura: búsqueda global de «leche» desde la barra superior, con resultados en inventario, recetas y alertas (US39).*
+
+![Captura: guía de primer ingreso](Assets/sprint3/execution/web-onboarding.png)
+
+*Figura: guía de primer ingreso, paso 1 de 5 (US15).*
+
+![Captura: volver a ver la guía](Assets/sprint3/execution/web-guia-configuracion.png)
+
+*Figura: Configuración > Preferencias, con «Ver la guía de nuevo» (US15).*
+
+![Captura: inventario en tablet](Assets/sprint3/execution/web-inventario-tablet.png)
+
+*Figura: `/inventory` en ancho de tablet, con el menú en el botón de la barra (US16).*
+
+![Captura: origen de las alertas](Assets/sprint3/execution/web-alertas.png)
+
+*Figura: alertas con la etiqueta de origen «Inventario». La cuenta también tiene una alerta de sensor.*
+
+![Captura: monitoreo con etileno](Assets/sprint3/execution/web-monitoreo.png)
+
+*Figura: monitoreo con el nombre del sensor «Cámara de frutas», temperatura, humedad y etileno.*
+
+![Captura: productos más descartados](Assets/sprint3/execution/web-reportes.png)
+
+*Figura: ranking de productos más descartados (Pan integral y Yogur griego) y el historial de consumo.*
+
+**Landing Page**
+
+La landing del Sprint 3 está publicada en [https://1asi0572-2620-8725.github.io/landing-page-V2/](https://1asi0572-2620-8725.github.io/landing-page-V2/). El menú es Inicio, Nosotros, Sectores, Beneficios, Planes, Testimonios, Contacto e Idioma (español e inglés). «Empezar» abre el ingreso de la aplicación web y «Ver demo» baja al video del producto.
+
+![Captura: nuevo hero de la Landing Page](Assets/landing-heroV2.png)
+
+*Figura: hero orientado a restaurantes y distribuidoras de alimentos en frío (problemas 1 y 5).*
+
+![Captura: cómo funciona FreshSense](Assets/landing-como-funcionaV2.png)
+
+*Figura: los tres pasos de la landing: colocar el sensor, datos en tiempo real y alertas.*
+
+![Captura: sección Pensado para tu negocio](Assets/landing-segmentosV2.png)
+
+*Figura: sección «Pensado para tu negocio», con una tarjeta para restaurantes y otra para distribuidoras en frío.*
+
+![Captura: beneficios de la Landing Page](Assets/landing-beneficiosV2.png)
+
+*Figura: beneficios para restaurantes y distribuidoras.*
+
+![Captura: planes de la Landing Page](Assets/landing-planesV2.png)
+
+*Figura: planes Basic, Standard y Premium.*
+
+![Captura: video About-the-Product en la Landing Page](Assets/landing-videoV2.png)
+
+*Figura: video About-the-Product incrustado en la landing. Es el mismo video de la sección 6.4.*
+
+#### 6.2.3.7. Services Documentation Evidence for Sprint Review
+
+**Backend (Spring Boot):** no aplica para el presente Sprint, porque el backend no se modificó. Se mantienen los 39 endpoints documentados con OpenAPI en la sección 6.2.2.7, publicados en `https://137-131-253-18.sslip.io/swagger-ui/index.html`.
+
+**Edge API (Flask):** no aplica para el presente Sprint, porque el Edge no se modificó. Se mantienen los endpoints documentados en la sección 6.2.2.7.
+
+Las funcionalidades nuevas de la aplicación web usan los siguientes endpoints existentes:
+
+| Funcionalidad | Endpoint | Método HTTP | Uso en el Sprint 3 |
+|---|---|---|---|
+| Búsqueda global (US39) | `/api/products`, `/api/recipes`, `/api/alerts` | GET | Se cargan al primer uso del buscador y se filtran en el navegador. |
+| Filtros y etiquetas de vencimiento (US14, problema 2) | `/api/products` | GET | Se usan `category`, `expirationDate` y `name`. |
+| Alertas de cada producto (problema 3) | `/api/alerts` | GET | Se relacionan por el nombre del producto en el título o el mensaje de la alerta. |
+| Nombre del sensor (problema 6) | `/api/devices`, `/api/monitoring/latest` | GET | Se cruza el `deviceId` de la lectura con el `name` del dispositivo. |
+| Etileno en monitoreo y dashboard | `/api/monitoring/latest`, `/api/monitoring` | GET | Se muestra `ethyleneLevel`. |
+| Productos más descartados (problema 4) | `/api/history` | GET | Se suman las acciones `DISCARDED` por producto. |
+
+#### 6.2.3.8. Software Deployment Evidence for Sprint Review
+
+En el Sprint 3 se volvieron a publicar la aplicación web y la Landing Page con los cambios del Sprint. El backend, el Edge, el firmware y la aplicación móvil no se volvieron a desplegar porque no tuvieron cambios.
+
+| Producto | Plataforma | URL / Distribución | ¿Cambió en el Sprint 3? |
+|---|---|---|---|
+| Landing Page | GitHub Pages | https://1asi0572-2620-8725.github.io/landing-page-V2/ | Sí |
+| Aplicación web (Angular) | Oracle Cloud Infrastructure + Caddy (HTTPS) | https://137-131-253-18.sslip.io | Sí |
+| API REST (Spring Boot) | Oracle Cloud Infrastructure + Caddy (HTTPS) | https://137-131-253-18.sslip.io/api | No aplica: sin cambios en este Sprint |
+| Aplicación móvil (Flutter) | GitHub Releases (APK) | https://github.com/1ASI0572-2620-8725/Mobile-App/releases | No aplica: se mantiene la v1.0.0 del Sprint 2 |
+| Edge API (Flask) | Local o Docker en la red del ESP32 | `http://<IP_PC>:5000` | No aplica: sin cambios en este Sprint |
+| Embebido (ESP32) | Grabado desde Arduino IDE | — | No aplica: sin cambios en este Sprint |
+
+**Landing Page**
+
+La Landing Page del Sprint 3 se publicó desde el repositorio `landing-page-V2`, rama `main`, commit `45289cf` (01/12/2026). GitHub Pages ejecutó el workflow *pages build and deployment* y terminó en Success. El sitio queda en https://1asi0572-2620-8725.github.io/landing-page-V2/. El botón «Empezar» abre el ingreso de la aplicación web (`https://137-131-253-18.sslip.io/login`).
+
+![Captura: despliegue de GitHub Pages](Assets/sprint3/deployment/landing-github-pages.png)
+
+*Figura: workflow pages build and deployment del repositorio landing-page-V2. El job deploy quedó en verde.*
+
+**Aplicación web**
+
+La rama `feature/sprint3-frontend-validacion` se integró a `develop` mediante Pull Request y luego a `main`. La aplicación se compiló con `npm run build` (configuración de producción, que apunta a `https://137-131-253-18.sslip.io/api`) y se publicó en el mismo servidor del backend.
+
+
+#### 6.2.3.9. Team Collaboration Insights during Sprint
+
+Durante el Sprint 3 el equipo trabajó en los repositorios `Frontend` y `landing-page-V2` de la organización `1ASI0572-2620-8725`. Los cambios de la aplicación web se integraron en la rama `feature/sprint3-frontend-validacion` y se revisaron mediante Pull Request antes de pasar a `develop`. La landing se publicó desde `main` de `landing-page-V2`.
+
+| Repositorio | Producto | Aspecto |
+|---|---|---|
+| [Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | Aplicación web | Inventory & Search, Onboarding & UI, Monitoring, Alerts & Reports |
+| [landing-page-V2](https://github.com/1ASI0572-2620-8725/landing-page-V2) | Landing Page | Landing Page |
+
 
 
 
@@ -5792,15 +6261,32 @@ https://youtu.be/LCKnt06wxJ4
 
 **Formato:** MP4.
 
-El video está orientado a comunicar los beneficios de FreshSense a potenciales clientes y usuarios, facilitando la comprensión de su funcionamiento y promoviendo el interés por la solución. Su versión publicada en YouTube se utilizará para incrustarlo en una sección del Landing Page, permitiendo que los visitantes conozcan el producto de manera audiovisual.
+El video está orientado a comunicar los beneficios de FreshSense a potenciales clientes y usuarios, facilitando la comprensión de su funcionamiento y promoviendo el interés por la solución. La versión de YouTube ya está incrustada en la landing publicada, en la sección «Video sobre el producto». La captura de esa sección está en 6.2.3.6.
 
 
 ## Conclusiones
 
-El análisis realizado permitió identificar que los propietarios y administradores de restaurantes, y los encargados de negocios de distribución de alimentos en fríos, enfrentan dificultades relacionadas con el control constante de sus productos perecibles y las condiciones necesarias para su adecuada conservación. El deterioro de los alimentos, las fallas en la cadena de frío y la falta de información oportuna pueden generar mermas y pérdidas económicas que afectan directamente la rentabilidad del negocio. Asimismo, se identificó la necesidad de contar con una solución tecnológica sencilla que facilite el monitoreo del inventario, permita recibir alertas ante posibles riesgos y proporcione información útil para tomar decisiones oportunas. En este contexto, FreshSense busca responder a estas necesidades mediante una herramienta que contribuya a reducir las pérdidas, mejorar el control de los productos y optimizar la gestión del negocio.
+La aplicación de Lean UX y del análisis de segmentos permitió reconocer que, aunque restaurantes y distribuidoras trabajan con productos y volúmenes distintos, comparten el mismo recorrido: recibir la mercadería, conservarla en frío, vigilar su estado y decidir qué usar o despachar primero. Este hallazgo permitió diseñar una sola plataforma para los dos segmentos, en la que cambian los términos (insumo o lote, cocina o almacén) pero no el flujo de trabajo, lo que simplificó el diseño de la solución sin dejar de lado las necesidades particulares de cada usuario.
+
+El diseño de la solución con Domain-Driven Design y el modelo C4 permitió dividir el problema en bounded contexts con responsabilidades claras, como la gestión de usuarios, sensores, inventario, monitoreo IoT, alertas y reportes. Esta separación facilitó que cada integrante trabajara sobre un contexto sin afectar a los demás, y permitió incorporar nuevas capacidades, como la lectura de etileno, ampliando un contexto existente en lugar de rehacer la arquitectura.
+
+La incorporación de una capa Edge entre el dispositivo y el backend demostró ser una decisión adecuada para el entorno operativo de los clientes. Al clasificar las lecturas cerca del sensor y conservarlas cuando se pierde la conexión a internet, la solución sigue alertando sobre fallas en la cadena de frío aun cuando la red del local no es estable, que es justamente el momento en que el riesgo de merma es mayor.
+
+El paso de la simulación en Wokwi al prototipo físico con ESP32, sensor AM2302 y sensor de gas MQ135 permitió validar el flujo completo del dato, desde la cámara de frío hasta la aplicación web y móvil. Las pruebas con hardware real ayudaron a ajustar las bandas de frescura y a detectar diferencias que no aparecían en la simulación, confirmando la importancia de probar con dispositivos reales lo antes posible.
+
+El trabajo en tres Sprints con Scrum permitió entregar valor de forma incremental: en el Sprint 1 se construyeron la Landing Page y la aplicación web; en el Sprint 2, el prototipo físico, el Edge API y la aplicación móvil; y en el Sprint 3 se mejoró la experiencia de uso a partir de la validación. La revisión de cada Sprint permitió ajustar el alcance a la capacidad real del equipo, retirando del desarrollo las historias que requerían cambios mayores en el backend y priorizando la calidad de lo que el usuario ve y utiliza.
+
+Las entrevistas de validación con usuarios de ambos segmentos y la evaluación heurística aportaron información que no se había previsto en el diseño inicial, como la necesidad de distinguir los productos por vencer, identificar de qué cámara proviene cada lectura, conocer el origen de cada alerta y encontrar rápidamente un producto. Atender estos hallazgos en el Sprint 3 confirmó que validar con usuarios reales es tan importante como construir la solución, ya que permite corregir problemas de uso antes de que afecten la adopción del producto.
+
+La definición de criterios de aceptación en Gherkin y el uso de pruebas unitarias e integrales permitieron verificar que cada historia cumpliera con lo esperado por el usuario. Asimismo, el uso de Conventional Commits, ramas por funcionalidad y Pull Requests revisados por el equipo facilitó la trazabilidad entre las historias de usuario, el código y la evidencia presentada en cada Sprint Review.
+
+Finalmente, el proyecto permitió identificar limitaciones que deben considerarse en futuras versiones. El sensor MQ135 no es selectivo al etileno, por lo que su lectura debe entenderse como una estimación del ambiente de la cámara y no como una medición exacta. Además, funcionalidades como el alta de insumos por código QR, la gestión de colaboradores por sede, el registro de causas de merma y el reporte semanal quedaron fuera del alcance de este proyecto, pero forman parte del Product Backlog y representan una ruta clara de evolución para FreshSense.
 
 
 ## Video About-the-Team
+
+https://youtu.be/CAr21UCyLRw
+
 ## Bibliografía
 ## Anexos
 
