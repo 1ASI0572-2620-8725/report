@@ -2446,7 +2446,7 @@ La Interface Layer del Inventory Management expone los puntos de entrada del con
 |---|---|
 | InventoryItemResource | id, name, lotCode, zoneId, supplier, quantity, unit, addedAt, bestBefore, status, notes |
 | CreateInventoryItemResource | name, quantity, unit, foodModelId, zoneId, lotCode?, supplier?, barcode? |
-| DiscardResource | reason (COLD_FAILURE | EXPIRED | CONTAMINATED | SUPPLIER_DEFECT) |
+| DiscardResource | reason (COLD_FAILURE, EXPIRED, CONTAMINATED, SUPPLIER_DEFECT) |
 | FoodModelResource | id, name, category, shelfLifeDays |
 
 **Transformers / Assemblers**
@@ -3449,7 +3449,7 @@ FreshSense utilizará SEO Tags y Meta Tags para representar adecuadamente el con
 
 | Element | Value |
 |---|---|
-| **Title** | `FreshSense | Smart Cold Chain Monitoring for Perishable Foods` |
+| **Title** | `FreshSense \| Smart Cold Chain Monitoring for Perishable Foods` |
 | **Description** | `FreshSense helps companies monitor temperature and humidity conditions during the storage and distribution of perishable food products using IoT technology.` |
 | **Keywords** | `cold chain monitoring, perishable food, IoT monitoring, temperature monitoring, humidity monitoring, food traceability, cold storage` |
 | **Author** | `FreshSense Team` |
@@ -3458,7 +3458,7 @@ FreshSense utilizará SEO Tags y Meta Tags para representar adecuadamente el con
 
 | Element | Value |
 |---|---|
-| **Title** | `FreshSense Platform | Monitor Your Cold Chain` |
+| **Title** | `FreshSense Platform \| Monitor Your Cold Chain` |
 | **Description** | `Monitor devices, environmental conditions, lots, alerts and traceability information for perishable food products with FreshSense.` |
 | **Keywords** | `FreshSense, cold chain, IoT monitoring, food traceability, temperature, humidity, logistics` |
 | **Author** | `FreshSense Team` |
@@ -4623,7 +4623,7 @@ Estas direcciones permiten acceder a los productos principales de la solución y
 
 La arquitectura de FreshSense contempla el uso de un ESP32 con sensor DHT22 y un Edge API encargado de transmitir las lecturas ambientales hacia el Backend. La configuración prevista para estos componentes se describe en la sección 6.1.4.
 
-La evidencia de instalación, ejecución e integración de estos componentes se incorporará cuando se disponga de las capturas correspondientes al entorno IoT utilizado durante el Sprint.
+La evidencia de instalación, ejecución e integración de estos componentes está en el Sprint 2 (sección 6.2.2.6).
 
 En conjunto, las evidencias presentadas documentan los procesos de compilación, preparación del servidor, transferencia de ejecutables y comprobación básica de accesibilidad de los componentes web y Backend. Estos avances constituyen la base técnica para continuar con la integración y validación de las funcionalidades de FreshSense en los siguientes incrementos.
 
@@ -5304,13 +5304,13 @@ El firmware se graba en el ESP32 desde Arduino IDE 2, con la placa *ESP32 Dev Mo
 
 Durante el Sprint 2 el equipo trabajó en la organización de GitHub `1ASI0572-2620-8725`. Además de los repositorios del Sprint 1, se crearon cuatro repositorios nuevos: `Embebed-System` (firmware del ESP32), `repositorio-wokwi` (simulación), `Freshsense-EDGE` (Edge API) y `Mobile-App` (aplicación Flutter). Cada integrante trabajó en ramas `feature/*` y las integró mediante Pull Requests revisados por al menos un compañero.
 
-| Repositorio | Producto | 
-|---|---|---|
-| [Embebed-System](https://github.com/1ASI0572-2620-8725/Embebed-System) | Firmware del ESP32 | 
-| [repositorio-wokwi](https://github.com/1ASI0572-2620-8725/repositorio-wokwi) | Simulación del dispositivo | 
-| [Freshsense-EDGE](https://github.com/1ASI0572-2620-8725/Freshsense-EDGE) | Edge API | 
-| [BackEnd](https://github.com/1ASI0572-2620-8725/BackEnd) | API REST | 
-| [Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | Aplicación web | 
+| Repositorio | Producto |
+|---|---|
+| [Embebed-System](https://github.com/1ASI0572-2620-8725/Embebed-System) | Firmware del ESP32 |
+| [repositorio-wokwi](https://github.com/1ASI0572-2620-8725/repositorio-wokwi) | Simulación del dispositivo |
+| [Freshsense-EDGE](https://github.com/1ASI0572-2620-8725/Freshsense-EDGE) | Edge API |
+| [BackEnd](https://github.com/1ASI0572-2620-8725/BackEnd) | API REST |
+| [Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | Aplicación web |
 | [Mobile-App](https://github.com/1ASI0572-2620-8725/Mobile-App) | Aplicación móvil |
 
 **Insights del Sprint 2 (03/11/2026 – 14/11/2026).** Contributors está filtrado a ese periodo. Commits es la gráfica del último año; la barra de noviembre corresponde a este Sprint. `landing-page` y `Acceptance-Tests` no registran commits en estas fechas.
