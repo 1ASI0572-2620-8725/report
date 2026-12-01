@@ -198,12 +198,15 @@ del ABET – EAC - Student Outcome 5.
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | :---- | :---- | :---- |
-| Trabaja en equipo para proporcionar liderazgo en forma conjunta | **AV1:** <br> **Romina Tuesta Marin:** Se distribuyeron responsabilidades entre los integrantes según sus habilidades, coordinando las actividades de análisis, diseño, desarrollo y documentación. Asimismo, se tomaron decisiones de manera conjunta y se realizó seguimiento al avance de cada tarea. <br><br> **Eduardo Cossar:** Participó activamente en la organización y distribución de las responsabilidades del equipo, apoyando en las actividades de análisis, diseño y documentación del proyecto. Asimismo, coordinó con los demás integrantes para revisar los avances. <br><br> **Maria Fernanda Mostajo :** Contribuyó al desarrollo del proyecto mediante la coordinación permanente con los integrantes del equipo, proponiendo alternativas ante los problemas encontrados y apoyando en la organización de las actividades pendientes.<br><br>  **Joseph Manuel Chavez Viera:** Se distribuyeron responsabilidades entre los integrantes según sus habilidades, coordinando las actividades de análisis, diseño, desarrollo y documentación. Asimismo, se tomaron decisiones de manera conjunta y se realizó seguimiento al avance de cada tarea. Además tomé la gestión de la configuración y del código (6.1 y 6.1.2), el sprint backlog 1 (6.2.1.3) y la evidencia de ejecución (6.2.1.6). Lo coordiné con el equipo para los dos segmentos, propietarios y administradores de restaurantes y encargados de negocios de distribución de alimentos en fríos, dejando el mismo recorrido para los dos. Cuando Romina indicó que la landing ya estaba publicada y que el front lo seguía desplegando Juan Carlos, ajusté esa evidencia: quedó el enlace del back y el de la landing, y el del front pendiente para cambiarlo cuando nos lo pasen. <br><br> **Juan Carlos Pastor Napa:** Enriqueció las decisiones de arquitectura de software del proyecto, adaptando y ajustando el diseño propuesto según las necesidades del equipo y los requerimientos del curso. | **AV1:** <br> El trabajo colaborativo permitió aprovechar las habilidades de cada integrante, mantener una participación activa y avanzar de manera coordinada hacia los objetivos del proyecto. |
-| Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos | **AV1:** <br> **Romina Tuesta Marin:** Se establecieron objetivos y tareas para cada integrante, organizando las actividades de acuerdo con las prioridades del proyecto. Se mantuvo una comunicación constante para resolver dudas, compartir avances y realizar ajustes cuando fue necesario.<br><br> **Eduardo Cossar:** Colaboró en la definición de las tareas y metas del equipo, organizando sus actividades de acuerdo con las prioridades establecidas. Además, mantuvo una comunicación constante con los integrantes para compartir avances <br><br> **Maria Fernanda Mostajo :** Participó en la planificación de las actividades del equipo, definiendo tiempos de trabajo y priorizando las tareas necesarias para cada etapa del proyecto. Asimismo, promovió el intercambio de ideas entre los integrantes y realizó seguimiento a los compromisos asumidos <br><br> **Joseph Manuel Chavez Viera:** Se establecieron objetivos y tareas para cada integrante, organizando las actividades de acuerdo con las prioridades del proyecto. Se mantuvo una comunicación constante para resolver dudas, compartir avances y realizar ajustes cuando fue necesario. Además organicé las 11 historias del sprint 1 y armé la evidencia con las capturas del recorrido, el Swagger del back y la landing. Fui cerrando esa parte con lo que el equipo ya tenía definido y dejé anotado el enlace del front para reemplazarlo apenas nos lo entreguen. <br><br> **Juan Carlos Pastor Napa:** Enriqueció la planificación de tareas relacionadas con el diseño de la solución, manteniendo comunicación constante con el equipo para ajustar el trabajo según los avances. | **AV1:** La planificación y comunicación constante facilitaron la coordinación del equipo, permitiendo cumplir las actividades asignadas y mantener el avance del proyecto de acuerdo con los objetivos establecidos.|
+| Trabaja en equipo para proporcionar liderazgo en forma conjunta | **AV1:** <br><br> **Romina Tuesta Marin:** Se distribuyeron responsabilidades entre los integrantes según sus habilidades, coordinando las actividades de análisis, diseño, desarrollo y documentación. Asimismo, se tomaron decisiones de manera conjunta y se realizó seguimiento al avance de cada tarea. <br><br> **Eduardo Cossar:** Participó activamente en la organización y distribución de las responsabilidades del equipo, apoyando en las actividades de análisis, diseño y documentación del proyecto. Asimismo, coordinó con los demás integrantes para revisar los avances. <br><br> **Maria Fernanda Mostajo:** Contribuyó al desarrollo del proyecto mediante la coordinación permanente con los integrantes del equipo, proponiendo alternativas ante los problemas encontrados y apoyando en la organización de las actividades pendientes. <br><br> **Joseph Manuel Chavez Viera:** Se distribuyeron responsabilidades entre los integrantes según sus habilidades, coordinando las actividades de análisis, diseño, desarrollo y documentación. Asimismo, se tomaron decisiones de manera conjunta y se realizó seguimiento al avance de cada tarea. Además tomé la gestión de la configuración y del código (6.1 y 6.1.2), el sprint backlog 1 (6.2.1.3) y la evidencia de ejecución (6.2.1.6). Lo coordiné con el equipo para los dos segmentos, propietarios y administradores de restaurantes y encargados de negocios de distribución de alimentos en fríos, dejando el mismo recorrido para los dos. Cuando Romina indicó que la landing ya estaba publicada y que el front lo seguía desplegando Juan Carlos, ajusté esa evidencia: quedó el enlace del back y el de la landing, y el del front pendiente para cambiarlo cuando nos lo pasen. <br><br> **Juan Carlos Pastor Napa:** Enriqueció las decisiones de arquitectura de software del proyecto, adaptando y ajustando el diseño propuesto según las necesidades del equipo y los requerimientos del curso. <br><br> **TB1:** <br><br> **Romina Tuesta Marin:** Lideró y coordinó las actividades relacionadas con el Landing Page y los componentes IoT de FreshSense, colaborando con los demás integrantes para integrar sus avances al proyecto. Asimismo, apoyó la toma de decisiones técnicas y la organización de los entregables del Sprint 1. <br><br> **Eduardo Cossar:** Participó en la coordinación de las actividades del Sprint 1, contribuyendo al desarrollo de las entrevistas de los segmentos objetivo y a la documentación de las evidencias de desarrollo, pruebas y despliegue. Asimismo, colaboró con el equipo para mantener la coherencia entre los avances realizados y los requerimientos del proyecto. <br><br> **Maria Fernanda Mostajo:** Colaboró en las actividades relacionadas con el monitoreo y las alertas de FreshSense, coordinando con los integrantes encargados de los distintos componentes de la solución. Asimismo, contribuyó a la revisión de avances y a la identificación de aspectos que requerían ajustes. <br><br> **Joseph Manuel Chavez Viera:** Asumió responsabilidades en la organización del Sprint Backlog y la documentación de las evidencias de ejecución. Coordinó con sus compañeros para integrar la información del Landing Page, Frontend y Backend, manteniendo la coherencia de las funcionalidades con los dos segmentos empresariales definidos. <br><br> **Juan Carlos Pastor Napa:** Contribuyó al liderazgo técnico del equipo mediante la preparación y configuración del entorno de despliegue de FreshSense en Google Cloud. Coordinó las actividades relacionadas con el Backend, Frontend y servidor Nginx, aportando soluciones técnicas para facilitar la publicación de los componentes. <br><br> **AV2:** <br><br> **Romina Tuesta Marin:** Lideró el aspecto del dispositivo IoT en el Sprint 2, integrando la lectura del gas etileno en el firmware del ESP32 y coordinando las pruebas con el hardware físico. Asimismo, preparó el Sprint Planning 2, la matriz de líderes y colaboradores y el Sprint Backlog 2, y coordinó con el equipo los escenarios pendientes del Sprint 1. <br><br> **Eduardo Cossar:** Lideró el desarrollo de la primera versión de la aplicación móvil, coordinando con los responsables del backend las pantallas de monitoreo, alertas, vinculación del sensor por QR e ingreso de colaboradores. Asimismo, cuidó que la aplicación usara los mismos servicios que la aplicación web. <br><br> **Maria Fernanda Mostajo:** Lideró las actividades del backend relacionadas con la ingesta y las alertas, incorporando el registro del gas etileno y la alerta por nivel alto de etileno. Asimismo, coordinó con los integrantes de la aplicación móvil y del Edge API el formato de los datos intercambiados. <br><br> **Joseph Manuel Chavez Viera:** Lideró la primera versión del Edge API, encargada de recibir las lecturas del dispositivo en la red local y reenviarlas al backend ante cortes de conexión. Asimismo, coordinó con sus compañeros la vinculación del dispositivo y la invitación de colaboradores por sede. <br><br> **Juan Carlos Pastor Napa:** Contribuyó al liderazgo técnico del equipo mediante el despliegue de la nueva versión del backend, la preparación del Edge API para la red del local y la generación del instalable de la aplicación móvil. Además, apoyó en el desarrollo de las pantallas de preferencias de turno, escaneo de insumos y ajuste de stock. | **AV1:** <br><br> El trabajo colaborativo permitió aprovechar las habilidades de cada integrante, mantener una participación activa y avanzar de manera coordinada hacia los objetivos del proyecto. <br><br> **TB1:** <br><br> El liderazgo compartido permitió integrar los avances de desarrollo, pruebas, documentación y despliegue de FreshSense. La coordinación entre los responsables de cada componente facilitó la toma de decisiones conjuntas y contribuyó al cumplimiento de los objetivos establecidos para el Sprint 1. <br><br> **AV2:** <br><br> El liderazgo rotativo permitió que cada integrante se hiciera responsable de un componente de la solución: el dispositivo, el Edge API, el backend, la aplicación móvil y el despliegue. La coordinación entre estos responsables facilitó integrar por primera vez el recorrido completo de una lectura, desde el sensor hasta el celular del usuario, y contribuyó al cumplimiento de los objetivos del Sprint 2. |
+| Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos | **AV1:** <br><br> **Romina Tuesta Marin:** Se establecieron objetivos y tareas para cada integrante, organizando las actividades de acuerdo con las prioridades del proyecto. Se mantuvo una comunicación constante para resolver dudas, compartir avances y realizar ajustes cuando fue necesario. <br><br> **Eduardo Cossar:** Colaboró en la definición de las tareas y metas del equipo, organizando sus actividades de acuerdo con las prioridades establecidas. Además, mantuvo una comunicación constante con los integrantes para compartir avances. <br><br> **Maria Fernanda Mostajo:** Participó en la planificación de las actividades del equipo, definiendo tiempos de trabajo y priorizando las tareas necesarias para cada etapa del proyecto. Asimismo, promovió el intercambio de ideas entre los integrantes y realizó seguimiento a los compromisos asumidos. <br><br> **Joseph Manuel Chavez Viera:** Se establecieron objetivos y tareas para cada integrante, organizando las actividades de acuerdo con las prioridades del proyecto. Se mantuvo una comunicación constante para resolver dudas, compartir avances y realizar ajustes cuando fue necesario. Además organicé las 11 historias del sprint 1 y armé la evidencia con las capturas del recorrido, el Swagger del back y la landing. Fui cerrando esa parte con lo que el equipo ya tenía definido y dejé anotado el enlace del front para reemplazarlo apenas nos lo entreguen. <br><br> **Juan Carlos Pastor Napa:** Enriqueció la planificación de tareas relacionadas con el diseño de la solución, manteniendo comunicación constante con el equipo para ajustar el trabajo según los avances. <br><br> **TB1:** <br><br> **Romina Tuesta Marin:** Participó en la planificación de las actividades correspondientes al Landing Page y a los componentes IoT, estableciendo prioridades y coordinando los avances con el equipo. Asimismo, mantuvo una comunicación activa para identificar tareas pendientes y contribuir al cumplimiento de las metas del Sprint 1. <br><br> **Eduardo Cossar:** Organizó sus actividades de acuerdo con las responsabilidades asignadas, priorizando la realización de entrevistas y la elaboración de evidencias para el informe. Además, mantuvo comunicación con sus compañeros para verificar la información disponible y coordinar los aspectos pendientes antes de la entrega TB1. <br><br> **Maria Fernanda Mostajo:** Contribuyó a la organización y seguimiento de las tareas de monitoreo y alertas, participando en la coordinación de los avances y en la revisión de las funcionalidades consideradas dentro del Sprint. Asimismo, promovió el intercambio de información para mantener el trabajo alineado con los objetivos del equipo. <br><br> **Joseph Manuel Chavez Viera:** Organizó las 11 historias seleccionadas para el Sprint 1 y contribuyó al seguimiento de sus avances mediante el Sprint Backlog. Asimismo, recopiló y actualizó la documentación de ejecución, incorporando las evidencias disponibles y coordinando con los responsables de cada componente para completar la información pendiente. <br><br> **Juan Carlos Pastor Napa:** Planificó las actividades técnicas necesarias para el despliegue de la solución, incluyendo la preparación del servidor, la transferencia de archivos ejecutables y la configuración de Nginx. Además, coordinó con el equipo la verificación de accesibilidad de los componentes desplegados, contribuyendo al cumplimiento de las metas técnicas del Sprint. <br><br> **AV2:** <br><br> **Romina Tuesta Marin:** Participó en la definición del objetivo del Sprint 2 y en la división de las historias seleccionadas en tareas con horas estimadas y responsables. Asimismo, registró los acuerdos de la retrospectiva del Sprint 1, como el uso de Conventional Commits y la revisión de los checks antes de integrar los Pull Requests. <br><br> **Eduardo Cossar:** Organizó las pantallas de la aplicación móvil siguiendo el recorrido del usuario, priorizando el ingreso, el monitoreo y las alertas. Además, compartió sus avances con el equipo para validar que ambos segmentos leyeran la información de la misma forma que en la aplicación web. <br><br> **Maria Fernanda Mostajo:** Contribuyó a la planificación de las tareas del backend según las necesidades de la aplicación móvil y del Edge API, priorizando el registro del etileno y su alerta para que los demás integrantes pudieran realizar pruebas con datos reales. Asimismo, realizó seguimiento a los compromisos asumidos. <br><br> **Joseph Manuel Chavez Viera:** Planificó el desarrollo del Edge API en coordinación con las tareas del firmware del dispositivo, acordando el formato de las lecturas. Asimismo, realizó seguimiento a las pruebas de reenvío de lecturas cuando se perdía la conexión. <br><br> **Juan Carlos Pastor Napa:** Planificó las actividades de despliegue del Sprint 2, coordinando con el equipo que cada componente se publicara después de la revisión e integración de sus Pull Requests. Además, verificó junto con sus compañeros el acceso a los componentes desplegados. | **AV1:** <br><br> La planificación y comunicación constante facilitaron la coordinación del equipo, permitiendo cumplir las actividades asignadas y mantener el avance del proyecto de acuerdo con los objetivos establecidos. <br><br> **TB1:** <br><br> La planificación de tareas, la comunicación constante y el seguimiento de responsabilidades permitieron organizar el trabajo del Sprint 1 de manera colaborativa. Esto facilitó la integración de los avances de cada integrante, la identificación de pendientes y la preparación de los entregables correspondientes a TB1. <br><br> **AV2:** <br><br> La división del Sprint en tareas con responsables y horas estimadas, junto con la aplicación de los acuerdos de la retrospectiva anterior, permitió organizar el trabajo de manera colaborativa. Esto facilitó el cumplimiento del objetivo del Sprint 2 y el cierre de los escenarios de etileno pendientes del Sprint 1. |
+
+
 
 <div style="page-break-after: always;"></div>
 
 ## Capítulo I: Introducción
+
 
 ### 1.1. Startup Profilee
 
@@ -219,12 +222,8 @@ La startup plantea un modelo de negocio basado en la comercialización de los di
 
 <table border="1">
   <tr>
-      <td style="text-align:center;"><img a src="" /></td>
-      <td><strong>-</strong><br>-</td>
-  </tr>
-<tr>
-      <td style="text-align:center;"><img a src="" /></td>
-      <td><strong>-</strong><br>-</td>
+      <td style="text-align:center;"><img a src="Assets/Romina.jpeg" /></td>
+      <td><strong> Romina Alejandra Tuesta Marin - u202211706 </strong><br> estudio Ingeniería de Software en la UPC. Me considero una persona organizada, responsable y comprometida con el trabajo en equipo. Me interesan el desarrollo web y el diseño de soluciones tecnológicas que resuelvan problemas reales. Como integrante del equipo, me comprometo a apoyar en la planificación y coordinación del proyecto para cumplir los objetivos en los tiempos establecidos. </td>
   </tr>
 <tr>
       <td style="text-align:center;"><img alt="Juan Carlos Pastor Napa" src="Assets/FotoJuanCarlos.png" /></td>
@@ -703,7 +702,7 @@ Los resultados obtenidos permitirán validar los principales supuestos de FreshS
 Los segmentos considerados son:
 
 - **Segmento 1: Propietarios y administradores de restaurantes**
-- **Segmento 2: Encargados de negocios de distribución de alimentos en fríos**
+- **Segmento 2: Encargados de Negocio de Distribución de alimentos en frio**
 
 
 ### 2.2.1. Diseño de entrevistas
@@ -736,7 +735,7 @@ Las preguntas han sido diseñadas de acuerdo con las características de cada se
 
 ---
 
-#### Segmento 2: Encargados de negocios de distribución de alimentos en fríos
+#### Segmento 2: Empresas productoras y comercializadoras de alimentos perecibles
 
 1. ¿Cuál es su cargo dentro de la empresa y qué responsabilidades tiene relacionadas con producción, almacenamiento, calidad o comercialización?
 
@@ -812,6 +811,7 @@ Actualmente utiliza una aplicación para registrar el stock, mientras que sus tr
 
 Respecto a una solución como FreshSense, valora especialmente el monitoreo automático y las notificaciones. Además, estaría interesada en un modelo de pago anual que incluya actualizaciones y mejoras continuas del sistema.
 
+
 ##### Entrevista 3
 
 | Dato | Información |
@@ -836,7 +836,7 @@ Actualmente, el control de frescura se realiza mediante revisiones manuales de f
 Considera útil una solución como FreshSense que permita monitorear temperatura y humedad, enviar alertas sobre cambios de temperatura o productos próximos a vencer y consultar historiales de mediciones. También valora la precisión de los sensores, la facilidad de uso y la rapidez de las notificaciones. Finalmente, estaría dispuesto a adquirir el dispositivo y pagar una suscripción económica, siempre que contribuya a reducir pérdidas y mejorar la gestión del restaurante.
 
 
-#### Segmento 2: Encargados de negocios de distribución de alimentos en fríos
+#### Segmento 2: Empresas productoras y comercializadoras de alimentos perecibles
 
 ##### Entrevista 1
 
@@ -850,7 +850,7 @@ Considera útil una solución como FreshSense que permita monitorear temperatura
 | Duración | 3:52 |
 | Enlace | https://drive.google.com/file/d/1im0wnd2XqLIU5hLwFVeBPy_K5FL50XW8/view?usp=sharing |
 
-![Evidencia entrevista Silvia](Assets/EntrevistaSilvia.png)
+![Evidencia entrevista Silvia](Assets/entrevistasilvia.png)
 
 **Resumen:**
 
@@ -863,6 +863,25 @@ Considera útil una solución como FreshSense que permita monitorear temperatura
 
 ##### Entrevista 2
 
+| Dato | Información |
+| --- | --- |
+| Nombre y apellidos | Jesús Pérez |
+| Edad | 45 años |
+| Empresa / sector | Distribución de alimentos refrigerados |
+| Función | Supervisión de almacenamiento, control de inventario y conservación de productos |
+| Inicio de entrevista | 00:00 |
+| Duración | 4:57|
+| Enlace | https://drive.google.com/file/d/1NCnw1minxYLf-k89c6vxbyryJ1yoyXz-/view?usp=sharing |
+
+![Evidencia entrevista Jesús Pérez](Assets/EntrevistaJesusPerez.png)
+
+**Resumen:**
+
+Jesús Pérez tiene 45 años y trabaja en una empresa dedicada a la distribución de alimentos refrigerados, donde supervisa el almacenamiento, controla el inventario y verifica el estado de los productos antes de su distribución. Trabajan principalmente con carnes, pollo, lácteos y productos congelados, siendo las carnes y los lácteos los que requieren mayor control.
+
+Actualmente realizan revisiones periódicas de las cámaras de refrigeración, verificaciones de temperatura y controles visuales, además de utilizar registros internos para el seguimiento de los lotes. Sin embargo, Jesús señala que cuando una variación de temperatura no se detecta rápidamente puede ocasionar deterioro de productos y pérdidas económicas, además de dificultar la identificación exacta de los lotes afectados.
+
+Considera útil una solución como FreshSense que permita monitorear temperatura y humedad en tiempo real, enviar alertas rápidas y relacionar las mediciones con los lotes almacenados. También valora contar con historiales y reportes, y considera importantes la precisión de los sensores, la facilidad de uso, el costo y la posibilidad de consultar la información desde una computadora o celular.
 
 ##### Entrevista 3
 
@@ -885,7 +904,6 @@ Carmen tiene 54 años y trabaja en una empresa dedicada a la comercialización y
 Actualmente realizan revisiones periódicas de las cámaras de refrigeración, controles visuales y registros de inventario mediante herramientas internas y Excel. Sin embargo, Carmen señala que las verificaciones todavía dependen considerablemente del personal, lo que dificulta detectar fallas de refrigeración a tiempo. Estas situaciones pueden generar pérdidas económicas, afectar los pedidos y complicar la identificación de los lotes que estuvieron expuestos a condiciones inadecuadas.
 
 Considera útil una solución como FreshSense que permita monitorear temperatura y humedad automáticamente, recibir alertas inmediatas y consultar historiales de mediciones asociados a los lotes almacenados. También valora la facilidad de uso, la precisión de los sensores y el acceso desde computadoras o celulares. Finalmente, considera que el costo y la capacidad del sistema para reducir pérdidas serían factores importantes para decidir su implementación.
-
 
 
 ### 2.2.3. Análisis de entrevistas
@@ -1452,7 +1470,7 @@ Se utiliza el **C4 Model** para representar la arquitectura de software de Fresh
 Este diagrama muestra al sistema FreshSense (representado como una única entidad) interactuando con sus tres tipos de usuario y con el **Dispositivo FreshSense**, el hardware con sensores de temperatura, humedad y gas etileno que se instala en el refrigerador o cámara fría y envía su telemetría al endpoint REST seguro definido en la **TS41**. El sistema se comunica además con el Notification Service para las alertas.
 
 <figure id="fig-c4c" style="margin:1.5em 0;text-align:center">
-<img src="Assets/diagrama-c4-contexto.png" alt="Software Architecture Context Level Diagram." style="max-width:100%;height:auto"/>
+<img src="Assets/FreshSenseContext.png" alt="Software Architecture Context Level Diagram." style="max-width:100%;height:auto"/>
 <figcaption style="font-size:0.9em;color:#555;margin-top:0.4em"><em>Software Architecture Context Level Diagram.</em></figcaption>
 </figure>
 
@@ -1461,7 +1479,7 @@ Este diagrama muestra al sistema FreshSense (representado como una única entida
 Este diagrama muestra que el sistema FreshSense está compuesto por una **Landing Page** (HTML, CSS, JS), una **Single Page Application** desarrollada en **Angular 19** con NGX-Translate y Angular Material, y una **API REST en Spring Boot + Java 24** que organiza los ocho bounded contexts. La API persiste en **MySQL** y documenta sus endpoints con **Swagger/OpenAPI**; estos cinco elementos son los únicos containers dentro del límite del sistema, ya que representan unidades de software desplegables. Conforme al modelo C4 y a la norma ISO/IEC/IEEE 42010 sobre vistas y puntos de vista arquitectónicos, el **hardware no se modela como container**: el **Dispositivo FreshSense** se representa como sistema externo que envía su telemetría a la API mediante JSON sobre HTTPS con token de dispositivo (**TS41**). Del mismo modo, la API **consume** tres sistemas de terceros externos al límite: el **Sistema de Pago**, para crear el cobro de las suscripciones Premium y recibir su confirmación de forma asíncrona (**TS44**); el **Analytics Service**, al que publica métricas para generar reportes; y el **Notification Service** (Firebase/SendGrid), al que invoca para despachar las alertas por correo y push (**TS42**).
 
 <figure id="fig-c4co" style="margin:1.5em 0;text-align:center">
-<img src="Assets/FreshSense-Architecture-dark (1).png" alt="Software Architecture Container Level Diagram." style="max-width:100%;height:auto"/>
+<img src="Assets/FreshSenseContainers.png" alt="Software Architecture Container Level Diagram." style="max-width:100%;height:auto"/>
 <figcaption style="font-size:0.9em;color:#555;margin-top:0.4em"><em>Software Architecture Container Level Diagram.</em></figcaption>
 </figure>
 
@@ -4188,7 +4206,128 @@ Una historia de esta lista se cierra cuando se cumplen sus tres escenarios. Si e
 
 #### 6.2.1.4. Development Evidence for Sprint Review
 
+Durante el Sprint 1 de FreshSense, el equipo trabajó en la implementación de los productos digitales necesarios para establecer las funcionalidades iniciales de la solución. Los avances comprenden el Landing Page, desarrollado con HTML, CSS y JavaScript, y la aplicación web, desarrollada con Angular. Asimismo, se contempló la integración con los servicios Backend y los componentes IoT encargados de la recepción y procesamiento de lecturas de temperatura y humedad.
+
+En el Landing Page se incorporaron las secciones informativas de FreshSense, recursos visuales, elementos de navegación, botones de acceso a la plataforma y archivos de traducción. Estas funcionalidades se relacionan con las historias US01, US02, US03, US04 y US05 del Sprint Backlog.
+
+En la aplicación web se desarrollaron componentes para el registro e inicio de sesión, gestión de inventario, monitoreo de sensores IoT y visualización de alertas. También se incorporaron servicios para la comunicación con el API REST, configuraciones de entorno y mecanismos de navegación. Estos avances se relacionan principalmente con las historias TS43, US06, US07 y US08.
+
+Para mantener la trazabilidad del desarrollo, se presenta la siguiente tabla con los commits registrados en los repositorios de código fuente. Algunos corresponden a componentes preparados antes de la reunión de planificación del Sprint 1, que fueron incorporados como base del incremento desarrollado durante esta iteración.
+
+**Tabla. Commits relacionados con la implementación del Sprint 1**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | main | [5615ceb](https://github.com/1ASI0572-2620-8725/Frontend/commit/5615cebc04e5e644168c027f1c27252d745fc9dc) | feat: initial files | This are the initial files for the frontend - first commit | 02/09/2026 |
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | main | [a0684d8](https://github.com/1ASI0572-2620-8725/Frontend/commit/a0684d8430f400924df91929e62256de6e2851e9) | feat: app file | Sin cuerpo de mensaje | 02/09/2026 |
+| [1ASI0572-2620-8725/Frontend](https://github.com/1ASI0572-2620-8725/Frontend) | main | [9814e44](https://github.com/1ASI0572-2620-8725/Frontend/commit/9814e446bea585b933d07c27f540156c323aa720) | feat: rest of the app | Sin cuerpo de mensaje | 02/09/2026 |
+| [1ASI0572-2620-8725/landing-page](https://github.com/1ASI0572-2620-8725/landing-page) | main | [477bd20](https://github.com/1ASI0572-2620-8725/landing-page/commit/477bd20863fda6fe2c32e5d0c084f675634dde0a) | first commit | Sin cuerpo de mensaje | 07/10/2026 |
+| [1ASI0572-2620-8725/BackEnd](https://github.com/1ASI0572-2620-8725/BackEnd) | main | [cd732db](https://github.com/1ASI0572-2620-8725/BackEnd/commit/cd732db43bd4c581a7579a8ca91785abaf29e9fb) | first commit | Sin cuerpo de mensaje | 08/10/2026 |
+
+Los commits del Frontend evidencian la incorporación de la estructura inicial del proyecto Angular, los componentes de interfaz, los servicios de comunicación con el Backend y los archivos de configuración necesarios para su ejecución. Por su parte, el commit del Landing Page registra la incorporación de los archivos principales del sitio web, incluyendo su estructura HTML, hojas de estilo, scripts y recursos gráficos.
+
+**Evidencia de desarrollo del Backend y componentes IoT**
+
+En el repositorio Backend de FreshSense se registró la incorporación del código fuente de los servicios desarrollados con Spring Boot, incluyendo módulos de autenticación, gestión de dispositivos IoT, recepción y almacenamiento de lecturas, monitoreo ambiental y administración de alertas y notificaciones. Asimismo, se incorporaron los servicios complementarios de alertas, recetas y descubrimiento de servicios mediante Eureka. Este commit permite evidenciar la estructura y las funcionalidades implementadas en el Backend, relacionadas principalmente con las historias técnicas TS41, TS42 y TS43, así como con las historias US06, US07 y US08 del Sprint 1.
+
 #### 6.2.1.5. Testing Suite Evidence for Sprint Review
+
+Durante el Sprint 1 de FreshSense, el equipo inició la especificación de pruebas para evaluar las funcionalidades principales de la solución, considerando las historias de usuario y las historias técnicas establecidas en el Sprint Backlog. Las pruebas están orientadas a verificar el comportamiento del Landing Page, la autenticación de usuarios, la recepción de datos provenientes de sensores IoT, el monitoreo de condiciones ambientales y la gestión de alertas.
+
+Para definir los escenarios de aceptación se utilizó el enfoque Behavior-Driven Development (BDD), empleando el lenguaje Gherkin y la estructura Given-When-Then. Esta aproximación permite describir el comportamiento esperado de las funcionalidades y mantener la trazabilidad entre los requisitos y sus correspondientes pruebas.
+
+Las especificaciones se encuentran almacenadas en un repositorio independiente de GitHub, organizado mediante archivos `.feature`. Actualmente se dispone de 14 archivos de especificación. Algunos de ellos corresponden a funcionalidades de otros incrementos o utilizan identificadores anteriores del Product Backlog, por lo que requieren ajustes para mantener coherencia con el alcance vigente del Sprint 1.
+
+**Repositorio de pruebas:** [FreshSense Acceptance Tests](https://github.com/1ASI0572-2620-8725/Acceptance-Tests)
+
+**Archivos del Sprint:** [Sprint 01](https://github.com/1ASI0572-2620-8725/Acceptance-Tests/tree/main/Sprint%2001)
+
+##### Relación de pruebas de aceptación
+
+La siguiente tabla presenta las especificaciones existentes relacionadas con el Sprint 1 y su correspondencia con las historias definidas en el Sprint Backlog.
+
+| Story ID | Funcionalidad evaluada | Archivo de prueba existente |
+|---|---|---|
+| US01 | Visualización de propuesta B2B | `us01-visualizacion-propuesta.feature` |
+| US02 | Sección para Restaurantes y Negocios en Frío | `us02-seccion-pequenos-negocios.feature` | 
+| US03 | Formulario de contacto y demos B2B | `us03-formulario-contacto.feature` | 
+| US04 | Call to Action Corporativo | `us04-cta-suscripcion.feature` |
+| US05 | Adaptabilidad en móviles y tablets | `us05-compatibilidad-movil.feature` |
+| TS43 | API Gestor de Autenticación y RBAC B2B | `ts33-api-usuarios.feature` |
+| TS41 | API Ingesta de Sensores IoT B2B | `ts31-api-sensores.feature` | 
+| US07 | Dashboard con semáforo comercial | `us07-visualizacion-inventario.feature` |
+| US08 | Alertas preventivas de temperatura | `us08-alertas-anticipadas.feature` | 
+
+Los escenarios publicados permiten establecer una base para la validación funcional del producto. Sin embargo, las especificaciones que no coinciden con las historias actuales deberán actualizarse antes de considerarse evidencia definitiva de aceptación del Sprint.
+
+##### Especificaciones de pruebas mediante Gherkin
+
+A continuación, se presentan ejemplos del código Gherkin publicado en el repositorio de pruebas, que describen comportamientos esperados de las funcionalidades del Sprint 1.
+
+**US01 – Visualización de la propuesta de FreshSense**
+
+Archivo: [us01-visualizacion-propuesta.feature](https://github.com/1ASI0572-2620-8725/Acceptance-Tests/blob/main/Sprint%2001/us01-visualizacion-propuesta.feature)
+
+```gherkin
+Feature: US01 - Visualizacion de la propuesta de FreshSense
+
+    Scenario: Visitante entiende la propuesta de valor
+      Given un visitante accede a la landing page de FreshSense
+      When visualiza la seccion principal
+      Then ve el mensaje principal con la propuesta de valor de la solucion
+      And puede identificar claramente el beneficio del producto
+```
+
+Esta especificación describe el comportamiento esperado del Landing Page cuando un visitante accede a la sección principal e identifica la propuesta de valor de FreshSense.
+
+**US03 – Formulario de contacto**
+
+Archivo: [us03-formulario-contacto.feature](https://github.com/1ASI0572-2620-8725/Acceptance-Tests/blob/main/Sprint%2001/us03-formulario-contacto.feature)
+
+```gherkin
+Feature: US03 - Formulario de contacto
+
+    Scenario: Visitante envia formulario de contacto
+      Given un visitante esta en la landing page de FreshSense
+      When completa el formulario con nombre, email y mensaje
+      And hace clic en el boton de enviar
+      Then el sistema registra la solicitud de contacto
+      And muestra un mensaje de confirmacion al usuario
+```
+
+El escenario define la validación del formulario de contacto, verificando que el visitante pueda completar sus datos y que el sistema registre la solicitud y presente una confirmación. Su ejecución satisfactoria deberá comprobarse sobre el sitio implementado.
+
+**US05 – Compatibilidad móvil**
+
+Archivo: [us05-compatibilidad-movil.feature](https://github.com/1ASI0572-2620-8725/Acceptance-Tests/blob/main/Sprint%2001/us05-compatibilidad-movil.feature)
+
+```gherkin
+Feature: US05 - Compatibilidad movil
+
+    Scenario: Usuario accede desde un dispositivo movil
+      Given un usuario accede a la landing page desde un smartphone
+      When carga la pagina en pantalla pequena
+      Then todos los elementos se adaptan correctamente al tamaño de pantalla
+      And el contenido es legible sin necesidad de zoom horizontal
+
+    Scenario: Usuario accede desde una tablet
+      Given un usuario accede a la landing page desde una tablet
+      When carga la pagina
+      Then el layout se adapta correctamente al tamaño de pantalla
+```
+
+Estos escenarios describen la adaptación de la interfaz del Landing Page a dispositivos móviles y tablets, buscando garantizar la legibilidad y correcta distribución de sus componentes visuales.
+
+
+##### Evidencia de commits relacionados con Testing
+
+La siguiente tabla presenta los commits registrados en el repositorio de pruebas de aceptación, permitiendo identificar los avances asociados a la preparación de especificaciones del Sprint 1.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| [1ASI0572-2620-8725/Acceptance-Tests](https://github.com/1ASI0572-2620-8725/Acceptance-Tests) | main | [fbf1a89](https://github.com/1ASI0572-2620-8725/Acceptance-Tests/commit/fbf1a8996aae4913f01e210316b948ad5f7e619d) | upload: gherkin tests | Sin cuerpo de mensaje | 08/10/2026 |
+
+El commit presentado evidencia la incorporación de 14 archivos `.feature` organizados dentro del directorio `Sprint 01`. Estos archivos documentan escenarios de aceptación de diferentes funcionalidades del producto.
 
 #### 6.2.1.6. Execution Evidence for Sprint Review
 
@@ -4265,7 +4404,7 @@ Si no llega una lectura reciente, esa fila no se marca en verde. Quien no tiene 
 
 #### 6.2.1.7. Services Documentation Evidence for Sprint Review
 
-En el Sprint 1 se documentaron con OpenAPI 3 (springdoc-openapi) los endpoints que soportan el recorrido del Sprint: autenticación, registro y vinculación de dispositivos, ingesta de lecturas desde el Edge API, monitoreo con semáforo, alertas y notificaciones. También se documentaron los endpoints de inventario y de recetas, que la aplicación web ya consume. La especificación completa tiene 39 operaciones agrupadas en secciones (*tags*); en esta sección se detallan las que corresponden al alcance del Sprint 1. Las secciones **Reports**, **Billing** y **Catalog** se documentarán en el Sprint en que se trabajen sus historias.
+En el Sprint 1 se subió al repositorio de la organización el backend existente de FreshSense como versión base, en un único commit inicial. Este código ya contiene los endpoints documentados con OpenAPI 3 (Swagger) que se describen en esta sección, así que en este sprint no hubo cambios sobre los servicios. Las modificaciones y nuevos endpoints (Reports, Billing y Catalog, entre otros) se registrarán como commits propios en los sprints en que se trabajen sus historias de usuario.
 
 - **Swagger UI:** https://35-224-123-160.sslip.io/swagger-ui/index.html
 - **Especificación OpenAPI (JSON):** https://35-224-123-160.sslip.io/v3/api-docs
@@ -4372,26 +4511,1289 @@ El Edge API reenvía la lectura del ESP32 simulado en Wokwi. El backend la guard
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-| [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | `docs: ...` / `feat: add openapi configuration` | [COMPLETAR] | [COMPLETAR] |
+| 1ASI0572-2620-8725/BackEnd | main | cd732db | first commit | Carga inicial del backend existente de FreshSense (API REST Spring Boot con documentación OpenAPI) como base del proyecto. | 08/10/2026 |
 
 
 #### 6.2.1.8. Software Deployment Evidence for Sprint Review
 
+Durante el Sprint 1 de FreshSense, el equipo realizó actividades de configuración y despliegue de los productos digitales que conforman la primera versión de la solución. Estas actividades comprendieron la publicación del Landing Page mediante GitHub Pages, la preparación de infraestructura en Google Cloud Compute Engine y el despliegue de la aplicación web Angular y los servicios Backend desarrollados con Spring Boot.
+
+Asimismo, se configuró Nginx como servidor web y proxy inverso para facilitar la comunicación entre los componentes de la solución. El proceso contempló la compilación de los servicios, la transferencia de archivos ejecutables al servidor y la verificación de accesibilidad de los componentes desplegados.
+
+**Resumen de los componentes de despliegue**
+
+| Producto | Plataforma | Configuración |
+|---|---|---|
+| Landing Page | GitHub Pages | Publicación del sitio web estático desde el repositorio de GitHub |
+| Frontend Web Application | Google Cloud Compute Engine | Aplicación Angular servida mediante Nginx |
+| Backend REST API | Google Cloud Compute Engine | Servicios Spring Boot ejecutados en la máquina virtual |
+| Base de datos | MySQL 8 | Almacenamiento de información en el entorno del servidor |
+| Documentación de servicios | Swagger UI | Acceso a la documentación de los endpoints REST |
+
+**1. Despliegue del Landing Page**
+
+El Landing Page de FreshSense se publicó utilizando GitHub Pages, a partir del repositorio que contiene los archivos HTML, CSS y JavaScript del sitio web. Esta plataforma permite poner a disposición de los visitantes la información sobre la propuesta de valor, las funcionalidades y los servicios ofrecidos por FreshSense.
+
+La publicación se realizó desde la rama `main`, utilizando la configuración de GitHub Pages descrita en la sección 6.1.4. El sitio web se encuentra documentado en la siguiente dirección:
+
+**URL:** https://1asi0572-2620-8725.github.io/landing-page/
+
+![Landing Page de FreshSense publicada](Assets/sprint1-landing.png)
+
+*Figura 1. Landing Page de FreshSense publicada mediante GitHub Pages.*
+
+**2. Preparación y compilación del Backend**
+
+Para el despliegue de los servicios Backend, el equipo utilizó una máquina virtual de Google Cloud Compute Engine con Rocky Linux 9. De acuerdo con la configuración definida en la sección 6.1.4, el entorno incorpora Java 21, MySQL 8 y Nginx.
+
+Como parte del proceso, se realizó la compilación de los proyectos Spring Boot mediante Maven, generando los archivos ejecutables JAR correspondientes al Backend principal y a los servicios complementarios de alertas y recetas.
+
+La evidencia presentada muestra el resultado `BUILD SUCCESS`, que confirma que el proceso de compilación mostrado finalizó satisfactoriamente.
+
+![Compilación de servicios Backend mediante Maven](Assets/sprint1-deployment-build.png)
+
+*Figura 2. Compilación satisfactoria de los servicios Backend mediante Maven y generación de archivos JAR.*
+
+**3. Transferencia de archivos y preparación del servidor**
+
+Después de la compilación, se preparó el directorio `/opt/freshsense` de la máquina virtual para almacenar los archivos ejecutables de los servicios.
+
+Los archivos JAR fueron transferidos al entorno de despliegue, donde se realiza su ejecución y configuración según los puertos establecidos para cada servicio. Esta organización permite mantener los componentes Backend en una ubicación definida dentro del servidor.
+
+![Transferencia de archivos JAR al servidor](Assets/sprint1-deployment-transfer.png)
+
+*Figura 3. Preparación del directorio de despliegue y transferencia de archivos ejecutables a Google Cloud Compute Engine.*
+
+**4. Configuración del servidor web y verificación del despliegue**
+
+Para publicar la aplicación web y permitir su comunicación con los servicios Backend, se utilizó Nginx como servidor web y proxy inverso. Esta configuración permite atender las solicitudes de la aplicación Angular y redirigir las peticiones del API REST hacia los servicios correspondientes.
+
+Adicionalmente, la configuración de despliegue contempla el acceso mediante HTTPS, utilizando el dominio `35-224-123-160.sslip.io`, según lo establecido en la sección 6.1.4.
+
+Durante la verificación del entorno se ejecutaron comprobaciones de configuración de Nginx y solicitudes HTTP a los componentes del sistema. La evidencia muestra una validación satisfactoria de la configuración del servidor y respuestas HTTP 200 en las comprobaciones realizadas para Backend, Frontend y API.
+
+![Verificación de Nginx y respuestas HTTP](Assets/sprint1-deployment-validation.png)
+
+*Figura 4. Validación de la configuración de Nginx y comprobación de accesibilidad de los componentes desplegados.*
+
+**5. Acceso a los productos desplegados**
+
+Las siguientes direcciones corresponden a los servicios publicados e identificados en la configuración del proyecto.
+
+| Producto | URL |
+|---|---|
+| Landing Page | https://1asi0572-2620-8725.github.io/landing-page/ |
+| Aplicación web | https://35-224-123-160.sslip.io/login |
+| Documentación Swagger | https://35-224-123-160.sslip.io/swagger-ui/index.html |
+| Especificación OpenAPI | https://35-224-123-160.sslip.io/v3/api-docs |
+
+Estas direcciones permiten acceder a los productos principales de la solución y verificar la disponibilidad de sus interfaces. Las comprobaciones HTTP presentadas constituyen evidencia inicial de accesibilidad, mientras que la validación funcional de los recorridos de usuario y endpoints se documenta en las secciones de Testing y Execution Evidence del Sprint.
+
+**6. Estado de los componentes IoT**
+
+La arquitectura de FreshSense contempla el uso de un ESP32 con sensor DHT22 y un Edge API encargado de transmitir las lecturas ambientales hacia el Backend. La configuración prevista para estos componentes se describe en la sección 6.1.4.
+
+La evidencia de instalación, ejecución e integración de estos componentes se incorporará cuando se disponga de las capturas correspondientes al entorno IoT utilizado durante el Sprint.
+
+En conjunto, las evidencias presentadas documentan los procesos de compilación, preparación del servidor, transferencia de ejecutables y comprobación básica de accesibilidad de los componentes web y Backend. Estos avances constituyen la base técnica para continuar con la integración y validación de las funcionalidades de FreshSense en los siguientes incrementos.
+
 #### 6.2.1.9. Team Collaboration Insights during Sprint
 
-Durante el Sprint 1, el equipo trabajó en la organización de GitHub `1ASI0572-2620-8725`, con un repositorio por producto. Cada integrante desarrolló sus tareas en ramas `feature/*`, las integró a `develop` mediante Pull Requests y, al cerrar el Sprint, se pasaron a `main` para el despliegue. La coordinación se llevó por [COMPLETAR: WhatsApp / Discord] y el seguimiento de tareas en [COMPLETAR: Trello / Jira], siguiendo la matriz de líderes y colaboradores de la sección 6.2.1.2.
+Durante el Sprint 1, el equipo trabajó en la organización de GitHub `1ASI0572-2620-8725`, con un repositorio por producto. Cada integrante desarrolló sus tareas en ramas `feature/*`, las integró a `develop` mediante Pull Requests y, al cerrar el Sprint, se pasaron a `main` para el despliegue. 
 
 **Repositorios del Sprint 1:**
 
+### 6.2.2. Sprint 2
+
+En el sprint 2 queremos que el propietario o administrador de un restaurante y el encargado de un negocio de distribución de alimentos en fríos puedan revisar sus cámaras desde el celular, vincular el sensor escaneando su QR y enterarse cuando el etileno sube. Para eso se construyó la primera versión de la aplicación móvil y del Edge API, y el backend empezó a leer y evaluar el gas etileno.
+
+#### 6.2.2.1. Sprint Planning 2
+
+El equipo FreshEat decidió que el segundo Sprint debía acercar FreshSense al lugar donde se trabaja: la cocina, el almacén y la cámara de frío. En el Sprint 1 la información llegaba al navegador y el dispositivo solo medía temperatura y humedad (DHT22). Para este Sprint se incluyó en el alcance la primera versión de la aplicación móvil, con ingreso, monitoreo, alertas, vinculación del sensor por QR y alta de insumos con la cámara del celular; la primera versión del Edge API, que recibe las lecturas del dispositivo en la red local, las valida y las reenvía al backend aunque se corte el internet por unos minutos; y la lectura del gas etileno en el firmware, en el Edge API y en el backend, que ahora guarda el valor y genera la alerta HIGH_ETHYLENE. Con este criterio se tomaron las historias 12 a 16 del Product Backlog y se completaron los escenarios de etileno que quedaron pendientes en US06, TS41 y US08.
+
+| Sprint # | Sprint 2 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | 04/11/26 |
+| Time | 10:00 am |
+| Location | Reunión virtual vía Discord |
+| Prepared By | Romina Tuesta Marin |
+| Attendees (to planning meeting) | Chavez Viera Joseph Manuel / Juan Carlos Pastor Napa / Mostajo Orosco Maria Fernanda / Cossar Sanchez Eduardo Jose / Tuesta Marin Romina Alejandra |
+| Previous Sprint Review Summary | En el Sprint 1 se publicaron la Landing Page en GitHub Pages, y la aplicación web y el API REST en Google Cloud con HTTPS. El API quedó documentado en Swagger con 39 operaciones. Se recorrió el flujo de registro, monitoreo con semáforo, alertas y vinculación del dispositivo. Quedaron pendientes tres puntos: el firmware solo se probó en simulación (Wokwi); el DHT22 no mide etileno, por lo que los escenarios de etileno de US06, TS41 y US08 no se pudieron probar; y el panel de la cuenta demo se veía vacío porque no recibía lecturas reales. |
+| Previous Sprint Retrospective Summary | Lo que funcionó: trabajar con GitFlow y Pull Requests permitió integrar el frontend y el backend sin conflictos grandes. Lo que se debe mejorar: algunos commits no siguieron Conventional Commits (por ejemplo, `first commit`) y no se revisaron los checks de GitHub antes de unir ramas. Acuerdos para el Sprint 2: todo commit sigue Conventional Commits, ningún Pull Request se une a `develop` con checks en rojo, y el dispositivo se prueba con hardware físico, no solo en Wokwi. |
+| **Sprint Goal & User Stories** | |
+| Sprint 2 Goal | Nuestro enfoque es proporcionar a los propietarios y administradores de restaurantes, así como a los encargados de negocios de distribución de alimentos en fríos, una aplicación móvil donde puedan iniciar sesión, ver el estado de sus cámaras con el semáforo, recibir las alertas según su turno, vincular un sensor escaneando su QR, registrar insumos o lotes con la cámara del celular y corregir el stock después del conteo; proporcionar a los desarrolladores del dispositivo un Edge API que reciba las lecturas en la red local y las reenvíe al backend; y proporcionar a los desarrolladores del backend la lectura, el almacenamiento y la evaluación del gas etileno.<br><br>Creemos que esto permite revisar las cámaras sin estar frente a una computadora, detectar antes que una fruta o verdura se está deteriorando gracias al etileno, y no perder lecturas cuando la conexión del local falla.<br><br>Esto se confirmará cuando un usuario inicie sesión en la aplicación móvil y vea el estado de su cámara con el color del semáforo; una lectura de etileno enviada por el dispositivo físico pase por el Edge API y aparezca en la aplicación móvil y en la web en menos de 10 segundos; una lectura de etileno por encima del umbral genere la alerta `HIGH_ETHYLENE` en la aplicación móvil; las lecturas tomadas durante un corte de internet lleguen al backend cuando vuelva la conexión; un sensor quede vinculado a su cámara escaneando su QR desde el celular; y las 5 historias del Sprint, junto con los escenarios de etileno pendientes, cumplan sus escenarios de aceptación en el entorno desplegado. |
+| Sprint 2 Velocity | 16 Story Points |
+| Sum of Story Points | 16 Story Points |
+
+**User Stories incluidas en el Sprint 2**
+
+| # | ID | Título | Story Points | Aporte al Sprint Goal |
+|:-:|---|---|:-:|---|
+| 1 | US09 | Preferencias de alertas por turno | 3 | Alertas en el celular según el turno del personal. |
+| 2 | US31 | Vinculación y calibración de sensores | 3 | Vinculación del sensor por QR desde la app y registro en el Edge API. |
+| 3 | US10 | Alta de insumos por lector de código/QR | 5 | Registro de insumos o lotes con la cámara del celular. |
+| 4 | US11 | Modificación manual de stock e insumos | 2 | Corrección del stock desde la app después del conteo. |
+| 5 | US37 | Gestión de colaboradores por local | 3 | Acceso del personal de la sede a la app con su propio usuario. |
+| | | **Total** | **16** | |
+
+**Escenarios pendientes del Sprint 1 que se cierran en este Sprint**
+
+| ID | Título | Escenarios pendientes | Qué se hace en el Sprint 2 |
+|---|---|---|---|
+| US06 | Telemetría y monitoreo IoT de cámaras frías | Escenarios 1 y 3 en lo referido al etileno. | El firmware lee el sensor de gas y envía `ethylenePpm` al Edge API. |
+| TS41 | API Ingesta de Sensores IoT B2B | Escenario 1: lectura con temperatura, humedad y etileno. | El backend valida y guarda `ethylenePpm` en cada lectura. |
+| US08 | Alertas preventivas de temperatura | Escenario 1 cuando el producto está en riesgo por etileno. | El backend compara el etileno con `maxEthylenePpm` y emite `HIGH_ETHYLENE`. |
+
+Estas historias ya se contaron en la velocidad del Sprint 1, por eso no suman puntos nuevos. La velocidad de 16 Story Points es menor que la del Sprint 1 porque buena parte de la capacidad del equipo se usó para crear dos productos nuevos, la aplicación móvil y el Edge API, y para integrar el sensor de etileno con el hardware físico. El detalle de las tareas está en el Sprint Backlog 2 (sección 6.2.2.3).
+
+#### 6.2.2.2. Aspect Leaders and Collaborators
+
+Para el Sprint 2, el equipo organizó el trabajo en aspectos que siguen el camino de una lectura, desde el dispositivo hasta el celular del usuario: el dispositivo IoT, con la lectura del gas etileno en el firmware (US06); el Edge API, que recibe y reenvía las lecturas y registra el sensor vinculado (TS41, US31); el backend, con el almacenamiento del etileno, la alerta `HIGH_ETHYLENE`, las preferencias por turno, el inventario y los colaboradores (TS41, US08, US09, US10, US11, US37); la aplicación móvil, que presenta todo lo anterior al usuario (US09, US31, US10, US11, US37); y el despliegue de los productos. Cada aspecto tiene un líder (L), responsable de coordinarlo y asegurar su calidad, y colaboradores (C), que participan en su implementación. Esta distribución sirvió de base para asignar las tareas del Sprint Backlog 2.
+
+| Team Member (Last Name, First Name) | GitHub Username | IoT Device (Ethylene) | Edge API | Backend (Ingestion & Alerts) | Mobile App | Deployment |
+|---|---|---|---|---|---|---|
+| Tuesta Marin, Romina | Romimi1 | C | C | C | C | C |
+| Chavez Viera, Joseph | u202314019-MrOsoPanda | L | L | C | C | C |
+| Pastor Napa, Juan Carlos | ElKiwi1271 | C | C | C | L | L |
+| Mostajo Orosco, Maria Fernanda | Mafer-m30 | C | C | L | C | C |
+| Cossar Sanchez, Eduardo | coleeeee-dev | C | C | C | C | C |
+
+#### 6.2.2.3. Sprint Backlog 2
+
+Del Product Backlog se tomaron las historias 12 a 16. Suman 16 puntos. Igual que en el Sprint 1, el Sprint 2 no arma dos productos. Arma el mismo recorrido, ahora desde el celular, para propietarios y administradores de restaurantes y para encargados de negocios de distribución de alimentos en fríos:
+
+1. Entrar a la aplicación móvil con la misma cuenta de la web (TS43, ya implementada). Si el usuario es un colaborador, entra con la invitación de su sede (US37).
+2. Vincular el sensor de la cámara escaneando su QR (US31). En el Edge API es `POST /api/edge/claim`.
+3. Recibir la lectura de temperatura, humedad y etileno, que pasa por el Edge API antes de llegar al backend (US06, TS41). En el API es `POST /api/edge/readings`.
+4. Ver esa lectura con color en la app y recibir la alerta según el turno (US08, US09).
+5. Registrar los insumos o lotes con la cámara del celular y corregir el stock tras el conteo (US10, US11).
+
+En el restaurante, el etileno avisa que las frutas y verduras de la cámara de cocina se están madurando antes de tiempo. En la distribución, avisa que un lote de la cámara de mercadería debe salir primero.
+
+| Orden | ID | Título | Puntos | A quién le sirve |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | US09 | Preferencias de alertas por turno | 3 | Los dos segmentos |
+| 2 | US31 | Vinculación y calibración de sensores | 3 | Los dos segmentos |
+| 3 | US10 | Alta de insumos por lector de código/QR | 5 | Los dos segmentos |
+| 4 | US11 | Modificación manual de stock e insumos | 2 | Los dos segmentos |
+| 5 | US37 | Gestión de colaboradores por local | 3 | Los dos segmentos |
+
+El tablero del Sprint se gestionó en Trello: 
+
+<img src="Assets/sprint-backlog-2.png" alt="Tablero del Sprint Backlog 2." style="max-width:100%;height:auto"/>
+
+**Tareas del Sprint 2**
+
+| User Story ID | User Story Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|:-:|---|---|
+| US06 | Telemetría y monitoreo IoT (etileno) | T01 | Lectura del sensor de gas en el firmware | Conectar el sensor de gas al ESP32, leer su valor y convertirlo a `ethylenePpm`. | 6 | Romina Tuesta | Done |
+| US06 | Telemetría y monitoreo IoT (etileno) | T02 | Envío de lecturas completas al Edge API | Agregar `ethylenePpm` al JSON y enviarlo al Edge API junto con temperatura y humedad. | 3 | Romina Tuesta | Done |
+| US06 | Telemetría y monitoreo IoT (etileno) | T03 | Prueba con hardware físico | Probar el circuito real, no solo en Wokwi, y registrar las lecturas obtenidas. | 3 | Romina Tuesta | Done |
+| TS41 | API Ingesta de Sensores IoT B2B | T04 | Recepción de lecturas en el Edge API | Endpoint que recibe la lectura del dispositivo en la red local y valida su token. | 5 | Joseph Chavez | Done |
+| TS41 | API Ingesta de Sensores IoT B2B | T05 | Cola local de lecturas | Guardar las lecturas mientras no hay internet y reenviarlas en orden cuando vuelve la conexión. | 5 | Joseph Chavez | Done |
+| TS41 | API Ingesta de Sensores IoT B2B | T06 | Lecturas incompletas o duplicadas | Rechazar lecturas sin temperatura, humedad o etileno, y no repetir una lectura ya enviada. | 3 | Joseph Chavez | Done |
+| TS41 | API Ingesta de Sensores IoT B2B | T07 | Campo `ethylenePpm` en el backend | Agregar el campo al modelo y a la tabla de lecturas, con su validación. | 3 | Maria Fernanda Mostajo | Done |
+| US08 | Alertas preventivas (etileno) | T08 | Alerta `HIGH_ETHYLENE` | Comparar la lectura con `maxEthylenePpm` de la zona y emitir la alerta. | 4 | Maria Fernanda Mostajo | Done |
+| US09 | Preferencias de alertas por turno | T09 | Endpoint de preferencias por turno | Guardar el horario del turno y los canales de aviso de cada usuario. | 3 | Maria Fernanda Mostajo | Done |
+| US09 | Preferencias de alertas por turno | T10 | Notificaciones push en la app móvil | Recibir las alertas en el celular: las críticas siempre y las leves solo dentro del turno. | 5 | Eduardo Cossar | Done |
+| US09 | Preferencias de alertas por turno | T11 | Pantallas de monitoreo y alertas en la app | Ver las cámaras con el semáforo, el detalle de la lectura y la lista de alertas. | 6 | Eduardo Cossar | Done |
+| US09 | Preferencias de alertas por turno | T12 | Pantalla de preferencias de turno | Formulario en la app para configurar el horario y los canales. Si falta el horario o el canal, no se guarda y se señalan los datos que faltan. | 3 | Juan Carlos Pastor | Done |
+| US31 | Vinculación y calibración de sensores | T13 | Escaneo del QR del sensor | Leer el QR del dispositivo con la cámara del celular y enviarlo a `POST /api/edge/claim`. Si el QR no es de un sensor FreshSense o ya está vinculado a otra zona, no se vincula y se muestra el motivo. | 4 | Eduardo Cossar | Done |
+| US31 | Vinculación y calibración de sensores | T14 | Registro del dispositivo en el Edge API | Asociar el dispositivo a su zona y guardar la temperatura límite de esa cámara, sin heredar el umbral de otra zona. | 4 | Joseph Chavez | Done |
+| US10 | Alta de insumos por lector de código/QR | T15 | Escaneo de código de barras o QR | Leer el código del empaque y buscarlo en el catálogo. Si el código no existe, no se crea el insumo y se ofrece el alta manual. | 5 | Juan Carlos Pastor | Done |
+| US10 | Alta de insumos por lector de código/QR | T16 | Registro del insumo o lote | Guardar el insumo con su fecha de ingreso y categoría. Si ya existe en la sucursal, sumar la cantidad recibida al stock y registrar el nuevo ingreso. | 4 | Maria Fernanda Mostajo | Done |
+| US11 | Modificación manual de stock e insumos | T17 | Ajuste de stock en la app | Pantalla para cambiar la cantidad de un insumo después del conteo. Si la cantidad es negativa o no numérica, el stock no cambia. | 3 | Juan Carlos Pastor | Done |
+| US11 | Modificación manual de stock e insumos | T18 | Registro de auditoría del ajuste | Guardar usuario, fecha, cantidad anterior y cantidad nueva de cada ajuste. | 2 | Romina Tuesta | Done |
+| US37 | Gestión de colaboradores por local | T19 | Invitación de colaboradores | Endpoint que envía la invitación al correo y asigna la sede y el turno. Si el enlace expiró o el correo ya tiene acceso a esa sede, no se crea otro acceso. | 4 | Joseph Chavez | Done |
+| US37 | Gestión de colaboradores por local | T20 | Ingreso del colaborador en la app | Aceptar la invitación y ver solo el inventario de su sede y turno. | 3 | Eduardo Cossar | Done |
+| — | Despliegue | T21 | Despliegue del backend y del Edge API | Publicar la nueva versión del backend y dejar el Edge API listo para la red del local. | 4 | Juan Carlos Pastor | Done |
+| — | Despliegue | T22 | Versión instalable de la app móvil | Generar el instalable de la app y documentar cómo instalarlo. | 3 | Juan Carlos Pastor | Done |
+| | | | | **Total** | **85** | | |
+
+Una historia de esta lista se cierra cuando se cumplen sus tres escenarios. Los escenarios de etileno de US06, TS41 y US08 se prueban con el dispositivo físico. Si en la revisión falta uno, se deja anotado cuál y por qué no se pudo probar.
+#### 6.2.2.4. Development Evidence for Sprint Review
+
+En el Sprint 2 el equipo se centró en la integración IoT de FreshSense. El prototipo físico (ESP32 con sensores AM2302 y MQ135) reemplazó a la simulación del Sprint 1. Se construyó el Edge API en Python/Flask, que clasifica la frescura de cada lectura cerca del dispositivo. El backend se amplió para recibir y guardar el nivel de etileno medido por el sensor de gas. La aplicación web se configuró con la nueva URL de producción del backend y se publicó la primera versión de la aplicación móvil para Android, que muestra temperatura, humedad y etileno.
+
+El Sprint 2 se desarrolló del 03/11/2026 al 14/11/2026. La tabla incluye los commits registrados en los repositorios de la organización durante ese periodo.
+
+Entre los logros destacables se encuentran:
+
+- Firmware del ESP32 (C++/Arduino) con lectura del AM2302 (temperatura y humedad, GPIO 4) y del MQ135 (etileno, GPIO 34), y con actuadores: LED (GPIO 27), buzzer (GPIO 25) y relé con ventilador (GPIO 26).
+- Clasificación local en el dispositivo con la regla FS-FRUIT-1 (FRESH / AT_RISK / SPOILED). Así los actuadores responden aunque no haya conexión a internet.
+- Edge API en Flask con arquitectura DDD (domain, application, infrastructure, interfaces). Valida cada lectura, la clasifica en semáforo (GREEN / YELLOW / RED) según los umbrales de la categoría del dispositivo y la reenvía al backend.
+- Emparejamiento del Edge con la cuenta del usuario mediante un código de un solo uso (`/edge/setup` → `POST /edge/claim` → `POST /api/edge/claim`).
+- Ingesta del etileno en el backend: se agregó `ethylenePpm` a `EdgeReadingRequest`, `EdgeController` y `MonitoringService`. El valor se guarda en `ethylene_level` y llega al front como `ethyleneLevel`.
+- Pruebas unitarias e integrales de la ingesta Edge en el backend (MockMvc) y en el Edge (pytest).
+- Aplicación móvil Flutter para Android con la misma estructura DDD del frontend web, publicada como `freshsense-v1.0.0.apk`.
+- Frontend web y backend apuntando a la nueva URL de producción (`https://137-131-253-18.sslip.io`).
+
+A continuación, se presenta una tabla detallada de los commits más relevantes realizados en los diferentes repositorios durante el Sprint 2:
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| https://github.com/1ASI0572-2620-8725/Embebed-System | master | 8e437e0 | Initial commit: Embebed-System FreshSense. | Firmware del nodo ESP32 (`prototipo1/FreshSenseNode.h`, `prototipo1.ino`), supuestos de prueba, servidor local de pruebas por USB (`servidor/servidor.py`) y diagrama de clases. | 07/11/2026 |
+| https://github.com/1ASI0572-2620-8725/Embebed-System | master | 2d7ce7c | Unifica los actuadores y los supuestos con la regla FS-FRUIT-1. | La placa confirma cada caso y el localhost muestra el mismo resultado. | 13/11/2026 |
+| https://github.com/1ASI0572-2620-8725/repositorio-wokwi | main | e01ad1f | Initial commit: repositorio-wokwi FreshSense. | Proyecto de simulación en Wokwi: `sketch.ino`, `diagram.json`, chip personalizado del ventilador (`ventilador.chip.c`) y diagrama de clases. | 07/11/2026 |
+| https://github.com/1ASI0572-2620-8725/Freshsense-EDGE | main | 361928e | Initial commit: Freshsense-EDGE FreshSense. | Edge API en Flask con capas DDD: clasificación de frescura, validación, emparejamiento (`claim_device.py`), reenvío al backend (`upstream_forwarder.py`), catálogo de umbrales en MySQL con respaldo en memoria, Dockerfile y pruebas. | 07/11/2026 |
+| https://github.com/1ASI0572-2620-8725/Freshsense-EDGE | main | 28a3ec9 | test: amplía unitarios e integrales de frescura, claim y validación | Suma cobertura por categoría, aliases del embebido y más rechazos de payload. | 13/11/2026 |
+| https://github.com/1ASI0572-2620-8725/Freshsense-EDGE | main | b74225e | Alinea la frescura de Frutas con las bandas semi de FS-FRUIT-1. | El Edge marcaba como malogrado lo que el prototipo trata como semi. | 13/11/2026 |
+| https://github.com/1ASI0572-2620-8725/BackEnd | main | 5ee19c1 | Recibir nivel de etileno (ethylenePpm) desde el Edge | Agrega `ethylenePpm` a `EdgeReadingRequest` y lo propaga en `EdgeController` y `MonitoringService.saveFromEdge`. | 07/11/2026 |
+| https://github.com/1ASI0572-2620-8725/BackEnd | main | deda7b9 | Documentar el envio de etileno (ethylenePpm) desde el Edge | Actualiza el README con el nuevo campo del payload de `POST /api/edge/readings`. | 07/11/2026 |
+| https://github.com/1ASI0572-2620-8725/BackEnd | main | 6993562 | Actualizar URL de produccion del backend | Cambia en el README la URL del API y de Swagger a `https://137-131-253-18.sslip.io`. | 08/11/2026 |
+| https://github.com/1ASI0572-2620-8725/BackEnd | main | 1a9e58e | test: unitarios e integrales de ingesta Edge (TS41) | Valida EdgeReadingRequest y POST /api/edge/readings con MockMvc sin filtros JWT. | 13/11/2026 |
+| https://github.com/1ASI0572-2620-8725/BackEnd | main | 0d130b9 | test: amplía unitarios e integrales Edge/claim (TS41) | Cubre más validaciones del DTO y escenarios MockMvc de readings y claim. | 13/11/2026 |
+| https://github.com/1ASI0572-2620-8725/Frontend | main | caf397d | Apuntar el frontend al nuevo backend | Cambia `apiBaseUrl` de `environment.production.ts` a `https://137-131-253-18.sslip.io/api` y actualiza el README. | 08/11/2026 |
+| https://github.com/1ASI0572-2620-8725/Mobile-App | main | e99483d | Initial commit | Creación del repositorio con README. | 08/11/2026 |
+| https://github.com/1ASI0572-2620-8725/Mobile-App | main | 95db6e9 | feat: add FreshSense Flutter Android app replicating Frontend DDD structure | Includes real-time gas (ethylene) monitoring consuming the deployed backend. | 08/11/2026 |
+
+Los repositorios `landing-page` y `Acceptance-Tests` no registran commits en este periodo. Sus últimos cambios son del 09/10/2026 y del 08/10/2026, respectivamente.
+
+![Commit 5ee19c1 en el repositorio BackEnd](Assets/sprint2/development/backend-commit-etileno.png)
+
+*Figura: commit 5ee19c1 del BackEnd, que agrega `ethylenePpm` al DTO de ingesta del Edge.*
+
+![Historial de commits del Edge](Assets/sprint2/development/edge-commits.png)
+
+*Figura: historial de commits del repositorio Freshsense-EDGE en la rama main.*
+
+![Historial de commits del sistema embebido](Assets/sprint2/development/embebido-commits.png)
+
+*Figura: historial de commits del repositorio Embebed-System en la rama master.*
+
+
+#### 6.2.2.5. Testing Suite Evidence for Sprint Review
+
+En el Sprint 2 la evidencia de testing cubre dos frentes: (1) unitarios e integrales de Freshsense-EDGE y BackEnd sobre la ingesta con etileno, y (2) Acceptance Tests en Gherkin alineados al Sprint Backlog 2 (US06, TS41, US08, US09, US10, US11, US31, US37 y TS43).
+
+##### Unitarios e integrales — Freshsense-EDGE y BackEnd
+
+| Dónde | Unitarios | Integrales | Total | Resultado |
+| :--- | ---: | ---: | ---: | :--- |
+| [Freshsense-EDGE](https://github.com/1ASI0572-2620-8725/Freshsense-EDGE) | 24 | 24 | 48 | Passed |
+| [BackEnd](https://github.com/1ASI0572-2620-8725/BackEnd) | 11 | 9 | 20 | Passed |
+
+![Resumen de la suite de pruebas](Assets/testing-6.2.2.5/testing-resumen.png)
+
+Resumen: 68 pruebas ejecutadas, 0 fallos y 0 errores. Cobertura de frescura, validación del payload con `ethylenePpm`, claim del dispositivo e ingesta `POST /api/edge/readings`.
+
+![Freshsense-EDGE unitarios](Assets/testing-6.2.2.5/edge-unitarios.png)
+
+![Freshsense-EDGE integrales](Assets/testing-6.2.2.5/edge-integrales.png)
+
+![BackEnd unitarios](Assets/testing-6.2.2.5/backend-unitarios.png)
+
+![BackEnd integrales](Assets/testing-6.2.2.5/backend-integrales.png)
+
+##### Acceptance Tests (Gherkin) — alineados al Sprint Backlog 2
+
+Los escenarios están en `Assets/acceptance-sprint2/` como archivos `.feature` y se muestran aquí en texto (Given / When / Then).
+
+| ID | Historia / TS | Escenarios | Archivo |
+| :--- | :--- | ---: | :--- |
+| US06 | Telemetría y monitoreo IoT (etileno) | 2 | `US06_telemetria_monitoreo_iot.feature` |
+| TS41 | API Ingesta de Sensores IoT B2B | 3 | `TS41_api_ingesta_sensores.feature` |
+| US08 | Alertas preventivas (temperatura y etileno) | 2 | `US08_alertas_preventivas.feature` |
+| US09 | Preferencias de alertas por turno | 2 | `US09_preferencias_alertas_turno.feature` |
+| US10 | Alta de insumos por código/QR | 2 | `US10_alta_insumos_codigo_qr.feature` |
+| US11 | Modificación manual de stock | 2 | `US11_modificacion_manual_stock.feature` |
+| US31 | Vinculación y calibración de sensores | 2 | `US31_vinculacion_calibracion_sensores.feature` |
+| US37 | Gestión de colaboradores por local | 2 | `US37_gestion_colaboradores.feature` |
+| TS43 | API Autenticación y RBAC B2B | 2 | `TS43_api_autenticacion_rbac.feature` |
+
+**US06 — Telemetría y monitoreo IoT**
+
+```gherkin
+Feature: US06 - Telemetria y monitoreo IoT de camaras frias
+
+  Scenario: Transmision continua con etileno
+    Given que el dispositivo FreshSense esta en linea en una camara
+    When detecta un cambio de temperatura, humedad o etileno
+    Then envia la lectura completa al Edge API
+    And el panel se actualiza con esos valores
+
+  Scenario: Lectura incompleta sin etileno
+    Given que el sensor envia una lectura sin ethylenePpm
+    When el Edge o el backend procesan ese envio
+    Then no la presentan como una medicion valida
+```
+
+**TS41 — API Ingesta de Sensores IoT**
+
+```gherkin
+Feature: TS41 - API Ingesta de Sensores IoT B2B
+
+  Scenario: Lectura autenticada con etileno aceptada
+    Given que un dispositivo autenticado envia temperature, humidity y ethylenePpm
+    When el backend valida la cabecera X-Device-Key
+    Then responde HTTP 201 y guarda la lectura
+
+  Scenario: Lectura sin etileno rechazada
+    Given que el body no incluye ethylenePpm
+    When llega a POST /api/edge/readings
+    Then responde HTTP 400 y no guarda la lectura
+
+  Scenario: Token de dispositivo invalido
+    Given que la peticion no trae X-Device-Key valida
+    When llega al endpoint de ingesta
+    Then responde HTTP 401
+```
+
+**US08 — Alertas preventivas**
+
+```gherkin
+Feature: US08 - Alertas preventivas de temperatura y etileno
+
+  Scenario: Alerta por etileno alto
+    Given que la lectura de ethylenePpm supera el umbral de la zona
+    When el motor de reglas procesa los datos
+    Then emite una alerta visible en el panel
+
+  Scenario: Sin falsa alarma
+    Given que temperatura, humedad y etileno estan dentro de umbral
+    When el sistema hace el chequeo periodico
+    Then no emite ninguna notificacion
+```
+
+**US09 — Preferencias de alertas por turno**
+
+```gherkin
+Feature: US09 - Preferencias de alertas por turno
+
+  Scenario: Alerta leve fuera de turno
+    Given que se activa una alerta leve fuera del turno operativo
+    When el sistema evalua severidad y horario
+    Then registra el evento en el panel
+    And no dispara alarma sonora de emergencia
+
+  Scenario: Configuracion incompleta
+    Given que el administrador no indico horario o canal
+    When intenta guardar las preferencias
+    Then el sistema no las aplica y senala los datos que faltan
+```
+
+**US10 — Alta de insumos por código/QR**
+
+```gherkin
+Feature: US10 - Alta de insumos por lector de codigo de barras y QR
+
+  Scenario: Alta rapida por scanner
+    Given que el recepcionista escanea el codigo de un paquete
+    When la aplicacion lo identifica en el catalogo
+    Then registra el insumo, la fecha de ingreso y la categoria
+
+  Scenario: Codigo fuera de catalogo
+    Given que el codigo escaneado no existe en el catalogo
+    When la aplicacion lo procesa
+    Then no crea el insumo automaticamente
+    And ofrece completar el alta manual
+```
+
+**US11 — Modificación manual de stock**
+
+```gherkin
+Feature: US11 - Modificacion manual de stock e insumos
+
+  Scenario: Actualizacion de existencias
+    Given que el supervisor ajusta las unidades de un insumo
+    When guarda la modificacion
+    Then el stock queda con la nueva cantidad
+    And se genera el registro de auditoria
+
+  Scenario: Cantidad no valida
+    Given que el supervisor ingresa una cantidad negativa
+    When intenta guardar
+    Then el stock no cambia
+```
+
+**US31 — Vinculación y calibración de sensores**
+
+```gherkin
+Feature: US31 - Vinculacion y calibracion de sensores de camaras
+
+  Scenario: Vinculacion con codigo de emparejamiento
+    Given que el supervisor obtiene un codigo en la app
+    When el Edge canjea el codigo en POST /api/edge/claim
+    Then el dispositivo queda asociado a esa zona
+    And recibe la X-Device-Key
+
+  Scenario: QR invalido o ya usado
+    Given que el codigo no corresponde a un sensor FreshSense o ya esta vinculado
+    When el supervisor intenta asociarlo
+    Then el sistema no lo vincula e indica el motivo
+```
+
+**US37 — Gestión de colaboradores**
+
+```gherkin
+Feature: US37 - Gestion de colaboradores de local o sucursal
+
+  Scenario: Aceptacion de la invitacion
+    Given que el gerente envia una invitacion al correo del nuevo supervisor
+    When el invitado acepta el enlace
+    Then accede al inventario de su turno y su sucursal
+
+  Scenario: Alcance de la sucursal
+    Given que el colaborador acepto la invitacion de una sede
+    When consulta el inventario
+    Then solo opera sobre la sucursal asignada
+```
+
+**TS43 — Autenticación y RBAC**
+
+```gherkin
+Feature: TS43 - API Gestor de Autenticacion y RBAC B2B
+
+  Scenario: Rol sin permiso
+    Given un usuario con rol limitado y token vigente
+    When solicita un recurso restringido
+    Then el middleware responde HTTP 403
+
+  Scenario: Token ausente o vencido
+    Given que la peticion no incluye token o el token expiro
+    When llega a un endpoint protegido
+    Then responde HTTP 401
+```
+
+#### 6.2.2.6. Execution Evidence for Sprint Review
+
+Al cierre del Sprint 2, FreshSense cubre el recorrido IoT completo. El ESP32 mide temperatura, humedad y etileno, decide en el propio dispositivo si enciende el LED, el buzzer o el ventilador, y envía la lectura al Edge API de la red local. El Edge clasifica la lectura con los umbrales de la categoría del dispositivo y la reenvía al backend con la clave obtenida al emparejar. El backend la guarda, y la aplicación web y la móvil la muestran con su color de semáforo.
+
+Funcionalidades logradas:
+
+- Lectura de temperatura y humedad (AM2302, cada 3 minutos) y de etileno (MQ135, cada minuto) en el ESP32.
+- Respuesta local de los actuadores según la regla FS-FRUIT-1, incluso sin red.
+- Envío de la lectura del ESP32 al Edge (`POST /api/v1/sensor-readings`), que responde `202` con la frescura calculada.
+- Catálogo de umbrales por categoría en el Edge (`GET /edge/thresholds`) y asignación de categoría por dispositivo (`/edge/devices`).
+- Emparejamiento del Edge con la cuenta del usuario desde la página `/edge/setup`.
+- Ingesta en el backend con el nivel de etileno y consulta de la última lectura (`GET /api/monitoring/latest`).
+- Aplicación móvil Android con monitoreo de temperatura, humedad y etileno.
+
+**Prototipo IoT (ESP32)**
+
+El prototipo físico del Sprint 2 usa ESP32, sensor de humedad/temperatura, sensor de gas (etileno), LED, buzzer, relé y ventilador.
+
+![Componentes del prototipo IoT](Assets/sprint2/execution/esp32-circuito.png)
+
+*Figura: vista de componentes del prototipo (ESP32, gas, LED, humedad, ventilador, relé y buzzer).*
+
+![Circuito del prototipo armado](Assets/sprint2/execution/esp32-circuito-armado.jpg)
+
+*Figura: circuito armado en protoboard con sensores y actuadores conectados.*
+
+![Placa ESP32 del nodo](Assets/sprint2/execution/esp32-board.jpg)
+
+*Figura: placa ESP32 del nodo FreshSense con el cableado de sensores y relé.*
+
+![Sensor de gas (etileno)](Assets/sprint2/execution/esp32-sensor-gas.jpg)
+
+*Figura: sensor de gas MQ usado para estimar el nivel de etileno.*
+
+![Sensor de temperatura y humedad](Assets/sprint2/execution/esp32-sensor-humedad.jpg)
+
+*Figura: sensor de temperatura y humedad conectado al ESP32.*
+
+![LED y buzzer en estado de alerta](Assets/sprint2/execution/esp32-led-buzzer-spoiled.jpg)
+
+*Figura: LED y cableado de actuadores usados para indicar estado SPOILED / alerta.*
+
+![Buzzer del prototipo](Assets/sprint2/execution/esp32-buzzer.jpg)
+
+*Figura: buzzer del prototipo para aviso sonoro local.*
+
+![Relé del ventilador](Assets/sprint2/execution/esp32-rele.jpg)
+
+*Figura: módulo de relé que conmuta el ventilador según la regla de frescura.*
+
+![Ventilador por etileno](Assets/sprint2/execution/esp32-ventilador-etileno.jpg)
+
+*Figura: ventilador del prototipo, activado cuando el etileno o la frescura lo requieren.*
+
+**Edge API**
+
+![Página de emparejamiento del Edge](Assets/sprint2/execution/edge-setup.png)
+
+*Figura: página `/edge/setup`, donde el instalador pega el código de emparejamiento que entrega la aplicación.*
+
+![Umbrales por categoría en el Edge](Assets/sprint2/execution/edge-thresholds.png)
+
+*Figura: respuesta de `GET /edge/thresholds` con los rangos de temperatura, humedad y etileno por categoría.*
+
+![Edge vinculado al dispositivo](Assets/sprint2/execution/edge-setup-vinculado.png)
+
+*Figura: Edge vinculado al dispositivo `esp32-freshsense-1` con el código de emparejamiento generado en la aplicación.*
+
+Respuesta real del Edge, ya emparejado, al recibir una lectura con el formato del ESP32:
+
+```json
+// POST http://localhost:5000/api/v1/sensor-readings
+// Request
+{ "deviceId": "esp32-freshsense-1", "timestamp": "2026-11-14T16:06:00",
+  "temperatureC": 6.4, "humidityPct": 88.0, "ethylenePpm": 0.42, "meta": "esp32-am2302-mq135" }
+
+// Response 202
+{ "status": "ok", "category": "Frutas", "freshness": "YELLOW", "freshnessEmbedded": "AT_RISK",
+  "forwarded": true,
+  "reading": { "deviceId": "esp32-freshsense-1", "id": "8965be1629894cd18d1a",
+               "temperature": 6.4, "humidity": 88.0, "ethylenePpm": 0.42,
+               "recordedAt": "2026-11-14T16:06:00" } }
+```
+
+El Edge clasificó la lectura en `YELLOW` porque la humedad (88 %) está fuera del rango normal de Frutas (90–95 %), aunque dentro de la banda semi de FS-FRUIT-1 (85–98 %). `forwarded: true` indica que la lectura se reenvió al backend de producción con la cabecera `X-Device-Key` obtenida al emparejar. Antes se envió una lectura dentro de rango (4.2 °C, 92 %, 0.35 ppm), que el Edge clasificó como `GREEN` / `FRESH`.
+
+**Aplicación web**
+
+![Registro del dispositivo con código de emparejamiento](Assets/sprint2/execution/web-dispositivos.png)
+
+*Figura: registro del dispositivo `esp32-freshsense-1` en `/devices`, que devuelve el código de emparejamiento de un solo uso (10 minutos).*
+
+![Monitoreo con la lectura enviada por el Edge](Assets/sprint2/execution/web-monitoreo.png)
+
+*Figura: `/monitoring` con la lectura reenviada por el Edge (6.4 °C y 88 %), marcada como advertencia.*
+
+![Detalle de la última lectura](Assets/sprint2/execution/web-ultima-lectura.png)
+
+*Figura: detalle de la última lectura con la frescura clasificada por el Edge (estado regular, equivalente a `YELLOW`) y la categoría Frutas.*
+
+![Dashboard con la lectura en vivo](Assets/sprint2/execution/web-dashboard.png)
+
+*Figura: dashboard con la lectura en vivo y el nivel general de frescura.*
+
+![Alertas activas](Assets/sprint2/execution/web-alertas.png)
+
+*Figura: vista de alertas de la cuenta demo, con las alertas activas de vencimiento del inventario.*
+
+La vista web muestra temperatura y humedad. El nivel de etileno ya se guarda en el backend y se expone como `ethyleneLevel` en `GET /api/monitoring/latest` (sección 6.2.2.7); la aplicación móvil lo muestra.
+
+**Aplicación móvil**
+
+La aplicación móvil Android se publicó como `freshsense-v1.0.0.apk`. La evidencia del artefacto de release está en la sección de despliegue.
+
+![Release APK v1.0.0](Assets/sprint2/deployment/mobile-release-apk.png)
+
+*Figura: release de la APK v1.0.0 de la aplicación móvil FreshSense.*
+
+Las capturas en dispositivo físico de monitoreo y alertas se complementan con el recorrido web de esta misma sección, que consume el mismo backend (`GET /api/monitoring/latest` con `ethyleneLevel`).
+
+**Video Explicativo**
+
+El video muestra el flujo completo del Sprint 2. El ESP32 mide temperatura, humedad y etileno. El Edge recibe la lectura, la clasifica en verde, amarillo o rojo y la reenvía al backend. El backend la guarda, y la aplicación web y la móvil la muestran con su semáforo y generan la alerta cuando la lectura sale del rango seguro.
+
+Video Demostración Sprint 2 - FreshSense: [COMPLETAR: completar URL del video (YouTube o Drive)]
+
+El equipo completó el 100 % de las historias de usuario planificadas para este Sprint, cumpliendo con los criterios de aceptación establecidos. La telemetría y el monitoreo IoT (US06), la ingesta de sensores (TS41) y el semáforo de frescura (US07) pasaron de la simulación en Wokwi al prototipo físico con sensor de gas, y se implementó la vinculación de sensores con código de emparejamiento y umbrales por categoría (US31). En los próximos Sprints se trabajarán el alta de insumos por código QR (US10), la modificación manual de stock (US11), la gestión de colaboradores por local (US37) y la visualización del nivel de etileno en la aplicación web.
+
+#### 6.2.2.7. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 2, la API del backend siguió documentada con OpenAPI 3.1 (springdoc-openapi) y se agregó al contrato de ingesta el nivel de etileno (`ethylenePpm`). La especificación publicada tiene 39 operaciones agrupadas por *tags*. Además, el Edge expone su propia API REST con Flask, que consume el ESP32 en la red local.
+
+- **Swagger UI:** https://137-131-253-18.sslip.io/swagger-ui/index.html
+- **Especificación OpenAPI (JSON):** https://137-131-253-18.sslip.io/v3/api-docs
+
+**Backend (Spring Boot)**
+
+| Categoría (Bounded Context) | Endpoint | Método HTTP | Descripción |
+|---|---|---|---|
+| Auth | /api/accounts/register | POST | Registrar nuevo usuario |
+| Auth | /api/accounts/login | POST | Iniciar sesión |
+| Auth | /api/accounts/refresh | POST | Renovar access token |
+| Auth | /api/accounts/logout | POST | Cerrar sesión |
+| Auth | /api/accounts/me | GET | Obtener usuario autenticado |
+| Auth | /api/accounts/me | PUT | Actualizar el perfil |
+| Auth | /api/accounts/change-password | POST | Cambiar la contraseña |
+| Devices | /api/devices | POST | Registrar un dispositivo IoT y obtener el código de emparejamiento (10 minutos, un solo uso) |
+| Devices | /api/devices | GET | Listar mis dispositivos |
+| Edge/IoT | /api/edge/claim | POST | Canjear un código de emparejamiento y obtener la clave secreta del dispositivo |
+| Edge/IoT | /api/edge/readings | POST | Recibir una lectura del Edge (temperatura, humedad, etileno, estado y categoría) con `X-Device-Key` |
+| Monitoring | /api/monitoring | GET | Listar todas las lecturas |
+| Monitoring | /api/monitoring | POST | Registrar lectura de sensor |
+| Monitoring | /api/monitoring/latest | GET | Obtener la lectura más reciente |
+| Alerts | /api/alerts | GET | Listar todas las alertas |
+| Alerts | /api/alerts | POST | Crear una alerta |
+| Alerts | /api/alerts/{id} | PUT | Actualizar una alerta |
+| Notifications | /api/notifications | GET | Obtener bandeja de notificaciones in-app |
+| Notifications | /api/notifications/send | POST | Enviar notificación a un usuario |
+| Notifications | /api/notifications/{id}/read | PATCH | Marcar notificación como leída |
+| Notifications | /api/notifications/preferences | GET | Obtener preferencias de notificación |
+| Notifications | /api/notifications/preferences | PUT | Actualizar preferencias de notificación |
+| Inventory | /api/products | GET | Listar todos los productos |
+| Inventory | /api/products | POST | Registrar un producto |
+| Inventory | /api/products/{id} | PATCH | Actualizar cantidad de un producto |
+| Inventory | /api/products/{id} | DELETE | Eliminar un producto |
+| Catalog | /api/catalog | GET | Buscar en el catálogo de alimentos |
+| Recipes | /api/recipes | GET | Listar todas las recetas |
+| Recipes | /api/recipes | POST | Crear una receta (solo ADMIN) |
+| Recipes | /api/recipes/{id} | GET | Obtener una receta por ID |
+| Recipes | /api/recipes/premium | GET | Recetas exclusivas para suscriptores premium |
+| Recipes | /api/recipes/generate-batch | POST | Generar recetas nuevas con IA |
+| Reports | /api/history | GET | Obtener historial de acciones |
+| Reports | /api/history | POST | Registrar una acción en el historial |
+| Reports | /api/history/advanced | GET | Análisis detallado de inventario (solo premium) |
+| Billing | /api/billing/plans | GET | Listar planes disponibles (público) |
+| Billing | /api/billing/subscribe | POST | Suscribirse a un plan premium |
+| Billing | /api/billing/subscription | GET | Ver suscripción activa del usuario |
+| Billing | /api/billing/cancel | DELETE | Cancelar suscripción activa |
+
+Las recetas y las alertas las procesan los microservicios `recipes-service` y `alerts-service`. El monolito los consume mediante Feign y Eureka, por lo que sus operaciones se publican a través de los endpoints del monolito listados arriba.
+
+**Edge API (Flask)**
+
+| Categoría (Bounded Context) | Endpoint | Método HTTP | Descripción |
+|---|---|---|---|
+| IoT Ingestion | /api/v1/sensor-readings | POST | Recibe la lectura del ESP32, la valida, la clasifica (GREEN / YELLOW / RED) y la reenvía al backend. Responde `202`. |
+| IoT Ingestion | /edge/process | POST | Mismo caso de uso con el formato anterior (legacy) |
+| IoT Ingestion | /edge/claim | POST | Canjea el código de emparejamiento contra el backend y guarda la clave del dispositivo |
+| IoT Ingestion | /edge/setup | GET | Página HTML para pegar el código de emparejamiento |
+| IoT Ingestion | /edge/thresholds | GET | Lista los umbrales por categoría (temperatura, humedad y etileno) |
+| IoT Ingestion | /edge/devices | GET | Lista el mapeo dispositivo → categoría |
+| IoT Ingestion | /edge/devices | POST | Asigna una categoría a un dispositivo. Responde `201`. |
+| Shared | /health | GET | Estado del servicio |
+
+**Evidencia de pruebas realizadas**
+
+![Swagger en producción: Edge/IoT y Monitoring](Assets/sprint2/services/swagger-edge-monitoring.png)
+
+*Figura: secciones Edge/IoT y Monitoring en el Swagger de producción.*
+
+![Swagger de POST /api/edge/readings con ethylenePpm](Assets/sprint2/services/swagger-edge-readings-etileno.png)
+
+*Figura: documentación de `POST /api/edge/readings` con la cabecera `X-Device-Key` y el campo `ethylenePpm` en el cuerpo.*
+
+![GET /api/monitoring/latest en producción](Assets/sprint2/services/swagger-get-monitoring-latest.png)
+
+*Figura: `GET /api/monitoring/latest` en el Swagger de producción, con respuesta `200` que incluye `ethyleneLevel: 0.42`, `status: YELLOW` y `deviceId: esp32-freshsense-1`.*
+
+El registro del dispositivo (`POST /api/devices`) y el canje del código (`POST /api/edge/claim`) se ejecutaron desde la aplicación web y desde la página `/edge/setup` del Edge (figuras de la sección 6.2.2.6). No se incluye la respuesta de `/api/edge/claim` porque contiene la `secretKey` del dispositivo.
+
+Request real de `POST /api/edge/readings` y la lectura guardada en el backend. El cuerpo es el que arma `upstream_forwarder.py` en el Edge; el backend usa los campos que define `EdgeReadingRequest` (`deviceId`, `temperature`, `humidity`, `ethylenePpm`, `time`, `id`, `status`, `category`):
+
+```json
+// Header: X-Device-Key: <secretKey obtenida en /api/edge/claim>
+// Request
+{ "deviceId": "esp32-freshsense-1", "id": "8965be1629894cd18d1a",
+  "temperature": 6.4, "humidity": 88.0, "ethylenePpm": 0.42,
+  "time": "14/11/2026 16:06", "timestamp": "2026-11-14T16:06:00",
+  "meta": "esp32-am2302-mq135",
+  "status": "YELLOW", "freshness": "YELLOW", "freshnessEmbedded": "AT_RISK",
+  "category": "Frutas" }
+
+// Lectura guardada (GET /api/monitoring/latest)
+{ "id": 3, "temperature": 6.4, "humidity": 88, "ethyleneLevel": 0.42,
+  "oxygenLevel": null, "ripeness": null, "cleanliness": null,
+  "recordedAt": "2026-11-14T16:06:00", "deviceId": "esp32-freshsense-1",
+  "status": "YELLOW", "category": "Frutas" }
+```
+
+**Repositorio y commits relacionados**
+
+- Backend: https://github.com/1ASI0572-2620-8725/BackEnd
+- Edge: https://github.com/1ASI0572-2620-8725/Freshsense-EDGE
+
+| Commit ID | Descripción | Autor | Fecha |
+|---|---|---|---|
+| 5ee19c1 | Recibir nivel de etileno (ethylenePpm) desde el Edge: DTO `EdgeReadingRequest`, `EdgeController` y `MonitoringService` | Pastor Napa, Juan Carlos | 07/11/2026 |
+| deda7b9 | Documentar el envío de etileno (ethylenePpm) desde el Edge | Pastor Napa, Juan Carlos | 07/11/2026 |
+| 6993562 | Actualizar URL de producción del backend (API y Swagger) | Pastor Napa, Juan Carlos | 08/11/2026 |
+| 1a9e58e | test: unitarios e integrales de ingesta Edge (TS41) | Chavez Viera, Joseph Manuel | 13/11/2026 |
+| 0d130b9 | test: amplía unitarios e integrales Edge/claim (TS41) | Chavez Viera, Joseph Manuel | 13/11/2026 |
+| 361928e | Initial commit del Edge: rutas Flask (`routes.py`), casos de uso y reenvío al backend | Chavez Viera, Joseph Manuel | 07/11/2026 |
+| b74225e | Alinea la frescura de Frutas con las bandas semi de FS-FRUIT-1 | Chavez Viera, Joseph Manuel | 13/11/2026 |
+
+#### 6.2.2.8. Software Deployment Evidence for Sprint Review
+
+En el Sprint 2 se mantuvo la Landing Page en GitHub Pages y se trasladaron el backend y la aplicación web a un nuevo servidor de producción con HTTPS, `https://137-131-253-18.sslip.io`. Este servidor publica el API, Swagger y la aplicación Angular en un solo dominio. La aplicación móvil se distribuye como APK desde GitHub Releases. El Edge y el firmware se despliegan junto al dispositivo, en la red local del cliente.
+
+| Producto | Plataforma | URL / Distribución |
+|---|---|---|
+| Landing Page | GitHub Pages | https://1asi0572-2620-8725.github.io/landing-page/ |
+| API REST (Spring Boot) | Oracle Cloud Infrastructure (máquina virtual) + Caddy (HTTPS) | https://137-131-253-18.sslip.io/api |
+| Swagger UI | Mismo servidor | https://137-131-253-18.sslip.io/swagger-ui/index.html |
+| Aplicación web (Angular) | Mismo servidor | https://137-131-253-18.sslip.io |
+| Aplicación móvil (Flutter) | GitHub Releases (APK) | https://github.com/1ASI0572-2620-8725/Mobile-App/releases/tag/v1.0.0 |
+| Edge API (Flask) | Local o Docker en la red del ESP32 | `http://<IP_PC>:5000` |
+| Embebido (ESP32) | Grabado desde Arduino IDE | — |
+
+**Landing Page**
+
+La Landing Page se publica con GitHub Pages desde la rama `main` del repositorio `landing-page`. Cada *push* a `main` vuelve a publicar el sitio. En este Sprint no tuvo cambios.
+
+URL: https://1asi0572-2620-8725.github.io/landing-page/
+
+![Landing Page en GitHub Pages](Assets/sprint2/deployment/landing-github-pages.png)
+
+*Figura: Landing Page publicada en GitHub Pages.*
+
+**Backend API**
+
+El monolito Spring Boot se publica en una máquina virtual de Oracle Cloud Infrastructure, con el dominio `https://137-131-253-18.sslip.io`. Delante del API está Caddy, que funciona como proxy inverso y emite y renueva el certificado HTTPS de forma automática. La URL nueva se registró en el README del backend (commit 6993562). La versión desplegada ya incluye el campo `ethylenePpm` en `EdgeReadingRequest`, como se ve en el Swagger de producción. Los microservicios `alerts-service` y `recipes-service` y el servidor `eureka-server` siguen la arquitectura descrita en la sección 6.1.4; el monolito los consume mediante Feign.
+
+En este Sprint el equipo trasladó la producción de Azure Container Apps a Oracle Cloud. Los workflows de GitHub Actions para Azure (`freshsense-backend`, `eureka-server`, `alerts-service` y `recipes-service`) se mantienen en el repositorio, pero ya no publican la versión vigente; sus ejecuciones del Sprint terminaron en `failure` y se retirarán en el siguiente Sprint.
+
+![Swagger del backend en producción](Assets/sprint2/deployment/backend-swagger-produccion.png)
+
+*Figura: Swagger UI de la FreshSense API (OAS 3.1) en producción.*
+
+**Frontend Web Application**
+
+La aplicación Angular se compila con `environment.production.ts`, que apunta a `https://137-131-253-18.sslip.io/api` (commit caf397d), y se publica en el mismo servidor del backend. Así el navegador y el API comparten dominio y se evitan problemas de CORS y de contenido mixto.
+
+URL: https://137-131-253-18.sslip.io
+
+La publicación anterior en Vercel (`https://front-end-fresh-sense.vercel.app`) corresponde a una versión previa del frontend y no forma parte del despliegue vigente.
+
+![Aplicación web en producción](Assets/sprint2/deployment/frontend-login-produccion.png)
+
+*Figura: pantalla de ingreso de la aplicación web publicada.*
+
+**Aplicación móvil**
+
+La aplicación Flutter para Android se compila como APK y se publica en GitHub Releases (versión `v1.0.0`, archivo `freshsense-v1.0.0.apk`, 58.2 MB). Consume el mismo backend de producción (`API_BASE_URL` por defecto `https://137-131-253-18.sslip.io/api`). Para instalarla se descarga el APK en el teléfono y se permite la instalación de apps de origen desconocido.
+
+![Release v1.0.0 de la aplicación móvil](Assets/sprint2/deployment/mobile-release-apk.png)
+
+*Figura: release v1.0.0 en GitHub con el APK de FreshSense.*
+
+**Edge API**
+
+El Edge se ejecuta en una PC o en un contenedor Docker (`python:3.12-slim`, puerto 5000) dentro de la misma red WiFi que el ESP32. Vive cerca del dispositivo, y no en la nube, porque el ESP32 envía lecturas cada minuto por HTTP simple. Así la clasificación sigue funcionando aunque se corte internet, se reduce la latencia y la clave del dispositivo no se expone en la red pública. El Edge solo sale a internet para reenviar al backend las lecturas ya clasificadas.
+
+```bash
+docker build -t freshsense-edge .
+docker run -p 5000:5000 \
+  -e FRESHSENSE_BACKEND_URL=https://137-131-253-18.sslip.io/api/edge/readings \
+  -e FRESHSENSE_DB_HOST=<host> -e FRESHSENSE_DB_PORT=3306 \
+  -e FRESHSENSE_DB_USER=<usuario> -e FRESHSENSE_DB_PASSWORD=<clave> \
+  -e FRESHSENSE_DB_NAME=freshsense_edge \
+  freshsense-edge
+```
+
+| Variable | Uso |
+|---|---|
+| `FRESHSENSE_BACKEND_URL` | Endpoint del backend al que se reenvían las lecturas (por defecto `http://localhost:8080/api/edge/readings`). |
+| `FRESHSENSE_DB_HOST`, `FRESHSENSE_DB_PORT`, `FRESHSENSE_DB_USER`, `FRESHSENSE_DB_PASSWORD`, `FRESHSENSE_DB_NAME` | Conexión a la base MySQL local con los umbrales y el mapeo de dispositivos. Si MySQL no está disponible, el Edge usa un catálogo en memoria. |
+| `FRESHSENSE_FORWARD_TIMEOUT` | Tiempo máximo del reenvío al backend (5 s por defecto). |
+
+![Página de emparejamiento del Edge en ejecución](Assets/sprint2/execution/edge-setup.png)
+
+*Figura: Edge en ejecución local sirviendo la página `/edge/setup`.*
+
+**Embebido (ESP32)**
+
+El firmware se graba en el ESP32 desde Arduino IDE 2, con la placa *ESP32 Dev Module* y el monitor serie a 115200 baudios. Antes de grabarlo se configura en `FreshSenseNode.h` la red WiFi y la dirección del Edge (`READINGS_URL = http://<IP_PC>:5000/api/v1/sensor-readings`). El comportamiento se validó antes en la simulación de Wokwi (repositorio `repositorio-wokwi`).
+
+
+
 ## 6.3. Validation Interviews
 
-### 6.3.1. Diseño de Entrevistas
+En esta sección se presenta el proceso de validación de la experiencia de usuario de FreshSense mediante entrevistas dirigidas a representantes de los segmentos objetivo definidos en el proyecto: propietarios y administradores de restaurantes, y encargados de negocios de distribución de alimentos en fríos.
+
+El propósito de estas entrevistas es evaluar la facilidad de uso, claridad de la información, organización de contenidos y utilidad de las principales funcionalidades de la landing page y la plataforma web. Asimismo, se busca identificar oportunidades de mejora relacionadas con la usabilidad, arquitectura de información y diseño inclusivo.
+
+Las sesiones se plantean mediante un enfoque de validación moderada, en el que los participantes realizan tareas específicas mientras el entrevistador observa su interacción con las interfaces y recoge sus apreciaciones. Para ello, se consideran los flujos de navegación vinculados con el monitoreo de temperatura y humedad, gestión del inventario, consulta de alertas y visualización de reportes.
+
+La validación contempla tanto la comprensión de la propuesta de valor presentada en la landing page como la interacción con las funcionalidades disponibles en la aplicación web. Cuando se utilice una versión local con datos simulados, esta condición será comunicada a los participantes para evitar confundir las funcionalidades demostrativas con servicios operativos.
+
+Los resultados obtenidos permitirán identificar problemas de interacción, evaluar la percepción de utilidad de FreshSense y plantear recomendaciones que contribuyan a mejorar la experiencia de los usuarios en futuras versiones de la solución.
+
+## 6.3.1. Diseño de Entrevistas
+
+Las entrevistas de validación han sido diseñadas considerando las características, responsabilidades y necesidades de cada segmento objetivo. Se utiliza una estructura semiestructurada que combina tareas prácticas de navegación con preguntas abiertas sobre la experiencia de uso.
+
+Cada sesión contempla la presentación inicial de FreshSense, la revisión de la landing page, la ejecución de tareas sobre la aplicación web y la recopilación de observaciones finales.
+
+Durante la validación se busca observar la capacidad del participante para identificar información relevante, comprender los indicadores presentados, navegar entre las secciones y reconocer las acciones disponibles para cumplir sus objetivos.
+
+### Segmento 1: Propietarios y administradores de restaurantes
+
+**Objetivo de validación:** Evaluar si FreshSense permite a los responsables de restaurantes comprender y utilizar las funcionalidades de control de inventario, monitoreo de condiciones ambientales y alertas para apoyar la conservación de sus insumos perecibles.
+
+**Tareas y User Flows a validar:**
+
+| ID | Tarea de validación | User Flow |
+| --- | --- | --- |
+| T01 | Revisar la landing page e identificar la propuesta de valor de FreshSense. | Inicio → Cómo funciona → Beneficios |
+| T02 | Identificar en el dashboard los productos registrados y las alertas pendientes. | Dashboard → Indicadores generales |
+| T03 | Buscar un alimento y consultar su información, cantidad y vencimiento. | Inventario → Buscar producto → Detalle |
+| T04 | Identificar un alimento que requiere atención. | Dashboard → Alertas → Detalle de alerta |
+| T05 | Consultar las condiciones de temperatura y humedad. | Monitoreo → Última lectura |
+| T06 | Revisar el historial de consumo y descarte de productos. | Reportes → Historial |
+
+**Preguntas de validación:**
+
+1. Después de revisar la landing page, ¿considera que se explica claramente qué es FreshSense y cómo podría utilizarse en su restaurante?
+2. ¿Qué información identifica inicialmente en el dashboard? ¿Le resulta fácil comprender los indicadores?
+3. ¿Ha podido encontrar un producto en el inventario y consultar su información sin dificultades?
+4. ¿Qué opina sobre la organización de los productos y la información de sus fechas de vencimiento?
+5. ¿Las alertas presentan información suficientemente clara para identificar productos que necesitan atención?
+6. ¿Le resulta sencillo consultar las condiciones de temperatura y humedad?
+7. ¿Considera que los reportes y el historial presentado podrían ayudarle a mejorar el control de los insumos?
+8. ¿Qué funcionalidad considera más útil para las operaciones de su restaurante?
+9. ¿Encontró alguna dificultad durante la navegación o algún elemento que debería explicarse mejor?
+10. ¿Qué cambios recomendaría para facilitar el uso de FreshSense en su negocio?
+
+### Segmento 2: Encargados de negocios de distribución de alimentos en fríos
+
+**Objetivo de validación:** Evaluar si FreshSense ofrece una experiencia de uso comprensible y útil para responsables de almacenamiento y distribución de alimentos perecibles, priorizando la visualización de condiciones de conservación, la consulta del inventario, la identificación de alertas y el análisis de información histórica.
+
+**Tareas y User Flows a validar:**
+
+| ID | Tarea de validación | User Flow |
+| --- | --- | --- |
+| T01 | Revisar la landing page e identificar la utilidad de FreshSense para un negocio de distribución de alimentos refrigerados. | Inicio → Cómo funciona → Beneficios |
+| T02 | Localizar los indicadores generales relacionados con el almacenamiento y las condiciones ambientales. | Dashboard → Indicadores generales |
+| T03 | Consultar las condiciones de temperatura y humedad y revisar el detalle de la última lectura. | Dashboard → Monitoreo → Última lectura |
+| T04 | Buscar un producto perecible y consultar su información de inventario. | Inventario → Buscar producto → Detalle |
+| T05 | Identificar una alerta y comprender su estado y nivel de prioridad. | Alertas → Filtros → Detalle |
+| T06 | Consultar los reportes e identificar la información histórica disponible. | Reportes → Indicadores → Historial |
+| T07 | Identificar las opciones disponibles para consultar dispositivos asociados a la cuenta. | Dispositivos → Lista de dispositivos |
+
+**Preguntas de validación:**
+
+1. Después de revisar la landing page, ¿considera que FreshSense comunica claramente su propuesta para empresas que almacenan o distribuyen alimentos refrigerados?
+2. ¿Le resulta sencillo identificar la información principal presentada en el dashboard?
+3. ¿Ha podido localizar las lecturas de temperatura y humedad? ¿Considera que la información se presenta de manera comprensible?
+4. ¿Qué opina sobre la facilidad para buscar productos y revisar su información dentro del inventario?
+5. ¿Las alertas permiten reconocer fácilmente qué situación requiere atención?
+6. ¿Considera que la información disponible en los reportes sería útil para supervisar las condiciones de almacenamiento?
+7. ¿La organización de las secciones facilita encontrar las funcionalidades que necesita?
+8. ¿Qué información adicional necesitaría consultar para gestionar los productos y sus condiciones de conservación?
+9. ¿Qué aspectos de la interfaz le parecieron claros y cuáles considera que deberían mejorarse?
+10. Después de conocer la plataforma, ¿qué funcionalidades considera más importantes para su trabajo?
+
+### Criterios de evaluación
+
+Para ambos segmentos se consideran los siguientes aspectos:
+
+- **Usabilidad:** Facilidad para completar tareas, comprender acciones y navegar entre secciones.
+- **Arquitectura de información:** Claridad de las etiquetas, organización de contenidos y facilidad para localizar información.
+- **Diseño inclusivo:** Legibilidad, comprensión de mensajes, contraste visual y facilidad de interacción.
+- **Utilidad percibida:** Relación entre las funcionalidades mostradas y las necesidades operativas del segmento.
+- **Oportunidades de mejora:** Dificultades identificadas y recomendaciones expresadas durante las sesiones.
+
+Los problemas identificados durante la validación serán analizados posteriormente mediante el formato de evaluación heurística establecido en el Anexo D del Final Project Statement.
 
 ### 6.3.2. Registro de Entrevistas
 
+En esta sección se presentan los registros de las entrevistas de validación realizadas con representantes de los dos segmentos objetivo de FreshSense. Durante las sesiones, los participantes revisaron la landing page y las principales funcionalidades de la plataforma web, proporcionando comentarios sobre su diseño, facilidad de navegación, utilidad y oportunidades de mejora.
+
+#### Segmento 1: Propietarios y administradores de restaurantes
+
+##### Entrevista 1
+
+| Dato | Información |
+| --- | --- |
+| Nombre y apellidos | Guillermo |
+| Edad | 26 años |
+| Ubicación | Lima |
+| Empresa / sector | Restaurante |
+| Cargo | Propietario |
+| Inicio de entrevista | 00:00 |
+| Duración | [6:55] |
+| Enlace | https://drive.google.com/file/d/13nuVuTI4ZL1ZWRnegA6Oip82JT7qHDdW/view?usp=sharing |
+
+**Evidencia visual de la entrevista:**
+
+![Captura de la entrevista de validación de Guillermo](Assets/ValidacionGuillermo.png)
+
+**Resumen:**
+
+Guillermo, de 26 años, propietario de un restaurante, participó en una entrevista de validación de FreshSense, donde revisó la landing page y las principales funcionalidades de la plataforma web. Consideró que el diseño es moderno, organizado y fácil de comprender, destacando la claridad del dashboard, el inventario, las alertas y el monitoreo de temperatura y humedad. También valoró la utilidad de los reportes para identificar productos descartados y mejorar la planificación de compras.
+
+Como oportunidades de mejora, recomendó incluir más ejemplos visuales relacionados con restaurantes en la landing page, destacar los alimentos próximos a vencer mediante etiquetas más visibles o filtros por fecha y facilitar el acceso a las alertas desde el inventario. En general, consideró que FreshSense es una propuesta útil para mejorar el control de insumos perecibles y reducir posibles pérdidas en su negocio.
+
+##### Entrevista 2
+
+| Dato | Información |
+| --- | --- |
+| Nombre y apellidos | Romy Panduro |
+| Edad | 46 años |
+| Ubicación | San Borja |
+| Empresa / sector | Restobar karaoke |
+| Cargo | Propietaria |
+| Inicio de entrevista | 00:00 |
+| Duración | 9:04 |
+| Enlace | https://drive.google.com/file/d/1yaP9FCvV9rKo09GO2Eu2jYF9UUS8Ujob/view?usp=sharing |
+
+![Evidencia entrevista Romy Panduro](Assets/2.png)
+
+**Resumen:**
+
+Romy Panduro tiene 46 años y administra un restobar karaoke ubicado en Tarapoto, con aproximadamente dos años de funcionamiento. En su negocio trabaja principalmente con carnes rojas, pollo y pescado, siendo este último el producto que considera más propenso a deteriorarse.
+
+Actualmente utiliza una aplicación para registrar el stock, mientras que sus trabajadores realizan manualmente la rotación de los productos según su antigüedad. Debido a ello, considera útil contar con una solución que permita recibir alertas automáticas sobre el estado y calidad de los alimentos almacenados en las congeladoras, pudiendo consultar esta información desde cualquier lugar.
+
+Respecto a una solución como FreshSense, valora especialmente el monitoreo automático y las notificaciones. Además, estaría interesada en un modelo de pago anual que incluya actualizaciones y mejoras continuas del sistema.
+
+##### Entrevista 3
+
+| Dato | Información |
+| --- | --- |
+| Nombre y apellidos | Alexandro Sánchez |
+| Edad | 27 años |
+| Empresa / sector | Restaurante |
+| Cargo | Administrador |
+| Función | Supervisión de operaciones, compras y gestión de productos |
+| Inicio de entrevista | 00:00 |
+| Duración | [3:58] |
+| Enlace | https://drive.google.com/file/d/1NrG3ZA6vQgkbtlRClSGPxKEiXvUERpWT/view?usp=sharing |
+
+**Evidencia visual de la entrevista:**
+
+![Captura de la entrevista de validación de Alexander](Assets/entrevistaAlexander.png)
+
+**Resumen:**
+
+Alexandro, de 27 años, administrador de un restaurante, participó en una entrevista de validación de FreshSense, donde revisó la landing page y las principales funcionalidades de la plataforma web. Consideró que la página presenta información clara sobre los beneficios de la solución y que el dashboard permite identificar fácilmente los indicadores del inventario y las alertas pendientes. Destacó especialmente la facilidad para consultar productos, revisar sus fechas de vencimiento y monitorear las condiciones de temperatura y humedad. También valoró la utilidad de los reportes para identificar productos desperdiciados y mejorar las decisiones de compra.
+
+Como oportunidades de mejora, recomendó incorporar más ejemplos relacionados con restaurantes en la landing page, destacar visualmente los productos próximos a vencer y facilitar el acceso directo a las alertas desde el inventario. Asimismo, sugirió agregar filtros por fecha de vencimiento y reportes que permitan identificar los alimentos descartados con mayor frecuencia. En general, consideró que FreshSense es una herramienta útil para mejorar el control de los insumos y prevenir pérdidas de alimentos en su restaurante.
+
+#### Segmento 2: Encargados de negocios de distribución de alimentos en fríos
+
+##### Entrevista 1
+
+| Dato | Información |
+| --- | --- |
+| Nombre y apellidos | Carmen |
+| Edad | 54 años |
+| Empresa / sector | Comercialización y distribución de alimentos perecibles |
+| Función | Supervisión de almacenamiento, control de inventario y conservación de productos |
+| Inicio de entrevista | [00:00] |
+| Duración | [07:55] |
+| Enlace | https://drive.google.com/file/d/1yKrq3YnjwJ_HUjNw0gdgOVtL0_tbf6sp/view?usp=sharing |
+
+**Evidencia visual de la entrevista:**
+
+![Captura de la entrevista de validación de Carmen](Assets/ValidacionCarmen.png)
+
+**Resumen:**
+
+Carmen, de 54 años, encargada de supervisar el almacenamiento y conservación de alimentos perecibles, participó en una entrevista de validación de FreshSense. Consideró que la landing page presenta información clara y un diseño agradable, mientras que la plataforma ofrece una navegación sencilla e indicadores fáciles de interpretar. Destacó especialmente el monitoreo de temperatura y humedad, las alertas y los reportes, por su utilidad para supervisar las condiciones de almacenamiento y organizar la información del negocio.
+
+Como oportunidades de mejora, sugirió incorporar imágenes relacionadas con empresas distribuidoras en la landing page, identificar las cámaras de refrigeración asociadas a las lecturas y alertas, y agregar filtros por lotes y zonas de almacenamiento. En general, valoró positivamente FreshSense y consideró que estas mejoras permitirían adaptar mejor la plataforma a las necesidades de las empresas de distribución de alimentos refrigerados.
+
+##### Entrevista 2
+
+| Dato | Información |
+| --- | --- |
+| Nombre y apellidos | Silvia |
+| Edad | 40 años |
+| Empresa / sector | Comercialización y distribución de alimentos perecibles |
+| Función | Supervisión del almacenamiento, control de inventario y conservación de productos |
+| Inicio de entrevista | 00:00 |
+| Duración | [3:55] |
+| Enlace | https://drive.google.com/file/d/1NiMoeYNo5lC3amupjENwm-XcLUQwK97x/view?usp=sharing |
+
+**Evidencia visual de la entrevista:**
+
+![Captura de la entrevista de validación de Silvia](Assets/entrevista2silvia.png)
+
+**Resumen:**
+
+Silvia, de 40 años, encargada de supervisar el almacenamiento y control de inventario en una empresa de comercialización y distribución de alimentos perecibles, participó en una entrevista de validación de FreshSense. Consideró que la landing page comunica claramente la utilidad de la solución y que la plataforma presenta una navegación sencilla e indicadores bien organizados. Destacó especialmente el monitoreo de temperatura y humedad, la facilidad para consultar productos en el inventario y la claridad de las alertas. También valoró los reportes y registros históricos por su utilidad para supervisar las condiciones de almacenamiento y detectar posibles problemas de conservación.
+
+Como oportunidades de mejora, recomendó incorporar más imágenes relacionadas con almacenes y empresas distribuidoras en la landing page, identificar las cámaras de refrigeración asociadas a las lecturas y alertas, y agregar filtros de búsqueda por lotes. Asimismo, sugirió facilitar la identificación de los dispositivos según su zona de almacenamiento y permitir la consulta de historiales de temperatura por lote. En general, consideró que FreshSense es una herramienta útil para mejorar el control de los productos refrigerados, reducir las revisiones manuales y prevenir pérdidas por condiciones inadecuadas de conservación.
+
+##### Entrevista 3
+
+| Dato | Información |
+| --- | --- |
+| Nombre y apellidos | Jesús Pérez |
+| Edad | 45 años |
+| Empresa / sector | Distribución de alimentos refrigerados |
+| Función | Supervisión de almacenamiento, control de inventario y conservación de productos |
+| Inicio de entrevista | 00:00 |
+| Duración | 4:00 |
+| Enlace | https://drive.google.com/file/d/14X-UfZnNv7AskrpvNJla5gQqd6HgTHRP/view?usp=sharing |
+
+**Evidencia visual de la entrevista:**
+
+![Captura de la entrevista de validación de Jesús Pérez](Assets/entrevista2jesus.png)
+
+**Resumen:**
+
+Jesús Pérez, de 45 años, encargado de supervisar el almacenamiento y conservación de productos en una empresa de distribución de alimentos refrigerados, participó en una entrevista de validación de FreshSense. Consideró que la landing page explica claramente la propuesta de la solución y que la plataforma presenta una interfaz organizada y fácil de navegar. Destacó la claridad de los indicadores del dashboard, la facilidad para consultar las lecturas de temperatura y humedad y la utilidad de las alertas para identificar situaciones que requieren atención. También valoró los reportes históricos y la gestión del inventario como herramientas importantes para supervisar las condiciones de conservación antes de distribuir los productos.
+
+Como oportunidades de mejora, recomendó incorporar ejemplos visuales relacionados con almacenes refrigerados y operaciones de distribución, identificar las cámaras de refrigeración asociadas a cada medición y mejorar los filtros de inventario por lotes. Asimismo, sugirió que las alertas permitan reconocer los lotes posiblemente afectados, que los reportes presenten historiales por cámara o lote y que los sensores puedan identificarse según su ubicación. En general, consideró que FreshSense es una propuesta útil para mejorar la supervisión de los alimentos refrigerados, detectar problemas oportunamente y reducir posibles pérdidas económicas.
+
+
 ### 6.3.3. Evaluaciones según heurísticas
 
+En esta sección se presenta la evaluación de la experiencia de usuario de FreshSense, tomando como referencia las observaciones obtenidas durante las entrevistas de validación realizadas con representantes de los dos segmentos objetivo.
+
+La evaluación considera principios de usabilidad, arquitectura de información y diseño inclusivo, con el propósito de identificar oportunidades de mejora en la landing page y la aplicación web. Para ello, se utiliza el formato establecido en el Anexo D del Final Project Statement, que contempla la identificación de problemas, clasificación de severidad y elaboración de recomendaciones.
+
+Los hallazgos se relacionan con los comentarios de los representantes del segmento de propietarios y administradores de restaurantes, y los representantes del segmento de encargados de negocios de distribución de alimentos en fríos. Cada problema se presenta con una captura de la interfaz actual y una propuesta visual de mejora, permitiendo identificar los cambios recomendados.
+
+#### UX Heuristics & Principles Evaluation
+
+**Usability – Inclusive Design – Information Architecture**
+
+| Campo | Información |
+| --- | --- |
+| Carrera | Ingeniería de Software |
+| Curso | Desarrollo de Soluciones IoT |
+| Sección / NRC | 8725 |
+| Auditor | Equipo FreshSense |
+| Clientes evaluadores | Entrevistados del Segmento 1 y 2 |
+| Sitios y aplicaciones | FreshSense Landing Page y FreshSense Web Application |
+| Segmentos | Propietarios y administradores de restaurantes; encargados de negocios de distribución de alimentos en fríos |
+
+#### Tareas a evaluar
+
+La evaluación comprende las siguientes tareas de interacción:
+
+1. Comprender la propuesta de FreshSense mediante la landing page.
+2. Identificar información general en el dashboard.
+3. Buscar y consultar productos dentro del inventario.
+4. Identificar alimentos próximos a vencer y revisar sus alertas.
+5. Consultar mediciones de temperatura y humedad.
+6. Interpretar advertencias relacionadas con productos almacenados.
+7. Revisar reportes y registros históricos.
+8. Navegar entre las principales funcionalidades de la plataforma.
+
+No se incluyen en esta evaluación las pruebas de conexión con dispositivos físicos, el procesamiento real de mediciones IoT, las transacciones de pago ni las funcionalidades de integración externa que no forman parte de la demostración presentada.
+
+#### Escala de severidad
+
+Los problemas identificados se clasifican de acuerdo con la escala indicada en el Anexo D.
+
+| Nivel | Descripción |
+| --- | --- |
+| 1 | Problema superficial: presenta un impacto reducido y puede corregirse cuando exista disponibilidad de tiempo. |
+| 2 | Problema menor: puede dificultar ocasionalmente la experiencia de uso y debe considerarse para una próxima mejora. |
+| 3 | Problema mayor: ocurre frecuentemente o dificulta significativamente completar una tarea. Requiere prioridad alta. |
+| 4 | Problema muy grave: impide completar una tarea fundamental y requiere corrección antes del lanzamiento. |
+
+#### Tabla resumen
+
+La siguiente tabla presenta los principales problemas y oportunidades de mejora identificados a partir de las entrevistas de validación y la revisión de las interfaces de FreshSense.
+
+| # | Segmento | Problema identificado | Severidad | Heurística / Principio |
+| --- | --- | --- | --- | --- |
+| 1 | Segmento 1 | Poca representación visual de restaurantes en la landing page. | 1 | Usabilidad: Correspondencia entre el sistema y el mundo real |
+| 2 | Segmento 1 | Los productos próximos a vencer no se destacan suficientemente en el inventario. | 2 | Usabilidad: Visibilidad del estado del sistema |
+| 3 | Segmento 1 | No existe un acceso contextual directo a las alertas desde las tarjetas del inventario. | 2 | Usabilidad: Flexibilidad y eficiencia de uso |
+| 4 | Segmento 1 | Los reportes no destacan los productos descartados con mayor frecuencia. | 2 | Arquitectura de información: Facilidad para encontrar información |
+| 5 | Segmento 2 | Poca representación visual de empresas distribuidoras en la landing page. | 1 | Usabilidad: Correspondencia entre el sistema y el mundo real |
+| 6 | Segmento 2 | No se identifica una cámara de refrigeración específica en las lecturas de monitoreo. | 2 | Arquitectura de información: Claridad de etiquetas |
+| 7 | Segmento 2 | No se dispone de opciones específicas para buscar y organizar productos por lotes. | 2 | Arquitectura de información: Facilidad para encontrar información |
+| 8 | Segmento 2 | La descripción de la sección de alertas no corresponde completamente con las advertencias mostradas. | 2 | Usabilidad: Consistencia y estándares |
+
+#### Descripción de problemas
+
+##### Segmento 1: Propietarios y administradores de restaurantes
+
+###### Problema #1: Poca representación visual de restaurantes en la landing page
+
+**Severidad:** 1 – Problema superficial.
+
+**Heurística afectada:** Usabilidad – Correspondencia entre el sistema y el mundo real.
+
+**Problema:**
+
+Durante la validación, Guillermo señaló que la landing page presenta información clara y un diseño atractivo. Sin embargo, recomendó incorporar imágenes y ejemplos relacionados con restaurantes y cocinas comerciales, debido a que algunos elementos visuales están orientados principalmente al uso doméstico. Esto puede dificultar que los propietarios de restaurantes identifiquen rápidamente cómo se aplicaría FreshSense a sus operaciones.
+
+**Recomendación:**
+
+Incorporar imágenes de cocinas comerciales, equipos de refrigeración e inventarios de restaurantes, acompañadas de mensajes relacionados con el control de insumos perecibles y la reducción de pérdidas en negocios gastronómicos.
+
+**Estado actual:**
+
+![Problema 1 - Landing page actual](Assets/Heuristicas/G01-Actual.png)
+
+**Propuesta de mejora:**
+
+![Problema 1 - Landing page orientada a restaurantes](Assets/Heuristicas/G01-Propuesta.png)
+
+###### Problema #2: Visibilidad de productos próximos a vencer
+
+**Severidad:** 2 – Problema menor.
+
+**Heurística afectada:** Usabilidad – Visibilidad del estado del sistema.
+
+**Problema:**
+
+Guillermo consideró que el inventario presenta los productos de manera ordenada y comprensible, pero recomendó destacar visualmente aquellos que se encuentran próximos a vencer. Aunque la plataforma permite consultar información de los productos, las tarjetas no muestran directamente sus fechas de vencimiento ni una diferenciación suficientemente visible de aquellos que requieren atención prioritaria.
+
+**Recomendación:**
+
+Incorporar etiquetas visibles como "Próximo a vencer" y "Vencido", acompañadas de colores e iconos diferenciados. Asimismo, facilitar el ordenamiento por fecha de vencimiento para que los usuarios identifiquen rápidamente los productos que necesitan revisar.
+
+**Estado actual:**
+
+![Problema 2 - Inventario actual](Assets/Heuristicas/G02-Actual.png)
+
+**Propuesta de mejora:**
+
+![Problema 2 - Inventario con indicadores de vencimiento](Assets/Heuristicas/G02-Propuesta.png)
+
+###### Problema #3: Acceso directo a las alertas desde el inventario
+
+**Severidad:** 2 – Problema menor.
+
+**Heurística afectada:** Usabilidad – Flexibilidad y eficiencia de uso.
+
+**Problema:**
+
+Durante la entrevista, Guillermo indicó que la navegación general es sencilla, pero sugirió facilitar el acceso a las alertas relacionadas con los productos desde el propio inventario. Actualmente, el usuario debe dirigirse a la sección de alertas para consultar las advertencias, lo que puede añadir pasos innecesarios cuando necesita revisar rápidamente la situación de un alimento específico.
+
+**Recomendación:**
+
+Incorporar en las tarjetas o detalles de los productos un indicador de advertencias y un acceso contextual a las alertas relacionadas. Esto permitiría consultar la situación de un alimento sin necesidad de realizar una búsqueda adicional desde el menú principal.
+
+**Estado actual:**
+
+![Problema 3 - Inventario sin acceso contextual a alertas](Assets/Heuristicas/G03-Actual.png)
+
+**Propuesta de mejora:**
+
+![Problema 3 - Inventario con acceso directo a alertas](Assets/Heuristicas/G03-Propuesta.png)
+
+###### Problema #4: Identificación de productos descartados en los reportes
+
+**Severidad:** 2 – Problema menor.
+
+**Heurística afectada:** Arquitectura de información – Facilidad para encontrar información.
+
+**Problema:**
+
+Guillermo valoró positivamente los gráficos e historiales de FreshSense, pero consideró importante identificar con rapidez cuáles son los productos que se descartan con mayor frecuencia. Actualmente, la sección de reportes presenta información general sobre desperdicio y un historial de consumo y descarte, pero no destaca directamente los productos que acumulan mayores pérdidas.
+
+**Recomendación:**
+
+Incorporar un resumen visual de los productos más descartados, mediante un gráfico de barras o una tabla ordenada por cantidad de descartes. Esto facilitaría la identificación de patrones de desperdicio y apoyaría la planificación de compras del restaurante.
+
+**Estado actual:**
+
+![Problema 4 - Reportes actuales](Assets/Heuristicas/G04-Actual.png)
+
+**Propuesta de mejora:**
+
+![Problema 4 - Reportes con productos más descartados](Assets/Heuristicas/G04-Propuesta.png)
+
+##### Segmento 2: Encargados de negocios de distribución de alimentos en fríos
+
+###### Problema #5: Poca representación visual de empresas distribuidoras en la landing page
+
+**Severidad:** 1 – Problema superficial.
+
+**Heurística afectada:** Usabilidad – Correspondencia entre el sistema y el mundo real.
+
+**Problema:**
+
+Carmen consideró que la landing page presenta un diseño agradable y una propuesta comprensible. Sin embargo, observó que algunas imágenes y mensajes parecen dirigidos al uso doméstico, por lo que recomendó incluir representaciones de almacenes y empresas de distribución de alimentos refrigerados. Esto podría dificultar que los usuarios del segmento identifiquen los escenarios empresariales a los que está dirigida la solución.
+
+**Recomendación:**
+
+Incorporar imágenes de almacenes refrigerados, cámaras frigoríficas y operaciones de distribución de alimentos perecibles. Complementar las imágenes con textos breves que destaquen el monitoreo de condiciones ambientales y el control de productos almacenados.
+
+**Estado actual:**
+
+![Problema 5 - Landing page actual](Assets/Heuristicas/C01-Actual.png)
+
+**Propuesta de mejora:**
+
+![Problema 5 - Landing page orientada a empresas distribuidoras](Assets/Heuristicas/C01-Propuesta.png)
+
+###### Problema #6: Identificación de cámaras de refrigeración en el monitoreo
+
+**Severidad:** 2 – Problema menor.
+
+**Heurística afectada:** Arquitectura de información – Claridad de etiquetas.
+
+**Problema:**
+
+Carmen destacó que los valores de temperatura y humedad son fáciles de localizar e interpretar. No obstante, sugirió identificar claramente la cámara de refrigeración a la que corresponde cada lectura. Actualmente, la pantalla presenta indicadores generales de temperatura y humedad, pero no muestra una identificación específica de la cámara o zona de almacenamiento asociada a estas mediciones.
+
+**Recomendación:**
+
+Agregar una etiqueta visible con el nombre o identificador de la cámara de refrigeración correspondiente a cada lectura. Por ejemplo, "Cámara 01 – Refrigeración", acompañado de los valores de temperatura y humedad asociados.
+
+**Estado actual:**
+
+![Problema 6 - Monitoreo actual](Assets/Heuristicas/C02-Actual.png)
+
+**Propuesta de mejora:**
+
+![Problema 6 - Monitoreo con identificación de cámaras](Assets/Heuristicas/C02-Propuesta.png)
+
+###### Problema #7: Organización y búsqueda de productos por lotes
+
+**Severidad:** 2 – Problema menor.
+
+**Heurística afectada:** Arquitectura de información – Facilidad para encontrar información.
+
+**Problema:**
+
+Durante la validación, Carmen consideró que la sección de inventario es clara y permite consultar fácilmente la información de los alimentos. Sin embargo, recomendó agregar opciones de búsqueda y filtrado por lotes, debido a que las empresas distribuidoras manejan distintas cantidades de productos que necesitan identificarse y supervisarse de manera independiente. Actualmente, el inventario cuenta con filtros por condición y categoría, pero no dispone de una opción específica por lote.
+
+**Recomendación:**
+
+Incorporar un filtro por número o identificador de lote y mostrar dicha información en los detalles de los productos. Esto facilitaría la localización de mercancías específicas y permitiría una organización más adecuada para empresas de distribución de alimentos perecibles.
+
+**Estado actual:**
+
+![Problema 7 - Inventario actual sin filtro por lotes](Assets/Heuristicas/C03-Actual.png)
+
+**Propuesta de mejora:**
+
+![Problema 7 - Inventario con filtro por lotes](Assets/Heuristicas/C03-Propuesta.png)
+
+###### Problema #8: Inconsistencia entre la descripción y el contenido de las alertas
+
+**Severidad:** 2 – Problema menor.
+
+**Heurística afectada:** Usabilidad – Consistencia y estándares.
+
+**Problema:**
+
+Durante la validación, Carmen destacó la utilidad de las alertas para identificar productos que requieren atención. Sin embargo, al revisar la interfaz se observa que la descripción de la sección hace referencia a alertas de temperatura y humedad, mientras que las advertencias visibles corresponden a productos vencidos o próximos a vencer. Aunque algunas alertas incluyen una etiqueta que identifica su origen, la diferencia entre la descripción general y el contenido puede generar confusión sobre los eventos que realmente supervisa la plataforma.
+
+**Recomendación:**
+
+Modificar la descripción de la sección para indicar que FreshSense contempla alertas de inventario y condiciones ambientales. Asimismo, mejorar la identificación visual del origen de cada advertencia mediante etiquetas diferenciadas, como "Inventario" o "Sensor", incorporando el nombre del equipo o zona cuando se disponga de esa información.
+
+**Estado actual:**
+
+![Problema 8 - Alertas actuales](Assets/Heuristicas/C04-Actual.png)
+
+**Propuesta de mejora:**
+
+![Problema 8 - Alertas con identificación de origen](Assets/Heuristicas/C04-Propuesta.png)
+
+#### Conclusiones de la evaluación
+
+Las entrevistas de validación permitieron identificar una valoración favorable de la organización visual y navegación de FreshSense. Ambos segmentos destacaron la claridad de los indicadores, el inventario, el monitoreo ambiental y las alertas, considerando que estas funcionalidades responden a necesidades importantes de sus respectivos negocios.
+
+Las principales oportunidades de mejora se concentran en adaptar la presentación visual al contexto empresarial de cada segmento, facilitar la identificación de productos y situaciones prioritarias, mejorar la consistencia de los mensajes y proporcionar información más específica para las actividades de almacenamiento y distribución. Estas recomendaciones constituyen propuestas de mejora para futuras versiones de FreshSense y no representan funcionalidades ya implementadas.
+
 ## 6.4. Video About-the-Product
+
+El video *About-the-Product* de **FreshSense** tiene como objetivo presentar de manera clara, breve y atractiva la propuesta de valor de nuestra solución IoT, dirigida a propietarios y administradores de restaurantes, así como a empresas dedicadas a la distribución y cadena de frío de alimentos perecibles.
+
+A través de un enfoque promocional, el video expone la problemática relacionada con el deterioro de alimentos, presenta las principales características de FreshSense y explica cómo la integración de dispositivos IoT con una aplicación web busca facilitar el monitoreo de condiciones ambientales, la gestión de inventarios y la identificación de situaciones que requieren atención.
+
+Asimismo, se presentan los principales beneficios de la solución, destacando su contribución a la organización de productos, el control de las condiciones de conservación y la reducción potencial de pérdidas por deterioro.
+
+El video contempla demostraciones de interacción con las funcionalidades de monitoreo, inventario y alertas, además de un espacio destinado a incorporar testimonios reales de usuarios pertenecientes a ambos segmentos objetivo, obtenidos durante las entrevistas de validación.
+
+A continuación, se presenta la evidencia audiovisual del video *About-the-Product*, destinado a su publicación en Microsoft Stream/Clipchamp y YouTube, así como a su integración en el Landing Page de FreshSense.
+
+**Captura representativa del video:**
+
+![alt text](Assets/atp.png)
+
+**Enlace del video en YouTube:**
+
+https://youtu.be/LCKnt06wxJ4
+
+**Duración:** 01:55 minutos.
+
+**Formato:** MP4.
+
+El video está orientado a comunicar los beneficios de FreshSense a potenciales clientes y usuarios, facilitando la comprensión de su funcionamiento y promoviendo el interés por la solución. Su versión publicada en YouTube se utilizará para incrustarlo en una sección del Landing Page, permitiendo que los visitantes conozcan el producto de manera audiovisual.
+
 
 ## Conclusiones
 
